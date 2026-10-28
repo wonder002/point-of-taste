@@ -4,9 +4,13 @@
 from __future__ import annotations
 
 import re
+import json
+import subprocess
 import sys
 from pathlib import Path
 from urllib.parse import unquote
+
+from spec_graph import INDEX, diff_index, parse_spec, serialize
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -30,6 +34,46 @@ def main() -> int:
         errors.append("spec needs a semantic baseline version")
     if "CR-20261028-01" not in ledger:
         errors.append("baseline decision is missing from ledger")
+    try:
+        graph = parse_spec(spec)
+        if not INDEX.is_file() or INDEX.read_text(encoding="utf-8") != serialize(graph):
+            errors.append("generated graph is missing or stale; run python3 scripts/spec_graph.py build")
+        notes = sorted((DOCS / "history" / "changes").glob("CR-*.json"))
+        if notes:
+            note = json.loads(notes[-1].read_text(encoding="utf-8"))
+            change_id = note.get("change_id", "")
+            if change_id not in ledger:
+                errors.append(f"latest change {change_id} lacks a rationale in CHANGELOG")
+            base_ref = note.get("base_ref", "")
+            latest_spec_commit = subprocess.run(
+                ["git", "-C", str(ROOT), "log", "-1", "--format=%H", "--", "docs/service-requirements.md"],
+                check=True, capture_output=True, text=True,
+            ).stdout.strip()
+            committed_spec = subprocess.run(
+                ["git", "-C", str(ROOT), "show", f"{latest_spec_commit}:docs/service-requirements.md"],
+                check=True, capture_output=True, text=True,
+            ).stdout
+            expected_base = latest_spec_commit
+            if committed_spec == spec:
+                expected_base = subprocess.run(
+                    ["git", "-C", str(ROOT), "rev-parse", f"{latest_spec_commit}^"],
+                    check=True, capture_output=True, text=True,
+                ).stdout.strip()
+            actual_base = subprocess.run(
+                ["git", "-C", str(ROOT), "rev-parse", base_ref],
+                check=True, capture_output=True, text=True,
+            ).stdout.strip()
+            if actual_base != expected_base:
+                errors.append(f"latest change {change_id} must compare against the immediately previous spec commit")
+            old_source = subprocess.run(
+                ["git", "-C", str(ROOT), "show", f"{base_ref}:docs/service-requirements.md"],
+                check=True, capture_output=True, text=True,
+            ).stdout
+            actual = diff_index(parse_spec(old_source), graph)
+            if note.get("diff") != actual:
+                errors.append(f"latest change {change_id} unit/relation patch note is stale")
+    except (ValueError, json.JSONDecodeError, subprocess.CalledProcessError) as exc:
+        errors.append(f"graph or patch note verification failed: {exc}")
 
     defined_ids = {f"{m.group(1)}-{m.group(2)}" for m in re.finditer(r"^\| ([A-Z])-([0-9]{2}) \|", spec, re.M)}
     defined_uc = {m.group(1) for m in re.finditer(r"^\| UC-([0-9]{2}) ", spec, re.M)}

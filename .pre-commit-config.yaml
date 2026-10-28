@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: point-of-taste-spec
+        name: Point of Taste canonical spec and patch integrity
+        entry: python3 scripts/check_product_spec.py
+        language: system
+        pass_filenames: false
+        always_run: true
