@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Point of Taste 서비스 구성도",
+    "quality_profile": "showcase",
+    "viewBox": [1360, 760],
+    "views": [
+      {"id": "search", "label": "대화형 검색", "focus": ["traveler", "web", "api", "db", "jobs", "worker"], "note": "대화 run은 별도 작업자에서 실행하고 앱 서버의 도구와 근거 판정을 사용한다."},
+      {"id": "providers", "label": "외부 장소 조회", "focus": ["api", "policy", "providers"], "note": "공급자 권한을 확인한 뒤 허용된 필드만 일시 조회한다."},
+      {"id": "review", "label": "리뷰와 분석 경계", "focus": ["web", "api", "db", "ai", "files"], "note": "리뷰 접수·공개 검토·메타데이터 분석을 분리한다. 분석 트리거와 발행 방식은 미결이다."}
+    ]
+  },
+  "components": [
+    {"id": "traveler", "type": "external", "label": "여행자·식당 담당자", "sublabel": "웹 / 모바일 이용자", "pos": [25, 340], "size": [165, 74]},
+    {"id": "web", "type": "frontend", "label": "웹·모바일 클라이언트", "sublabel": "채팅·장소·리뷰·관리", "pos": [265, 340], "size": [180, 74]},
+    {"id": "api", "type": "backend", "label": "Java/Kotlin 앱 서버", "sublabel": "도구·리뷰·승인·분석 경계", "pos": [550, 340], "size": [190, 74]},
+    {"id": "db", "type": "database", "label": "PostgreSQL", "sublabel": "대화·리뷰·메타데이터", "pos": [835, 340], "size": [190, 74]},
+    {"id": "ai", "type": "backend", "label": "Python 분석 서비스", "sublabel": "리뷰 파생 후보", "pos": [550, 125], "size": [190, 74]},
+    {"id": "policy", "type": "security", "label": "공급자 권한 게이트", "sublabel": "표시·저장·AI 이용 판정", "pos": [835, 125], "size": [190, 74]},
+    {"id": "providers", "type": "external", "label": "지도·예약 공급자", "sublabel": "Google · Kakao · Amap 등", "pos": [1120, 125], "size": [190, 74]},
+    {"id": "jobs", "type": "messagebus", "label": "RabbitMQ 작업 큐", "sublabel": "대화 실행·외부 요청", "pos": [835, 550], "size": [190, 74]},
+    {"id": "worker", "type": "backend", "label": "Python 대화 작업자", "sublabel": "AgentRun·읽기 도구", "pos": [550, 550], "size": [190, 74]},
+    {"id": "files", "type": "cloud", "label": "비공개 객체 저장소", "sublabel": "영수증·메뉴 원본", "pos": [265, 550], "size": [190, 74]}
+  ],
+  "connections": [
+    {"from": "traveler", "to": "web", "label": "HTTPS", "variant": "emphasis"},
+    {"from": "web", "to": "api", "label": "API · 채팅 스트림", "variant": "emphasis"},
+    {"from": "api", "to": "db", "label": "SQL · 원장 읽기/쓰기", "variant": "emphasis", "labelAt": [788, 430]},
+    {"from": "api", "to": "policy", "label": "공급자 권한 검사"},
+    {"from": "api", "to": "ai", "label": "분석 요청·후보"},
+    {"from": "policy", "to": "providers", "label": "허용된 API 호출"},
+    {"from": "db", "to": "jobs", "label": "대화 run outbox", "labelAt": [930, 465]},
+    {"from": "jobs", "to": "worker", "label": "AgentRun ID"},
+    {"from": "worker", "to": "api", "label": "허용된 도구 호출"},
+    {"from": "api", "to": "files", "label": "비공개 원본 접근"}
+  ],
+  "cards": [
+    {"dot": "cyan", "title": "대화형 요청", "items": ["발화 → DB run → 큐 → Python 작업자", "작업자는 앱 서버 도구를 호출하고 서버가 근거를 판정"]},
+    {"dot": "amber", "title": "공급자 경계", "items": ["지도 응답은 공급자별 표시·저장·AI 권한을 검사", "예약·외부 게시 실행은 명시 승인과 제휴 권한 이후"]},
+    {"dot": "violet", "title": "리뷰와 분석", "items": ["리뷰 접수·공개 검토·메타데이터 분석 분리", "분석 주기·큐·발행 방식은 RP 결정 후 확정"]}
+  ]
+}

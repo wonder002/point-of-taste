@@ -1,0 +1,4540 @@
+{
+  "edges": [
+    [
+      "A-07",
+      "depends_on",
+      "A-06"
+    ],
+    [
+      "A-07",
+      "uses_term",
+      "TERM-12"
+    ],
+    [
+      "CLM-PLACE-AMAP-RETENTION",
+      "affects",
+      "UC-01"
+    ],
+    [
+      "CLM-PLACE-AMAP-RETENTION",
+      "affects",
+      "UC-08"
+    ],
+    [
+      "CLM-PLACE-GOOGLE-ID",
+      "affects",
+      "UC-01"
+    ],
+    [
+      "CLM-PLACE-GOOGLE-ID",
+      "affects",
+      "UC-08"
+    ],
+    [
+      "CLM-PLACE-NAVER-ID",
+      "affects",
+      "UC-01"
+    ],
+    [
+      "D-02",
+      "uses_term",
+      "TERM-04"
+    ],
+    [
+      "D-02",
+      "uses_term",
+      "TERM-05"
+    ],
+    [
+      "D-09",
+      "uses_term",
+      "TERM-06"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0012"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0015"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0016"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0020"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0021"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0022"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0023"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0025"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0026"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0037"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0040"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0041"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0042"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0043"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0044"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0045"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0046"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0047"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0048"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0049"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0058"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0001",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0001",
+      "references",
+      "UC-11"
+    ],
+    [
+      "DOC-0012",
+      "links_to",
+      "DOC-0033"
+    ],
+    [
+      "DOC-0012",
+      "links_to",
+      "DOC-0035"
+    ],
+    [
+      "DOC-0012",
+      "links_to",
+      "DOC-0050"
+    ],
+    [
+      "DOC-0012",
+      "links_to",
+      "DOC-0052"
+    ],
+    [
+      "DOC-0014",
+      "links_to",
+      "DOC-0004"
+    ],
+    [
+      "DOC-0014",
+      "links_to",
+      "DOC-0023"
+    ],
+    [
+      "DOC-0014",
+      "links_to",
+      "DOC-0048"
+    ],
+    [
+      "DOC-0014",
+      "links_to",
+      "DOC-0049"
+    ],
+    [
+      "DOC-0014",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0015",
+      "links_to",
+      "DOC-0022"
+    ],
+    [
+      "DOC-0015",
+      "links_to",
+      "DOC-0045"
+    ],
+    [
+      "DOC-0015",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0015",
+      "references",
+      "C-03"
+    ],
+    [
+      "DOC-0015",
+      "references",
+      "D-01"
+    ],
+    [
+      "DOC-0015",
+      "references",
+      "O-02"
+    ],
+    [
+      "DOC-0015",
+      "references",
+      "O-11"
+    ],
+    [
+      "DOC-0015",
+      "references",
+      "R-01"
+    ],
+    [
+      "DOC-0015",
+      "references",
+      "R-02"
+    ],
+    [
+      "DOC-0015",
+      "references",
+      "T-06"
+    ],
+    [
+      "DOC-0015",
+      "references",
+      "UC-02"
+    ],
+    [
+      "DOC-0015",
+      "references",
+      "UC-03"
+    ],
+    [
+      "DOC-0016",
+      "links_to",
+      "DOC-0018"
+    ],
+    [
+      "DOC-0016",
+      "links_to",
+      "DOC-0020"
+    ],
+    [
+      "DOC-0016",
+      "links_to",
+      "DOC-0021"
+    ],
+    [
+      "DOC-0016",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0016",
+      "references",
+      "F-01"
+    ],
+    [
+      "DOC-0016",
+      "references",
+      "P-01"
+    ],
+    [
+      "DOC-0016",
+      "references",
+      "T-05"
+    ],
+    [
+      "DOC-0016",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0017",
+      "links_to",
+      "DOC-0016"
+    ],
+    [
+      "DOC-0017",
+      "links_to",
+      "DOC-0019"
+    ],
+    [
+      "DOC-0017",
+      "links_to",
+      "DOC-0020"
+    ],
+    [
+      "DOC-0017",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0017",
+      "references",
+      "F-01"
+    ],
+    [
+      "DOC-0017",
+      "references",
+      "T-05"
+    ],
+    [
+      "DOC-0017",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0018",
+      "links_to",
+      "DOC-0003"
+    ],
+    [
+      "DOC-0018",
+      "links_to",
+      "DOC-0016"
+    ],
+    [
+      "DOC-0018",
+      "links_to",
+      "DOC-0017"
+    ],
+    [
+      "DOC-0018",
+      "links_to",
+      "DOC-0040"
+    ],
+    [
+      "DOC-0018",
+      "links_to",
+      "DOC-0046"
+    ],
+    [
+      "DOC-0018",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0018",
+      "references",
+      "F-01"
+    ],
+    [
+      "DOC-0018",
+      "references",
+      "P-01"
+    ],
+    [
+      "DOC-0018",
+      "references",
+      "T-05"
+    ],
+    [
+      "DOC-0018",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0019",
+      "links_to",
+      "DOC-0017"
+    ],
+    [
+      "DOC-0019",
+      "links_to",
+      "DOC-0020"
+    ],
+    [
+      "DOC-0019",
+      "links_to",
+      "DOC-0039"
+    ],
+    [
+      "DOC-0019",
+      "links_to",
+      "DOC-0040"
+    ],
+    [
+      "DOC-0019",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0019",
+      "references",
+      "F-01"
+    ],
+    [
+      "DOC-0019",
+      "references",
+      "P-01"
+    ],
+    [
+      "DOC-0019",
+      "references",
+      "T-05"
+    ],
+    [
+      "DOC-0019",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0019",
+      "references",
+      "UC-09"
+    ],
+    [
+      "DOC-0020",
+      "links_to",
+      "DOC-0016"
+    ],
+    [
+      "DOC-0020",
+      "links_to",
+      "DOC-0017"
+    ],
+    [
+      "DOC-0020",
+      "links_to",
+      "DOC-0019"
+    ],
+    [
+      "DOC-0020",
+      "links_to",
+      "DOC-0021"
+    ],
+    [
+      "DOC-0020",
+      "links_to",
+      "DOC-0040"
+    ],
+    [
+      "DOC-0020",
+      "links_to",
+      "DOC-0046"
+    ],
+    [
+      "DOC-0020",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0020",
+      "references",
+      "F-01"
+    ],
+    [
+      "DOC-0020",
+      "references",
+      "P-01"
+    ],
+    [
+      "DOC-0020",
+      "references",
+      "T-05"
+    ],
+    [
+      "DOC-0020",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0020",
+      "references",
+      "UC-10"
+    ],
+    [
+      "DOC-0021",
+      "links_to",
+      "DOC-0020"
+    ],
+    [
+      "DOC-0021",
+      "links_to",
+      "DOC-0040"
+    ],
+    [
+      "DOC-0021",
+      "links_to",
+      "DOC-0041"
+    ],
+    [
+      "DOC-0021",
+      "links_to",
+      "DOC-0045"
+    ],
+    [
+      "DOC-0021",
+      "links_to",
+      "DOC-0046"
+    ],
+    [
+      "DOC-0021",
+      "links_to",
+      "DOC-0049"
+    ],
+    [
+      "DOC-0021",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0021",
+      "references",
+      "F-01"
+    ],
+    [
+      "DOC-0021",
+      "references",
+      "F-02"
+    ],
+    [
+      "DOC-0021",
+      "references",
+      "F-03"
+    ],
+    [
+      "DOC-0021",
+      "references",
+      "F-07"
+    ],
+    [
+      "DOC-0021",
+      "references",
+      "P-01"
+    ],
+    [
+      "DOC-0021",
+      "references",
+      "P-02"
+    ],
+    [
+      "DOC-0021",
+      "references",
+      "P-03"
+    ],
+    [
+      "DOC-0021",
+      "references",
+      "T-05"
+    ],
+    [
+      "DOC-0021",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0021",
+      "references",
+      "UC-02"
+    ],
+    [
+      "DOC-0021",
+      "references",
+      "UC-08"
+    ],
+    [
+      "DOC-0021",
+      "references",
+      "UC-10"
+    ],
+    [
+      "DOC-0022",
+      "links_to",
+      "DOC-0015"
+    ],
+    [
+      "DOC-0022",
+      "links_to",
+      "DOC-0023"
+    ],
+    [
+      "DOC-0022",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0022",
+      "references",
+      "C-05"
+    ],
+    [
+      "DOC-0022",
+      "references",
+      "D-01"
+    ],
+    [
+      "DOC-0022",
+      "references",
+      "D-07"
+    ],
+    [
+      "DOC-0022",
+      "references",
+      "F-07"
+    ],
+    [
+      "DOC-0022",
+      "references",
+      "O-01"
+    ],
+    [
+      "DOC-0022",
+      "references",
+      "O-05"
+    ],
+    [
+      "DOC-0022",
+      "references",
+      "R-01"
+    ],
+    [
+      "DOC-0022",
+      "references",
+      "T-01"
+    ],
+    [
+      "DOC-0022",
+      "references",
+      "T-04"
+    ],
+    [
+      "DOC-0022",
+      "references",
+      "U-04"
+    ],
+    [
+      "DOC-0022",
+      "references",
+      "UC-02"
+    ],
+    [
+      "DOC-0022",
+      "references",
+      "UC-13"
+    ],
+    [
+      "DOC-0023",
+      "links_to",
+      "DOC-0022"
+    ],
+    [
+      "DOC-0023",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0023",
+      "references",
+      "D-01"
+    ],
+    [
+      "DOC-0023",
+      "references",
+      "F-03"
+    ],
+    [
+      "DOC-0023",
+      "references",
+      "O-01"
+    ],
+    [
+      "DOC-0023",
+      "references",
+      "T-05"
+    ],
+    [
+      "DOC-0023",
+      "references",
+      "U-04"
+    ],
+    [
+      "DOC-0023",
+      "references",
+      "UC-02"
+    ],
+    [
+      "DOC-0025",
+      "links_to",
+      "DOC-0026"
+    ],
+    [
+      "DOC-0025",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0025",
+      "references",
+      "EX-03"
+    ],
+    [
+      "DOC-0025",
+      "references",
+      "EX-08"
+    ],
+    [
+      "DOC-0026",
+      "links_to",
+      "DOC-0001"
+    ],
+    [
+      "DOC-0026",
+      "links_to",
+      "DOC-0013"
+    ],
+    [
+      "DOC-0026",
+      "links_to",
+      "DOC-0038"
+    ],
+    [
+      "DOC-0026",
+      "links_to",
+      "DOC-0042"
+    ],
+    [
+      "DOC-0026",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0026",
+      "references",
+      "D-09"
+    ],
+    [
+      "DOC-0026",
+      "references",
+      "EX-07"
+    ],
+    [
+      "DOC-0026",
+      "references",
+      "TERM-06"
+    ],
+    [
+      "DOC-0026",
+      "references",
+      "U-08"
+    ],
+    [
+      "DOC-0026",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0026",
+      "references",
+      "UC-05"
+    ],
+    [
+      "DOC-0037",
+      "links_to",
+      "DOC-0038"
+    ],
+    [
+      "DOC-0037",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0037",
+      "references",
+      "EX-01"
+    ],
+    [
+      "DOC-0037",
+      "references",
+      "EX-03"
+    ],
+    [
+      "DOC-0037",
+      "references",
+      "G-01"
+    ],
+    [
+      "DOC-0037",
+      "references",
+      "O-01"
+    ],
+    [
+      "DOC-0037",
+      "references",
+      "O-02"
+    ],
+    [
+      "DOC-0037",
+      "references",
+      "O-03"
+    ],
+    [
+      "DOC-0037",
+      "references",
+      "O-10"
+    ],
+    [
+      "DOC-0037",
+      "references",
+      "P-01"
+    ],
+    [
+      "DOC-0037",
+      "references",
+      "TERM-01"
+    ],
+    [
+      "DOC-0037",
+      "references",
+      "TERM-04"
+    ],
+    [
+      "DOC-0037",
+      "references",
+      "TERM-06"
+    ],
+    [
+      "DOC-0037",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0037",
+      "references",
+      "UC-03"
+    ],
+    [
+      "DOC-0037",
+      "references",
+      "UC-05"
+    ],
+    [
+      "DOC-0040",
+      "contains_claim",
+      "CLM-PLACE-AMAP-RETENTION"
+    ],
+    [
+      "DOC-0040",
+      "contains_claim",
+      "CLM-PLACE-GOOGLE-ID"
+    ],
+    [
+      "DOC-0040",
+      "contains_claim",
+      "CLM-PLACE-NAVER-ID"
+    ],
+    [
+      "DOC-0040",
+      "links_to",
+      "DOC-0039"
+    ],
+    [
+      "DOC-0040",
+      "links_to",
+      "DOC-0041"
+    ],
+    [
+      "DOC-0040",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0040",
+      "references",
+      "F-01"
+    ],
+    [
+      "DOC-0040",
+      "references",
+      "F-07"
+    ],
+    [
+      "DOC-0040",
+      "references",
+      "P-01"
+    ],
+    [
+      "DOC-0040",
+      "references",
+      "T-05"
+    ],
+    [
+      "DOC-0040",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0040",
+      "references",
+      "UC-02"
+    ],
+    [
+      "DOC-0040",
+      "references",
+      "UC-08"
+    ],
+    [
+      "DOC-0041",
+      "contains_claim",
+      "CLM-PLACE-GOOGLE-ID"
+    ],
+    [
+      "DOC-0041",
+      "links_to",
+      "DOC-0050"
+    ],
+    [
+      "DOC-0041",
+      "links_to",
+      "DOC-0053"
+    ],
+    [
+      "DOC-0041",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0041",
+      "references",
+      "F-01"
+    ],
+    [
+      "DOC-0041",
+      "references",
+      "F-07"
+    ],
+    [
+      "DOC-0041",
+      "references",
+      "O-01"
+    ],
+    [
+      "DOC-0041",
+      "references",
+      "O-05"
+    ],
+    [
+      "DOC-0041",
+      "references",
+      "P-01"
+    ],
+    [
+      "DOC-0041",
+      "references",
+      "P-02"
+    ],
+    [
+      "DOC-0041",
+      "references",
+      "T-05"
+    ],
+    [
+      "DOC-0041",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0041",
+      "references",
+      "UC-10"
+    ],
+    [
+      "DOC-0043",
+      "links_to",
+      "DOC-0044"
+    ],
+    [
+      "DOC-0043",
+      "links_to",
+      "DOC-0045"
+    ],
+    [
+      "DOC-0043",
+      "links_to",
+      "DOC-0049"
+    ],
+    [
+      "DOC-0043",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "A-01"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "A-05"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "A-06"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "A-08"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "C-01"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "C-03"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "D-01"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "D-07"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "F-01"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "F-07"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "F-15"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "G-01"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "J-01"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "M-01"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "M-03"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "O-01"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "O-03"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "O-05"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "O-07"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "O-08"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "O-09"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "O-11"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "O-12"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "P-01"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "R-01"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "R-02"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "R-07"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "T-01"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "T-05"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "T-06"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "U-01"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "UC-02"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "UC-04"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "UC-05"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "UC-06"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "UC-07"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "UC-09"
+    ],
+    [
+      "DOC-0043",
+      "references",
+      "UC-11"
+    ],
+    [
+      "DOC-0044",
+      "links_to",
+      "DOC-0015"
+    ],
+    [
+      "DOC-0044",
+      "links_to",
+      "DOC-0016"
+    ],
+    [
+      "DOC-0044",
+      "links_to",
+      "DOC-0022"
+    ],
+    [
+      "DOC-0044",
+      "links_to",
+      "DOC-0023"
+    ],
+    [
+      "DOC-0044",
+      "links_to",
+      "DOC-0037"
+    ],
+    [
+      "DOC-0044",
+      "links_to",
+      "DOC-0040"
+    ],
+    [
+      "DOC-0044",
+      "links_to",
+      "DOC-0041"
+    ],
+    [
+      "DOC-0044",
+      "links_to",
+      "DOC-0043"
+    ],
+    [
+      "DOC-0044",
+      "links_to",
+      "DOC-0045"
+    ],
+    [
+      "DOC-0044",
+      "links_to",
+      "DOC-0046"
+    ],
+    [
+      "DOC-0044",
+      "links_to",
+      "DOC-0049"
+    ],
+    [
+      "DOC-0044",
+      "links_to",
+      "DOC-0058"
+    ],
+    [
+      "DOC-0044",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "A-01"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "C-01"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "D-05"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "D-11"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "F-01"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "F-03"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "G-01"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "J-01"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "O-01"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "O-03"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "O-08"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "O-11"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "P-01"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "R-02"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "T-05"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "T-06"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "U-01"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "UC-02"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "UC-03"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "UC-04"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "UC-05"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "UC-06"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "UC-07"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "UC-08"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "UC-09"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "UC-10"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "UC-11"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "UC-12"
+    ],
+    [
+      "DOC-0044",
+      "references",
+      "UC-13"
+    ],
+    [
+      "DOC-0045",
+      "links_to",
+      "DOC-0015"
+    ],
+    [
+      "DOC-0045",
+      "links_to",
+      "DOC-0022"
+    ],
+    [
+      "DOC-0045",
+      "links_to",
+      "DOC-0047"
+    ],
+    [
+      "DOC-0045",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0045",
+      "references",
+      "A-05"
+    ],
+    [
+      "DOC-0045",
+      "references",
+      "A-06"
+    ],
+    [
+      "DOC-0045",
+      "references",
+      "C-01"
+    ],
+    [
+      "DOC-0045",
+      "references",
+      "C-03"
+    ],
+    [
+      "DOC-0045",
+      "references",
+      "EX-01"
+    ],
+    [
+      "DOC-0045",
+      "references",
+      "EX-10"
+    ],
+    [
+      "DOC-0045",
+      "references",
+      "F-07"
+    ],
+    [
+      "DOC-0045",
+      "references",
+      "M-01"
+    ],
+    [
+      "DOC-0045",
+      "references",
+      "O-03"
+    ],
+    [
+      "DOC-0045",
+      "references",
+      "R-01"
+    ],
+    [
+      "DOC-0045",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0046",
+      "links_to",
+      "DOC-0016"
+    ],
+    [
+      "DOC-0046",
+      "links_to",
+      "DOC-0018"
+    ],
+    [
+      "DOC-0046",
+      "links_to",
+      "DOC-0044"
+    ],
+    [
+      "DOC-0046",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0046",
+      "references",
+      "F-01"
+    ],
+    [
+      "DOC-0046",
+      "references",
+      "P-01"
+    ],
+    [
+      "DOC-0046",
+      "references",
+      "T-05"
+    ],
+    [
+      "DOC-0046",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0046",
+      "references",
+      "UC-10"
+    ],
+    [
+      "DOC-0047",
+      "links_to",
+      "DOC-0022"
+    ],
+    [
+      "DOC-0047",
+      "links_to",
+      "DOC-0023"
+    ],
+    [
+      "DOC-0047",
+      "links_to",
+      "DOC-0045"
+    ],
+    [
+      "DOC-0047",
+      "links_to",
+      "DOC-0049"
+    ],
+    [
+      "DOC-0047",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "EX-05"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "O-01"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "O-03"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "O-06"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "O-07"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "O-08"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "O-09"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "O-12"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "UC-02"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "UC-03"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "UC-04"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "UC-05"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "UC-06"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "UC-07"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "UC-08"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "UC-09"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "UC-10"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "UC-11"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "UC-12"
+    ],
+    [
+      "DOC-0047",
+      "references",
+      "UC-13"
+    ],
+    [
+      "DOC-0048",
+      "links_to",
+      "DOC-0004"
+    ],
+    [
+      "DOC-0048",
+      "links_to",
+      "DOC-0015"
+    ],
+    [
+      "DOC-0048",
+      "links_to",
+      "DOC-0022"
+    ],
+    [
+      "DOC-0048",
+      "links_to",
+      "DOC-0023"
+    ],
+    [
+      "DOC-0048",
+      "links_to",
+      "DOC-0041"
+    ],
+    [
+      "DOC-0048",
+      "links_to",
+      "DOC-0043"
+    ],
+    [
+      "DOC-0048",
+      "links_to",
+      "DOC-0045"
+    ],
+    [
+      "DOC-0048",
+      "links_to",
+      "DOC-0047"
+    ],
+    [
+      "DOC-0048",
+      "links_to",
+      "DOC-0049"
+    ],
+    [
+      "DOC-0048",
+      "links_to",
+      "DOC-0050"
+    ],
+    [
+      "DOC-0048",
+      "links_to",
+      "DOC-0053"
+    ],
+    [
+      "DOC-0048",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0048",
+      "references",
+      "A-05"
+    ],
+    [
+      "DOC-0048",
+      "references",
+      "C-01"
+    ],
+    [
+      "DOC-0048",
+      "references",
+      "EX-01"
+    ],
+    [
+      "DOC-0048",
+      "references",
+      "EX-05"
+    ],
+    [
+      "DOC-0048",
+      "references",
+      "EX-08"
+    ],
+    [
+      "DOC-0048",
+      "references",
+      "F-07"
+    ],
+    [
+      "DOC-0048",
+      "references",
+      "G-01"
+    ],
+    [
+      "DOC-0048",
+      "references",
+      "P-01"
+    ],
+    [
+      "DOC-0048",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0048",
+      "references",
+      "UC-07"
+    ],
+    [
+      "DOC-0048",
+      "references",
+      "UC-10"
+    ],
+    [
+      "DOC-0049",
+      "links_to",
+      "DOC-0004"
+    ],
+    [
+      "DOC-0049",
+      "links_to",
+      "DOC-0022"
+    ],
+    [
+      "DOC-0049",
+      "links_to",
+      "DOC-0023"
+    ],
+    [
+      "DOC-0049",
+      "links_to",
+      "DOC-0045"
+    ],
+    [
+      "DOC-0049",
+      "links_to",
+      "DOC-0047"
+    ],
+    [
+      "DOC-0049",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0049",
+      "references",
+      "O-01"
+    ],
+    [
+      "DOC-0049",
+      "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0049",
+      "references",
+      "UC-02"
+    ],
+    [
+      "DOC-0049",
+      "references",
+      "UC-03"
+    ],
+    [
+      "DOC-0049",
+      "references",
+      "UC-04"
+    ],
+    [
+      "DOC-0049",
+      "references",
+      "UC-05"
+    ],
+    [
+      "DOC-0049",
+      "references",
+      "UC-06"
+    ],
+    [
+      "DOC-0049",
+      "references",
+      "UC-07"
+    ],
+    [
+      "DOC-0049",
+      "references",
+      "UC-08"
+    ],
+    [
+      "DOC-0049",
+      "references",
+      "UC-09"
+    ],
+    [
+      "DOC-0049",
+      "references",
+      "UC-10"
+    ],
+    [
+      "DOC-0049",
+      "references",
+      "UC-11"
+    ],
+    [
+      "DOC-0049",
+      "references",
+      "UC-12"
+    ],
+    [
+      "DOC-0049",
+      "references",
+      "UC-13"
+    ],
+    [
+      "DOC-0050",
+      "contains_claim",
+      "CLM-PLACE-AMAP-RETENTION"
+    ],
+    [
+      "DOC-0050",
+      "links_to",
+      "DOC-0051"
+    ],
+    [
+      "DOC-0050",
+      "links_to",
+      "DOC-0052"
+    ],
+    [
+      "DOC-0050",
+      "links_to",
+      "DOC-0061"
+    ],
+    [
+      "DOC-0050",
+      "references",
+      "C-01"
+    ],
+    [
+      "DOC-0050",
+      "references",
+      "C-02"
+    ],
+    [
+      "DOC-0050",
+      "references",
+      "C-03"
+    ],
+    [
+      "DOC-0050",
+      "references",
+      "C-04"
+    ],
+    [
+      "DOC-0050",
+      "references",
+      "C-05"
+    ],
+    [
+      "DOC-0050",
+      "references",
+      "C-06"
+    ],
+    [
+      "DOC-0050",
+      "references",
+      "C-07"
+    ],
+    [
+      "DOC-0050",
+      "references",
+      "C-08"
+    ],
+    [
+      "DOC-0051",
+      "links_to",
+      "DOC-0050"
+    ],
+    [
+      "DOC-0052",
+      "links_to",
+      "DOC-0050"
+    ],
+    [
+      "DOC-0052",
+      "links_to",
+      "DOC-0051"
+    ],
+    [
+      "DOC-0053",
+      "links_to",
+      "DOC-0054"
+    ],
+    [
+      "DOC-0056",
+      "links_to",
+      "DOC-0055"
+    ],
+    [
+      "DOC-0056",
+      "links_to",
+      "DOC-0059"
+    ],
+    [
+      "DOC-0056",
+      "links_to",
+      "DOC-0062"
+    ],
+    [
+      "DOC-0057",
+      "links_to",
+      "DOC-0053"
+    ],
+    [
+      "DOC-0059",
+      "links_to",
+      "DOC-0055"
+    ],
+    [
+      "DOC-0059",
+      "links_to",
+      "DOC-0056"
+    ],
+    [
+      "DOC-0059",
+      "links_to",
+      "DOC-0058"
+    ],
+    [
+      "DOC-0060",
+      "links_to",
+      "DOC-0051"
+    ],
+    [
+      "DOC-0060",
+      "links_to",
+      "DOC-0052"
+    ],
+    [
+      "DOC-0060",
+      "links_to",
+      "DOC-0055"
+    ],
+    [
+      "DOC-0060",
+      "links_to",
+      "DOC-0056"
+    ],
+    [
+      "DOC-0060",
+      "links_to",
+      "DOC-0058"
+    ],
+    [
+      "DOC-0060",
+      "links_to",
+      "DOC-0059"
+    ],
+    [
+      "DOC-0060",
+      "links_to",
+      "DOC-0061"
+    ],
+    [
+      "DOC-0060",
+      "links_to",
+      "DOC-0062"
+    ],
+    [
+      "DOC-0061",
+      "links_to",
+      "DOC-0035"
+    ],
+    [
+      "DOC-0061",
+      "links_to",
+      "DOC-0041"
+    ],
+    [
+      "DOC-0061",
+      "links_to",
+      "DOC-0050"
+    ],
+    [
+      "DOC-0061",
+      "links_to",
+      "DOC-0053"
+    ],
+    [
+      "DOC-0061",
+      "links_to",
+      "DOC-0063"
+    ],
+    [
+      "DOC-0061",
+      "references",
+      "G-07"
+    ],
+    [
+      "DOC-0061",
+      "references",
+      "P-02"
+    ],
+    [
+      "DOC-0061",
+      "references",
+      "R-01"
+    ],
+    [
+      "DOC-0061",
+      "references",
+      "T-01"
+    ],
+    [
+      "DOC-0061",
+      "references",
+      "T-02"
+    ],
+    [
+      "DOC-0061",
+      "references",
+      "T-03"
+    ],
+    [
+      "DOC-0061",
+      "references",
+      "T-04"
+    ],
+    [
+      "DOC-0061",
+      "references",
+      "T-05"
+    ],
+    [
+      "DOC-0061",
+      "references",
+      "T-06"
+    ],
+    [
+      "DOC-0061",
+      "references",
+      "T-07"
+    ],
+    [
+      "DOC-0061",
+      "references",
+      "T-08"
+    ],
+    [
+      "DOC-0063",
+      "links_to",
+      "DOC-0012"
+    ],
+    [
+      "DOC-0063",
+      "links_to",
+      "DOC-0035"
+    ],
+    [
+      "DOC-0063",
+      "links_to",
+      "DOC-0037"
+    ],
+    [
+      "EX-01",
+      "asserts",
+      "F-07"
+    ],
+    [
+      "EX-01",
+      "asserts",
+      "F-10"
+    ],
+    [
+      "EX-01",
+      "asserts",
+      "F-11"
+    ],
+    [
+      "EX-01",
+      "asserts",
+      "F-12"
+    ],
+    [
+      "EX-01",
+      "tests",
+      "UC-02"
+    ],
+    [
+      "EX-02",
+      "asserts",
+      "F-15"
+    ],
+    [
+      "EX-02",
+      "asserts",
+      "F-16"
+    ],
+    [
+      "EX-02",
+      "asserts",
+      "F-17"
+    ],
+    [
+      "EX-02",
+      "tests",
+      "UC-02"
+    ],
+    [
+      "EX-03",
+      "asserts",
+      "F-03"
+    ],
+    [
+      "EX-03",
+      "asserts",
+      "J-08"
+    ],
+    [
+      "EX-03",
+      "tests",
+      "UC-01"
+    ],
+    [
+      "EX-03",
+      "tests",
+      "UC-09"
+    ],
+    [
+      "EX-04",
+      "asserts",
+      "U-07"
+    ],
+    [
+      "EX-04",
+      "asserts",
+      "U-08"
+    ],
+    [
+      "EX-04",
+      "tests",
+      "UC-03"
+    ],
+    [
+      "EX-04",
+      "tests",
+      "UC-04"
+    ],
+    [
+      "EX-05",
+      "asserts",
+      "A-06"
+    ],
+    [
+      "EX-05",
+      "asserts",
+      "A-07"
+    ],
+    [
+      "EX-05",
+      "asserts",
+      "A-08"
+    ],
+    [
+      "EX-05",
+      "asserts",
+      "A-09"
+    ],
+    [
+      "EX-05",
+      "tests",
+      "UC-07"
+    ],
+    [
+      "EX-06",
+      "asserts",
+      "P-03"
+    ],
+    [
+      "EX-06",
+      "tests",
+      "UC-08"
+    ],
+    [
+      "EX-07",
+      "asserts",
+      "D-09"
+    ],
+    [
+      "EX-07",
+      "asserts",
+      "D-10"
+    ],
+    [
+      "EX-07",
+      "tests",
+      "UC-05"
+    ],
+    [
+      "EX-08",
+      "asserts",
+      "G-06"
+    ],
+    [
+      "EX-08",
+      "tests",
+      "UC-10"
+    ],
+    [
+      "EX-09",
+      "asserts",
+      "G-01"
+    ],
+    [
+      "EX-09",
+      "asserts",
+      "G-02"
+    ],
+    [
+      "EX-09",
+      "tests",
+      "UC-11"
+    ],
+    [
+      "EX-10",
+      "asserts",
+      "M-01"
+    ],
+    [
+      "EX-10",
+      "asserts",
+      "M-02"
+    ],
+    [
+      "EX-10",
+      "asserts",
+      "M-03"
+    ],
+    [
+      "EX-10",
+      "asserts",
+      "M-04"
+    ],
+    [
+      "EX-10",
+      "tests",
+      "UC-12"
+    ],
+    [
+      "EX-11",
+      "asserts",
+      "G-05"
+    ],
+    [
+      "EX-11",
+      "asserts",
+      "T-07"
+    ],
+    [
+      "EX-11",
+      "asserts",
+      "T-08"
+    ],
+    [
+      "EX-11",
+      "tests",
+      "UC-13"
+    ],
+    [
+      "F-03",
+      "uses_term",
+      "TERM-01"
+    ],
+    [
+      "F-10",
+      "uses_term",
+      "TERM-08"
+    ],
+    [
+      "F-11",
+      "uses_term",
+      "TERM-11"
+    ],
+    [
+      "G-01",
+      "uses_term",
+      "TERM-07"
+    ],
+    [
+      "G-05",
+      "uses_term",
+      "TERM-10"
+    ],
+    [
+      "G-06",
+      "uses_term",
+      "TERM-13"
+    ],
+    [
+      "G-08",
+      "uses_term",
+      "TERM-09"
+    ],
+    [
+      "J-08",
+      "depends_on",
+      "F-03"
+    ],
+    [
+      "J-08",
+      "uses_term",
+      "TERM-03"
+    ],
+    [
+      "M-03",
+      "depends_on",
+      "G-01"
+    ],
+    [
+      "P-02",
+      "uses_term",
+      "TERM-14"
+    ],
+    [
+      "P-03",
+      "depends_on",
+      "F-03"
+    ],
+    [
+      "U-08",
+      "depends_on",
+      "G-05"
+    ],
+    [
+      "UC-01",
+      "implements",
+      "F-01"
+    ],
+    [
+      "UC-01",
+      "implements",
+      "F-02"
+    ],
+    [
+      "UC-01",
+      "implements",
+      "F-03"
+    ],
+    [
+      "UC-01",
+      "implements",
+      "F-04"
+    ],
+    [
+      "UC-01",
+      "implements",
+      "F-06"
+    ],
+    [
+      "UC-01",
+      "implements",
+      "P-03"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "C-01"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "C-02"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "C-03"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "C-04"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "C-05"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "C-08"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "F-07"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "F-08"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "F-09"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "F-10"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "F-11"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "F-12"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "F-13"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "F-14"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "F-15"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "F-16"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "F-17"
+    ],
+    [
+      "UC-02",
+      "implements",
+      "F-18"
+    ],
+    [
+      "UC-03",
+      "implements",
+      "R-01"
+    ],
+    [
+      "UC-03",
+      "implements",
+      "R-02"
+    ],
+    [
+      "UC-03",
+      "implements",
+      "R-03"
+    ],
+    [
+      "UC-03",
+      "implements",
+      "R-04"
+    ],
+    [
+      "UC-03",
+      "implements",
+      "R-05"
+    ],
+    [
+      "UC-03",
+      "implements",
+      "R-06"
+    ],
+    [
+      "UC-03",
+      "implements",
+      "R-07"
+    ],
+    [
+      "UC-03",
+      "implements",
+      "U-04"
+    ],
+    [
+      "UC-03",
+      "implements",
+      "U-07"
+    ],
+    [
+      "UC-03",
+      "implements",
+      "U-08"
+    ],
+    [
+      "UC-04",
+      "implements",
+      "D-05"
+    ],
+    [
+      "UC-04",
+      "implements",
+      "D-06"
+    ],
+    [
+      "UC-04",
+      "implements",
+      "D-07"
+    ],
+    [
+      "UC-04",
+      "implements",
+      "G-05"
+    ],
+    [
+      "UC-04",
+      "implements",
+      "G-08"
+    ],
+    [
+      "UC-04",
+      "implements",
+      "U-01"
+    ],
+    [
+      "UC-04",
+      "implements",
+      "U-02"
+    ],
+    [
+      "UC-04",
+      "implements",
+      "U-03"
+    ],
+    [
+      "UC-04",
+      "implements",
+      "U-04"
+    ],
+    [
+      "UC-04",
+      "implements",
+      "U-05"
+    ],
+    [
+      "UC-04",
+      "implements",
+      "U-06"
+    ],
+    [
+      "UC-04",
+      "implements",
+      "U-07"
+    ],
+    [
+      "UC-04",
+      "implements",
+      "U-08"
+    ],
+    [
+      "UC-04",
+      "implements",
+      "U-09"
+    ],
+    [
+      "UC-05",
+      "implements",
+      "D-01"
+    ],
+    [
+      "UC-05",
+      "implements",
+      "D-02"
+    ],
+    [
+      "UC-05",
+      "implements",
+      "D-03"
+    ],
+    [
+      "UC-05",
+      "implements",
+      "D-04"
+    ],
+    [
+      "UC-05",
+      "implements",
+      "D-05"
+    ],
+    [
+      "UC-05",
+      "implements",
+      "D-06"
+    ],
+    [
+      "UC-05",
+      "implements",
+      "D-07"
+    ],
+    [
+      "UC-05",
+      "implements",
+      "D-08"
+    ],
+    [
+      "UC-05",
+      "implements",
+      "D-09"
+    ],
+    [
+      "UC-05",
+      "implements",
+      "D-10"
+    ],
+    [
+      "UC-05",
+      "implements",
+      "G-06"
+    ],
+    [
+      "UC-05",
+      "implements",
+      "T-01"
+    ],
+    [
+      "UC-05",
+      "implements",
+      "T-02"
+    ],
+    [
+      "UC-06",
+      "implements",
+      "A-01"
+    ],
+    [
+      "UC-06",
+      "implements",
+      "A-02"
+    ],
+    [
+      "UC-06",
+      "implements",
+      "A-03"
+    ],
+    [
+      "UC-06",
+      "implements",
+      "A-04"
+    ],
+    [
+      "UC-06",
+      "implements",
+      "A-10"
+    ],
+    [
+      "UC-06",
+      "implements",
+      "A-11"
+    ],
+    [
+      "UC-06",
+      "implements",
+      "A-12"
+    ],
+    [
+      "UC-06",
+      "implements",
+      "C-06"
+    ],
+    [
+      "UC-07",
+      "implements",
+      "A-05"
+    ],
+    [
+      "UC-07",
+      "implements",
+      "A-06"
+    ],
+    [
+      "UC-07",
+      "implements",
+      "A-07"
+    ],
+    [
+      "UC-07",
+      "implements",
+      "A-08"
+    ],
+    [
+      "UC-07",
+      "implements",
+      "A-09"
+    ],
+    [
+      "UC-07",
+      "implements",
+      "T-05"
+    ],
+    [
+      "UC-08",
+      "implements",
+      "F-03"
+    ],
+    [
+      "UC-08",
+      "implements",
+      "F-04"
+    ],
+    [
+      "UC-08",
+      "implements",
+      "P-01"
+    ],
+    [
+      "UC-08",
+      "implements",
+      "P-02"
+    ],
+    [
+      "UC-08",
+      "implements",
+      "P-03"
+    ],
+    [
+      "UC-08",
+      "implements",
+      "T-05"
+    ],
+    [
+      "UC-09",
+      "implements",
+      "A-04"
+    ],
+    [
+      "UC-09",
+      "implements",
+      "F-03"
+    ],
+    [
+      "UC-09",
+      "implements",
+      "J-01"
+    ],
+    [
+      "UC-09",
+      "implements",
+      "J-02"
+    ],
+    [
+      "UC-09",
+      "implements",
+      "J-03"
+    ],
+    [
+      "UC-09",
+      "implements",
+      "J-04"
+    ],
+    [
+      "UC-09",
+      "implements",
+      "J-05"
+    ],
+    [
+      "UC-09",
+      "implements",
+      "J-06"
+    ],
+    [
+      "UC-09",
+      "implements",
+      "J-07"
+    ],
+    [
+      "UC-09",
+      "implements",
+      "J-08"
+    ],
+    [
+      "UC-09",
+      "implements",
+      "J-09"
+    ],
+    [
+      "UC-09",
+      "implements",
+      "J-10"
+    ],
+    [
+      "UC-10",
+      "implements",
+      "D-01"
+    ],
+    [
+      "UC-10",
+      "implements",
+      "D-02"
+    ],
+    [
+      "UC-10",
+      "implements",
+      "D-03"
+    ],
+    [
+      "UC-10",
+      "implements",
+      "D-04"
+    ],
+    [
+      "UC-10",
+      "implements",
+      "G-06"
+    ],
+    [
+      "UC-10",
+      "implements",
+      "G-07"
+    ],
+    [
+      "UC-10",
+      "implements",
+      "G-08"
+    ],
+    [
+      "UC-10",
+      "implements",
+      "T-01"
+    ],
+    [
+      "UC-10",
+      "implements",
+      "T-02"
+    ],
+    [
+      "UC-11",
+      "implements",
+      "G-01"
+    ],
+    [
+      "UC-11",
+      "implements",
+      "G-02"
+    ],
+    [
+      "UC-11",
+      "implements",
+      "M-06"
+    ],
+    [
+      "UC-11",
+      "implements",
+      "O-03"
+    ],
+    [
+      "UC-12",
+      "implements",
+      "D-11"
+    ],
+    [
+      "UC-12",
+      "implements",
+      "D-12"
+    ],
+    [
+      "UC-12",
+      "implements",
+      "G-03"
+    ],
+    [
+      "UC-12",
+      "implements",
+      "G-04"
+    ],
+    [
+      "UC-12",
+      "implements",
+      "G-05"
+    ],
+    [
+      "UC-12",
+      "implements",
+      "M-01"
+    ],
+    [
+      "UC-12",
+      "implements",
+      "M-02"
+    ],
+    [
+      "UC-12",
+      "implements",
+      "M-03"
+    ],
+    [
+      "UC-12",
+      "implements",
+      "M-04"
+    ],
+    [
+      "UC-12",
+      "implements",
+      "M-05"
+    ],
+    [
+      "UC-12",
+      "implements",
+      "M-06"
+    ],
+    [
+      "UC-13",
+      "implements",
+      "G-02"
+    ],
+    [
+      "UC-13",
+      "implements",
+      "G-03"
+    ],
+    [
+      "UC-13",
+      "implements",
+      "G-04"
+    ],
+    [
+      "UC-13",
+      "implements",
+      "G-05"
+    ],
+    [
+      "UC-13",
+      "implements",
+      "G-07"
+    ],
+    [
+      "UC-13",
+      "implements",
+      "G-08"
+    ],
+    [
+      "UC-13",
+      "implements",
+      "T-03"
+    ],
+    [
+      "UC-13",
+      "implements",
+      "T-04"
+    ],
+    [
+      "UC-13",
+      "implements",
+      "T-07"
+    ],
+    [
+      "UC-13",
+      "implements",
+      "T-08"
+    ]
+  ],
+  "nodes": {
+    "A-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "A-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "A-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "A-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "A-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "A-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "A-07": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "A-08": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "A-09": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "A-10": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "A-11": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "A-12": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "C-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "C-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "C-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "C-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "C-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "C-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "C-07": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "C-08": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "CLM-PLACE-AMAP-RETENTION": {
+      "documents": [
+        "docs/integrations/place-provider-bridge.md",
+        "docs/research/china/china-place-source-strategy.md"
+      ],
+      "id": "CLM-PLACE-AMAP-RETENTION",
+      "last_checked_at": "2026-11-01",
+      "review_trigger": "Provider written permission or terms change",
+      "scope": "Amap POI 2.0, mainland China",
+      "source_type": "provider_official",
+      "source_url": "https://lbs.amap.com/api/webservice/guide/api/newpoisearch",
+      "spec_refs": [
+        "UC-01",
+        "UC-08"
+      ],
+      "state": "unresolved",
+      "text": "Amap POI ID lookup exists; durable storage permission remains unconfirmed for this service."
+    },
+    "CLM-PLACE-GOOGLE-ID": {
+      "documents": [
+        "docs/integrations/place-provider-bridge.md",
+        "docs/integrations/place-provider-data-boundaries.md"
+      ],
+      "id": "CLM-PLACE-GOOGLE-ID",
+      "last_checked_at": "2026-11-01",
+      "review_trigger": "Places terms or place ID policy changes; launch contract review",
+      "scope": "Google Places New, global place linking",
+      "source_type": "provider_official",
+      "source_url": "https://developers.google.com/maps/documentation/places/web-service/place-id",
+      "spec_refs": [
+        "UC-01",
+        "UC-08"
+      ],
+      "state": "needs_review",
+      "text": "Google Places place ID has a documented storage exception; other Places content has separate restrictions."
+    },
+    "CLM-PLACE-NAVER-ID": {
+      "documents": [
+        "docs/integrations/place-provider-bridge.md"
+      ],
+      "id": "CLM-PLACE-NAVER-ID",
+      "last_checked_at": "2026-11-01",
+      "review_trigger": "API HUB reference changes or provider grants a separate place ID interface",
+      "scope": "NAVER API HUB local search, Korea",
+      "source_type": "provider_official",
+      "source_url": "https://api.ncloud-docs.com/docs/naver-api-hub-search-local.md",
+      "spec_refs": [
+        "UC-01"
+      ],
+      "state": "needs_review",
+      "text": "The public NAVER local search response does not document a stable place ID and ID detail endpoint."
+    },
+    "D-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "D-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "D-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "D-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "D-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "D-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "D-07": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "D-08": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "D-09": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "D-10": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "D-11": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "D-12": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "DOC-0001": {
+      "canonical_key": "documentation-entrypoint",
+      "content_review_state": "baseline_or_procedure_check",
+      "domain": "governance",
+      "id": "DOC-0001",
+      "kind": "index",
+      "layer": "navigation",
+      "owner_role": "PM",
+      "path": "docs/README.md",
+      "sha256": "f164d6c06f712b820771f1f540137d55e474444b6f3f2616b9d32d60b55d48fc",
+      "state": "current"
+    },
+    "DOC-0002": {
+      "content_review_state": "decision_pending",
+      "domain": "architecture",
+      "id": "DOC-0002",
+      "kind": "diagram_source",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "path": "docs/architecture/place-query-routing-v2.architecture.json",
+      "sha256": "dfee346145fc0dbe452abfb5484a48a2d080e81203aecf88ff6fd71c75b1539f",
+      "state": "proposed"
+    },
+    "DOC-0003": {
+      "content_review_state": "derived_artifact",
+      "domain": "architecture",
+      "id": "DOC-0003",
+      "kind": "generated",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "path": "docs/architecture/place-query-routing.html",
+      "sha256": "1660c02f0dc2aae3152fbe0d836da7592a4ffd7767f48b7854f1c05ad25bc9c5",
+      "state": "generated"
+    },
+    "DOC-0004": {
+      "content_review_state": "derived_artifact",
+      "domain": "architecture",
+      "id": "DOC-0004",
+      "kind": "generated",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "path": "docs/architecture/point-of-taste.architecture.html",
+      "sha256": "b16bf1ff86fd3cc8b3f4557de1d0232ede1fcca9d9cbf82a9b891ca3354da2dc",
+      "state": "generated"
+    },
+    "DOC-0005": {
+      "content_review_state": "decision_pending",
+      "domain": "architecture",
+      "id": "DOC-0005",
+      "kind": "diagram_source",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "path": "docs/architecture/point-of-taste.architecture.json",
+      "sha256": "daff3089fbea9c8d31e0bc1ac46d103a830929703b4a8e113100e4ce5630c2f9",
+      "state": "proposed"
+    },
+    "DOC-0006": {
+      "content_review_state": "derived_artifact",
+      "domain": "architecture",
+      "id": "DOC-0006",
+      "kind": "generated",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "path": "docs/architecture/point-of-taste.architecture.visual-check.1440x900.dark.png",
+      "sha256": "f34dd1e0057907c203d5e721a8eb3d36e355c27c69b3c34119d537ce4ee2509d",
+      "state": "generated"
+    },
+    "DOC-0007": {
+      "content_review_state": "derived_artifact",
+      "domain": "architecture",
+      "id": "DOC-0007",
+      "kind": "generated",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "path": "docs/architecture/point-of-taste.architecture.visual-check.1440x900.light.png",
+      "sha256": "c3c1523dd6bf5f014c9f89c03fb052a88fad351211972d36e09c0cc695bb4eca",
+      "state": "generated"
+    },
+    "DOC-0008": {
+      "content_review_state": "derived_artifact",
+      "domain": "architecture",
+      "id": "DOC-0008",
+      "kind": "generated",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "path": "docs/architecture/point-of-taste.architecture.visual-check.2048x1320.dark.png",
+      "sha256": "a598cc2c997b8523b477c6823931759c7327f3fcec6faa1a03c60d9f4305f0c0",
+      "state": "generated"
+    },
+    "DOC-0009": {
+      "content_review_state": "derived_artifact",
+      "domain": "architecture",
+      "id": "DOC-0009",
+      "kind": "generated",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "path": "docs/architecture/point-of-taste.architecture.visual-check.2048x1320.light.png",
+      "sha256": "4ae4491ef28695e18e36b934a2faeb5746c3962d333db389c38fc6f77c520883",
+      "state": "generated"
+    },
+    "DOC-0010": {
+      "content_review_state": "derived_artifact",
+      "domain": "architecture",
+      "id": "DOC-0010",
+      "kind": "generated",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "path": "docs/architecture/point-of-taste.architecture.visual-check.html",
+      "sha256": "cb131d94d399ff7b1705d762cd762568c90453333bd43ee58f281bcb9b3074d3",
+      "state": "generated"
+    },
+    "DOC-0011": {
+      "content_review_state": "derived_artifact",
+      "domain": "architecture",
+      "id": "DOC-0011",
+      "kind": "generated",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "path": "docs/architecture/point-of-taste.architecture.visual-check.json",
+      "sha256": "aa06e2709e97b7dfc0d1fd5a40ee2076c9e8f9855df6ac32063d24f82c826eca",
+      "state": "generated"
+    },
+    "DOC-0012": {
+      "content_review_state": "decision_pending",
+      "domain": "visit",
+      "id": "DOC-0012",
+      "kind": "design",
+      "layer": "product",
+      "owner_role": "PM",
+      "path": "docs/chain-aware-itinerary-planning.md",
+      "sha256": "74b438bb8f1bbd23a5782d4f467c61e1ebcab703872052e4be65e8eff3e7d3d9",
+      "state": "proposed"
+    },
+    "DOC-0013": {
+      "canonical_key": "code-document-map",
+      "content_review_state": "baseline_or_procedure_check",
+      "domain": "governance",
+      "id": "DOC-0013",
+      "kind": "mapping",
+      "layer": "index",
+      "owner_role": "engineering",
+      "path": "docs/code-map.json",
+      "sha256": "bb4f5ed05e524726afa80ed27d88cf76717aebca6c6b5bcf1664a67e80651073",
+      "state": "current"
+    },
+    "DOC-0014": {
+      "content_review_state": "historical_only",
+      "domain": "engineering",
+      "id": "DOC-0014",
+      "kind": "problem_record",
+      "layer": "governance",
+      "owner_role": "engineering",
+      "path": "docs/engineering/problems/PROB-20261029-01.md",
+      "sha256": "e969667844fdb713d3fe3e808c3c8ee030613aae934385383bf493a2b159228e",
+      "state": "historical"
+    },
+    "DOC-0015": {
+      "content_review_state": "decision_pending",
+      "domain": "discovery",
+      "id": "DOC-0015",
+      "kind": "design",
+      "layer": "application",
+      "owner_role": "engineering",
+      "path": "docs/features/discovery/personalization-and-graph-decisions.md",
+      "sha256": "b4774009ba3238649e6c2c7b2b31668ea96c6923ab2df04cbd8bdb48fc80de1c",
+      "state": "proposed"
+    },
+    "DOC-0016": {
+      "content_review_state": "decision_pending",
+      "domain": "place",
+      "id": "DOC-0016",
+      "kind": "design",
+      "layer": "application",
+      "owner_role": "engineering",
+      "path": "docs/features/place/place-entry-application-flows.md",
+      "sha256": "03da178ce89254ba7cde7ad64d527a6d0f2a2e7b7cf7c4d910088425690ff126",
+      "state": "proposed"
+    },
+    "DOC-0017": {
+      "content_review_state": "decision_pending",
+      "domain": "place",
+      "id": "DOC-0017",
+      "kind": "design",
+      "layer": "application",
+      "owner_role": "engineering",
+      "path": "docs/features/place/place-provider-fallback-design.md",
+      "sha256": "101110246360793ce54fe4b08c8e95c063077f4bace1a5cb868d4a2bcb56791d",
+      "state": "proposed"
+    },
+    "DOC-0018": {
+      "content_review_state": "decision_pending",
+      "domain": "place",
+      "id": "DOC-0018",
+      "kind": "design",
+      "layer": "application",
+      "owner_role": "engineering",
+      "path": "docs/features/place/place-query-capabilities-and-class-design.md",
+      "sha256": "e19a27fc47499359bb71b4b444605174f88c0dc7e458da2c0d2e0ec642d5cf33",
+      "state": "proposed"
+    },
+    "DOC-0019": {
+      "content_review_state": "decision_pending",
+      "domain": "place",
+      "id": "DOC-0019",
+      "kind": "design",
+      "layer": "application",
+      "owner_role": "engineering",
+      "path": "docs/features/place/place-search-architecture-options.md",
+      "sha256": "71078d738a041a6fbb4f532221690d55b91d4c5dabc4a80c8a431c8df384f3e9",
+      "state": "proposed"
+    },
+    "DOC-0020": {
+      "content_review_state": "decision_pending",
+      "domain": "place",
+      "id": "DOC-0020",
+      "kind": "design",
+      "layer": "application",
+      "owner_role": "engineering",
+      "path": "docs/features/place/place-search-registration-flows.md",
+      "sha256": "5e31d5e80c20efbf089baa75fd920db1dcd2c34853173ac57fe011be2a2e8a2a",
+      "state": "proposed"
+    },
+    "DOC-0021": {
+      "content_review_state": "decision_pending",
+      "domain": "place",
+      "id": "DOC-0021",
+      "kind": "design",
+      "layer": "application",
+      "owner_role": "engineering",
+      "path": "docs/features/place/technical-place-use-cases.md",
+      "sha256": "75ec220c0b7f34fd15914d0a50e9541585397446a9380743c86106fd59cada60",
+      "state": "proposed"
+    },
+    "DOC-0022": {
+      "content_review_state": "decision_pending",
+      "domain": "review",
+      "id": "DOC-0022",
+      "kind": "design",
+      "layer": "application",
+      "owner_role": "engineering",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md",
+      "sha256": "a21540dae9c7f61703a0293d5fb4b06d5044091069533da2c59b0720dbc8d708",
+      "state": "proposed"
+    },
+    "DOC-0023": {
+      "content_review_state": "decision_pending",
+      "domain": "review",
+      "id": "DOC-0023",
+      "kind": "design",
+      "layer": "application",
+      "owner_role": "engineering",
+      "path": "docs/features/review/review-pipeline-architecture.md",
+      "sha256": "e0b303cb5056afc5d0e0b3634aa77de53a46e6506823c458c9851ad098a65687",
+      "state": "proposed"
+    },
+    "DOC-0024": {
+      "content_review_state": "derived_artifact",
+      "domain": "governance",
+      "id": "DOC-0024",
+      "kind": "generated",
+      "layer": "index",
+      "owner_role": "engineering",
+      "path": "docs/generated/spec-index.json",
+      "sha256": "2d5169e88f772a312bf411c52b487417f29d9af0643b4bd08260d800b57081b3",
+      "state": "generated"
+    },
+    "DOC-0025": {
+      "content_review_state": "decision_pending",
+      "domain": "governance",
+      "id": "DOC-0025",
+      "kind": "guide",
+      "layer": "governance",
+      "owner_role": "engineering",
+      "path": "docs/governance/engineering-harness-learning.md",
+      "sha256": "4f63ea4762fb397e357713169e572c0e7ae764562087e444d2a16bd83d6f2e71",
+      "state": "proposed"
+    },
+    "DOC-0026": {
+      "canonical_key": "spec-governance-guide",
+      "content_review_state": "baseline_or_procedure_check",
+      "domain": "governance",
+      "id": "DOC-0026",
+      "kind": "guide",
+      "layer": "governance",
+      "owner_role": "engineering",
+      "path": "docs/governance/spec-harness-and-wiki.md",
+      "sha256": "c036bf9ad0cbac93831fbcc2f5f538efbc82a991a65d84c5b7dc4d05a898cec3",
+      "state": "current"
+    },
+    "DOC-0027": {
+      "content_review_state": "historical_only",
+      "domain": "product",
+      "id": "DOC-0027",
+      "kind": "historical",
+      "layer": "history",
+      "owner_role": "PM",
+      "path": "docs/history/2026-10-28-precanonical/README.md",
+      "sha256": "073ddaeca73cbfca88c0ee7c9775972278da5e64728057d55b38be9f3723a4b5",
+      "state": "archived"
+    },
+    "DOC-0028": {
+      "content_review_state": "historical_only",
+      "domain": "product",
+      "id": "DOC-0028",
+      "kind": "historical",
+      "layer": "history",
+      "owner_role": "PM",
+      "path": "docs/history/2026-10-28-precanonical/bdd/01-find.feature",
+      "sha256": "1accd89ee3eb90cff50d6300a0debbe1a3b4a5ecd930afb5e2eab292015f5bd2",
+      "state": "archived"
+    },
+    "DOC-0029": {
+      "content_review_state": "historical_only",
+      "domain": "product",
+      "id": "DOC-0029",
+      "kind": "historical",
+      "layer": "history",
+      "owner_role": "PM",
+      "path": "docs/history/2026-10-28-precanonical/bdd/02-discover-understand.feature",
+      "sha256": "5083dd368857db60a238a4b73e29f730da255a6aade22daaa285da3b76424223",
+      "state": "archived"
+    },
+    "DOC-0030": {
+      "content_review_state": "historical_only",
+      "domain": "product",
+      "id": "DOC-0030",
+      "kind": "historical",
+      "layer": "history",
+      "owner_role": "PM",
+      "path": "docs/history/2026-10-28-precanonical/bdd/03-access.feature",
+      "sha256": "7777f24afc448f7ce56828b85c8fe5a49e1ecca29cc0775b1f68c21e7118c24d",
+      "state": "archived"
+    },
+    "DOC-0031": {
+      "content_review_state": "historical_only",
+      "domain": "product",
+      "id": "DOC-0031",
+      "kind": "historical",
+      "layer": "history",
+      "owner_role": "PM",
+      "path": "docs/history/2026-10-28-precanonical/bdd/04-contribution-trust.feature",
+      "sha256": "051437ca54d64e4b8a926c860658f55199e0645a2fc71c2d48a236176a17778d",
+      "state": "archived"
+    },
+    "DOC-0032": {
+      "content_review_state": "historical_only",
+      "domain": "product",
+      "id": "DOC-0032",
+      "kind": "historical",
+      "layer": "history",
+      "owner_role": "PM",
+      "path": "docs/history/2026-10-28-precanonical/bdd/05-conversational-discovery.feature",
+      "sha256": "fc3ed7b5faa2a39f0adc5838f98e1eedbc6c758a66e53c902943069f832ba6b2",
+      "state": "archived"
+    },
+    "DOC-0033": {
+      "content_review_state": "historical_only",
+      "domain": "product",
+      "id": "DOC-0033",
+      "kind": "historical",
+      "layer": "history",
+      "owner_role": "PM",
+      "path": "docs/history/2026-10-28-precanonical/bdd/06-branch-aware-itinerary.feature",
+      "sha256": "49dd0c6093201e0fe60ee8744fa294005d2448b835af3a3ea3dbc46e50a176cd",
+      "state": "archived"
+    },
+    "DOC-0034": {
+      "content_review_state": "historical_only",
+      "domain": "product",
+      "id": "DOC-0034",
+      "kind": "historical",
+      "layer": "history",
+      "owner_role": "PM",
+      "path": "docs/history/2026-10-28-precanonical/bdd/07-owner-assistant.feature",
+      "sha256": "2c7a74171694230f9bb3bbe00817238854929815b98fada5f98b6cd520136033",
+      "state": "archived"
+    },
+    "DOC-0035": {
+      "content_review_state": "historical_only",
+      "domain": "product",
+      "id": "DOC-0035",
+      "kind": "historical",
+      "layer": "history",
+      "owner_role": "PM",
+      "path": "docs/history/2026-10-28-precanonical/product-decision-tree.md",
+      "sha256": "e93926763609f4ab3574f81b694d4a2541341cc7062507592d581d73704f2a0d",
+      "state": "archived"
+    },
+    "DOC-0036": {
+      "content_review_state": "historical_only",
+      "domain": "product",
+      "id": "DOC-0036",
+      "kind": "historical",
+      "layer": "history",
+      "owner_role": "PM",
+      "path": "docs/history/2026-10-28-precanonical/product-overview-2026.md",
+      "sha256": "c8de67cc84cbe94e7ebef800f7a5569c297aaeeba3ba2978bef1f2a80d2a02a7",
+      "state": "archived"
+    },
+    "DOC-0037": {
+      "canonical_key": "product-change-ledger",
+      "content_review_state": "baseline_or_procedure_check",
+      "domain": "governance",
+      "id": "DOC-0037",
+      "kind": "decision_record",
+      "layer": "product",
+      "owner_role": "PM",
+      "path": "docs/history/CHANGELOG.md",
+      "sha256": "5a22668bb13b5fa6a4c7180642a08451a52b075fa0a3271911f93975d98a9bee",
+      "state": "current"
+    },
+    "DOC-0038": {
+      "content_review_state": "historical_only",
+      "domain": "governance",
+      "id": "DOC-0038",
+      "kind": "decision_record",
+      "layer": "product",
+      "owner_role": "PM",
+      "path": "docs/history/changes/CR-20261028-02.json",
+      "sha256": "6eb03bae6950b7b862b9170895446a7ce27170a8c637444017975b2efea0938b",
+      "state": "historical"
+    },
+    "DOC-0039": {
+      "content_review_state": "decision_pending",
+      "domain": "integrations",
+      "id": "DOC-0039",
+      "kind": "contract_map",
+      "layer": "external",
+      "owner_role": "engineering",
+      "path": "docs/integrations/place-provider-bridge.json",
+      "sha256": "a6ca4cee521fdaeec228eb0e5d0b37bd02b46900af58a79db557cdeb53e648fb",
+      "state": "proposed"
+    },
+    "DOC-0040": {
+      "content_review_state": "decision_pending",
+      "domain": "integrations",
+      "id": "DOC-0040",
+      "kind": "contract_map",
+      "layer": "external",
+      "owner_role": "engineering",
+      "path": "docs/integrations/place-provider-bridge.md",
+      "sha256": "ef12522a95566c27ba3f10d21f802c263a1c3615c3c09b3845f99aa6a019c979",
+      "state": "proposed"
+    },
+    "DOC-0041": {
+      "content_review_state": "decision_pending",
+      "domain": "integrations",
+      "id": "DOC-0041",
+      "kind": "design",
+      "layer": "external",
+      "owner_role": "engineering",
+      "path": "docs/integrations/place-provider-data-boundaries.md",
+      "sha256": "955152b7a88741013cc439635ec0a097000bf6d581ef0d3fca57d5eb05551359",
+      "state": "proposed"
+    },
+    "DOC-0042": {
+      "content_review_state": "decision_pending",
+      "domain": "knowledge",
+      "id": "DOC-0042",
+      "kind": "claim_registry",
+      "layer": "evidence",
+      "owner_role": "engineering",
+      "path": "docs/knowledge/claims.json",
+      "sha256": "b01d7b48568c217411abdb979de1c9ee6a78df65927e158d30df9493ca1aa667",
+      "state": "proposed"
+    },
+    "DOC-0043": {
+      "content_review_state": "decision_pending",
+      "domain": "planning",
+      "id": "DOC-0043",
+      "kind": "plan",
+      "layer": "product",
+      "owner_role": "PM",
+      "path": "docs/planning/feature-development-order.md",
+      "sha256": "a7422b5a9b7c53cfb757c6b69b7915fe3b76235dc9407e4edda83468a9276a56",
+      "state": "proposed"
+    },
+    "DOC-0044": {
+      "content_review_state": "decision_pending",
+      "domain": "planning",
+      "id": "DOC-0044",
+      "kind": "plan",
+      "layer": "product",
+      "owner_role": "PM",
+      "path": "docs/planning/feature-map-and-journeys.md",
+      "sha256": "6fb6906764244db4327d5f6a31eba463d26f7bddc6467b03f20ad4354edbb45f",
+      "state": "proposed"
+    },
+    "DOC-0045": {
+      "content_review_state": "decision_pending",
+      "domain": "platform",
+      "id": "DOC-0045",
+      "kind": "design",
+      "layer": "platform",
+      "owner_role": "engineering",
+      "path": "docs/platform/agentic-conversation-runtime.md",
+      "sha256": "e906814105b34d23015036094820cea34e8ae828f33df04b61d0544e004666c8",
+      "state": "proposed"
+    },
+    "DOC-0046": {
+      "content_review_state": "decision_pending",
+      "domain": "platform",
+      "id": "DOC-0046",
+      "kind": "design",
+      "layer": "platform",
+      "owner_role": "engineering",
+      "path": "docs/platform/api-flow-documentation-method.md",
+      "sha256": "8db51e5898630844aa711ef0f81de71655009ec3b21aa571a9f6ea6aabba66a6",
+      "state": "proposed"
+    },
+    "DOC-0047": {
+      "content_review_state": "decision_pending",
+      "domain": "platform",
+      "id": "DOC-0047",
+      "kind": "design",
+      "layer": "platform",
+      "owner_role": "engineering",
+      "path": "docs/platform/async-jobs-and-triggers.md",
+      "sha256": "3a007554d140c4a6cdb8fe9270ae4cfce9a27b4b9b5ca7ab3eea8599b796db7a",
+      "state": "proposed"
+    },
+    "DOC-0048": {
+      "content_review_state": "decision_pending",
+      "domain": "platform",
+      "id": "DOC-0048",
+      "kind": "design",
+      "layer": "platform",
+      "owner_role": "engineering",
+      "path": "docs/platform/technical-architecture-2026.md",
+      "sha256": "ffcd4fe73ad9717aeec88f179308f1427f5d958a7159e758eece303ec53a2b88",
+      "state": "proposed"
+    },
+    "DOC-0049": {
+      "content_review_state": "decision_pending",
+      "domain": "platform",
+      "id": "DOC-0049",
+      "kind": "design",
+      "layer": "platform",
+      "owner_role": "engineering",
+      "path": "docs/platform/use-case-runtime-flows.md",
+      "sha256": "df041abba031a8fca755cbd852bd053bc2c0dee1f3bc66ac1320f8d2267a4de2",
+      "state": "proposed"
+    },
+    "DOC-0050": {
+      "content_review_state": "decision_pending_and_source_recheck_required",
+      "domain": "research",
+      "id": "DOC-0050",
+      "kind": "research_and_proposal",
+      "layer": "china",
+      "owner_role": "engineering",
+      "path": "docs/research/china/china-place-source-strategy.md",
+      "sha256": "729cdce33f300e53145b4f122473f10a68bf56d0d8381e54a15531c77f1a54bc",
+      "state": "proposed"
+    },
+    "DOC-0051": {
+      "content_review_state": "source_recheck_required",
+      "domain": "research",
+      "id": "DOC-0051",
+      "kind": "research",
+      "layer": "china",
+      "owner_role": "engineering",
+      "path": "docs/research/china/china-reservation-and-queue-channels.md",
+      "sha256": "afbcee96d09d8aca6329ab18f637f740589ec722c8dc89bc90d7b9909d4f6228",
+      "state": "evidence"
+    },
+    "DOC-0052": {
+      "content_review_state": "source_recheck_required",
+      "domain": "research",
+      "id": "DOC-0052",
+      "kind": "research",
+      "layer": "china",
+      "owner_role": "engineering",
+      "path": "docs/research/china/china-traveler-field-research.md",
+      "sha256": "7bd149516e5db3309edb62bf4c81908011a1121f3f3dbe10db2c3effcf7502f1",
+      "state": "evidence"
+    },
+    "DOC-0053": {
+      "content_review_state": "decision_pending_and_source_recheck_required",
+      "domain": "research",
+      "id": "DOC-0053",
+      "kind": "research_and_proposal",
+      "layer": "data",
+      "owner_role": "engineering",
+      "path": "docs/research/data/data-rights-and-research-plan-2026.md",
+      "sha256": "e197a9e0f4135a791feaca54900a8085ab8a7e2dabd2a65b21ae6ac2157ec438",
+      "state": "proposed"
+    },
+    "DOC-0054": {
+      "content_review_state": "source_recheck_required",
+      "domain": "research",
+      "id": "DOC-0054",
+      "kind": "research",
+      "layer": "data",
+      "owner_role": "engineering",
+      "path": "docs/research/data/statistical-linkage-pilot-2026.md",
+      "sha256": "ef7e46d2d2f8808c71ea92e7484951a27b337622245e626ace41ba5f459c89da",
+      "state": "evidence"
+    },
+    "DOC-0055": {
+      "content_review_state": "source_recheck_required",
+      "domain": "research",
+      "id": "DOC-0055",
+      "kind": "research",
+      "layer": "inbound",
+      "owner_role": "engineering",
+      "path": "docs/research/inbound/inbound-taste-expectation-research-2026.md",
+      "sha256": "810d141273b79c7bc695ba11df43b02f250571888e4b4c28826e8aea752f5eeb",
+      "state": "evidence"
+    },
+    "DOC-0056": {
+      "content_review_state": "source_recheck_required",
+      "domain": "research",
+      "id": "DOC-0056",
+      "kind": "research",
+      "layer": "inbound",
+      "owner_role": "engineering",
+      "path": "docs/research/inbound/inbound-traveler-friction-by-market-2026.md",
+      "sha256": "18420a24038beaee1fd8ee53b193c2837f5c5d2f145265a9851a3965216d9a46",
+      "state": "evidence"
+    },
+    "DOC-0057": {
+      "content_review_state": "decision_pending_and_source_recheck_required",
+      "domain": "research",
+      "id": "DOC-0057",
+      "kind": "research_and_proposal",
+      "layer": "integrations",
+      "owner_role": "engineering",
+      "path": "docs/research/integrations/api-mcp-integration-plan-2026.md",
+      "sha256": "9f0434ac34293291a571fc1eddeca814076efcdc42fbe10dc1f2fad4dbe5d226",
+      "state": "proposed"
+    },
+    "DOC-0058": {
+      "content_review_state": "decision_pending_and_source_recheck_required",
+      "domain": "research",
+      "id": "DOC-0058",
+      "kind": "research_and_proposal",
+      "layer": "owner",
+      "owner_role": "engineering",
+      "path": "docs/research/owner/owner-assistant-and-channel-publishing-2026.md",
+      "sha256": "9f7ae3d8e0747e61bbc71b070ce60b39e5d691bc93bd3667dd08b6735b04054b",
+      "state": "proposed"
+    },
+    "DOC-0059": {
+      "content_review_state": "source_recheck_required",
+      "domain": "research",
+      "id": "DOC-0059",
+      "kind": "research",
+      "layer": "owner",
+      "owner_role": "engineering",
+      "path": "docs/research/owner/owner-dietary-payment-research-2026.md",
+      "sha256": "4c21d0b58a3e3b0a2b15f32d831162842a40c5e2c4013e29a8d995a048569771",
+      "state": "evidence"
+    },
+    "DOC-0060": {
+      "content_review_state": "decision_pending_and_source_recheck_required",
+      "domain": "research",
+      "id": "DOC-0060",
+      "kind": "research_and_proposal",
+      "layer": "synthesis",
+      "owner_role": "engineering",
+      "path": "docs/research/synthesis/research-to-service-interactions-2026.md",
+      "sha256": "394807d2053f8f1a31a7aab5ef0433874c9913998297d4b99c2d4bde3d2cf039",
+      "state": "proposed"
+    },
+    "DOC-0061": {
+      "content_review_state": "decision_pending_and_source_recheck_required",
+      "domain": "research",
+      "id": "DOC-0061",
+      "kind": "research_and_proposal",
+      "layer": "technology",
+      "owner_role": "engineering",
+      "path": "docs/research/technology/place-search-and-review-architecture.md",
+      "sha256": "e5870b41b42bf7bdf4c783c32d90bf9234adfec4aab5c80f4b51483673c33eee",
+      "state": "proposed"
+    },
+    "DOC-0062": {
+      "content_review_state": "source_recheck_required",
+      "domain": "research",
+      "id": "DOC-0062",
+      "kind": "research",
+      "layer": "visit",
+      "owner_role": "engineering",
+      "path": "docs/research/visit/booking-and-transit-friction-2026.md",
+      "sha256": "59f9881a6f2dab2177225ad0298b67c46ebe8f4d885ab418169751a61a80713b",
+      "state": "evidence"
+    },
+    "DOC-0063": {
+      "canonical_key": "product-requirements",
+      "content_review_state": "baseline_or_procedure_check",
+      "domain": "product",
+      "id": "DOC-0063",
+      "kind": "product_spec",
+      "layer": "product",
+      "owner_role": "PM",
+      "path": "docs/service-requirements.md",
+      "sha256": "eec857e5f779c00a701ed6b80a2c64ea21192b55f40672d400b2df8ea1f1981f",
+      "state": "current"
+    },
+    "EX-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "EX-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "EX-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "EX-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "EX-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "EX-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "EX-07": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "EX-08": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "EX-09": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "EX-10": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "EX-11": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-07": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-08": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-09": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-10": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-11": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-12": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-13": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-14": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-15": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-16": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-17": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "F-18": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "G-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "G-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "G-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "G-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "G-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "G-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "G-07": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "G-08": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "J-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "J-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "J-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "J-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "J-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "J-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "J-07": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "J-08": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "J-09": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "J-10": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "M-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "M-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "M-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "M-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "M-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "M-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "O-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "O-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "O-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "O-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "O-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "O-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "O-07": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "O-08": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "O-09": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "O-10": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "O-11": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "O-12": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "O-13": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "P-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "P-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "P-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "R-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "R-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "R-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "R-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "R-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "R-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "R-07": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-001": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-002": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-003": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-004": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-005": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-006": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-007": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-008": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-009": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-010": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-011": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-012": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-013": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-014": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-015": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-016": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-017": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "REL-018": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "SEC-00": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "SEC-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "SEC-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "SEC-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "SEC-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "SEC-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "SEC-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "SEC-07": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "SEC-08": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "SEC-09": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "SEC-10": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "T-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "T-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "T-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "T-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "T-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "T-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "T-07": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "T-08": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-07": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-08": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-09": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-10": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-11": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-12": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-13": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-14": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "TERM-15": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "U-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "U-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "U-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "U-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "U-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "U-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "U-07": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "U-08": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "U-09": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "UC-01": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "UC-02": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "UC-03": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "UC-04": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "UC-05": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "UC-06": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "UC-07": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "UC-08": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "UC-09": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "UC-10": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "UC-11": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "UC-12": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    },
+    "UC-13": {
+      "kind": "spec_unit",
+      "path": "docs/service-requirements.md"
+    }
+  },
+  "schema_version": 1
+}

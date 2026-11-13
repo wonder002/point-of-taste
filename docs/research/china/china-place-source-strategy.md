@@ -2,7 +2,7 @@
 
 상태: PM 권장안 · 2026-10-21 · 공급자 계약 전
 
-이 문서는 [플레이스 검색·저장·방문 인증 리뷰 설계](place-search-and-review-architecture.md)의 중국 적용안이다. **권장 선택: 중국 본토 식당 POI의 우선 협의·검증 대상은 高德地图(Amap), 대체 기술 검증 대상은 腾讯位置服务(Tencent Location Services)**다. 계약·계정·저장권이 확보되기 전에는 어느 공급자도 자체 식당 데이터베이스의 원천으로 간주하지 않는다. 메뉴와 리뷰 원문은 별도 권리와 원천이 필요하다.
+이 문서는 [플레이스 검색·저장·방문 인증 리뷰 설계](../technology/place-search-and-review-architecture.md)의 중국 적용안이다. **권장 선택: 중국 본토 식당 POI의 우선 협의·검증 대상은 高德地图(Amap), 대체 기술 검증 대상은 腾讯位置服务(Tencent Location Services)**다. 계약·계정·저장권이 확보되기 전에는 어느 공급자도 자체 식당 데이터베이스의 원천으로 간주하지 않는다. 메뉴와 리뷰 원문은 별도 권리와 원천이 필요하다.
 
 중국 식당의 실제 예약·웨이팅 방법은 장소 공급자와 별도로 [중국 예약·웨이팅 채널 조사](china-reservation-and-queue-channels.md)에서 다룬다.
 한국인 여행 후기에서 드러난 지점 식별·앱 사용·주문 문제는 [중국 여행자 현장 조사](china-traveler-field-research.md)에 정리했다.

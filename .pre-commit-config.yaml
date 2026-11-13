@@ -7,3 +7,9 @@ repos:
         language: system
         pass_filenames: false
         always_run: true
+      - id: point-of-taste-doc-graph
+        name: Point of Taste document catalog and relation integrity
+        entry: python3 scripts/doc_graph.py check
+        language: system
+        pass_filenames: false
+        always_run: true

@@ -1,0 +1,645 @@
+{
+  "schema_version": 1,
+  "description": "Point of Taste document inventory; classification is an audit, not a product decision.",
+  "documents": [
+    {
+      "id": "DOC-0001",
+      "path": "docs/README.md",
+      "kind": "index",
+      "state": "current",
+      "domain": "governance",
+      "layer": "navigation",
+      "owner_role": "PM",
+      "canonical_key": "documentation-entrypoint",
+      "content_review_state": "baseline_or_procedure_check"
+    },
+    {
+      "id": "DOC-0002",
+      "path": "docs/architecture/place-query-routing-v2.architecture.json",
+      "kind": "diagram_source",
+      "state": "proposed",
+      "domain": "architecture",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0003",
+      "path": "docs/architecture/place-query-routing.html",
+      "kind": "generated",
+      "state": "generated",
+      "domain": "architecture",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "content_review_state": "derived_artifact"
+    },
+    {
+      "id": "DOC-0004",
+      "path": "docs/architecture/point-of-taste.architecture.html",
+      "kind": "generated",
+      "state": "generated",
+      "domain": "architecture",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "content_review_state": "derived_artifact"
+    },
+    {
+      "id": "DOC-0005",
+      "path": "docs/architecture/point-of-taste.architecture.json",
+      "kind": "diagram_source",
+      "state": "proposed",
+      "domain": "architecture",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0006",
+      "path": "docs/architecture/point-of-taste.architecture.visual-check.1440x900.dark.png",
+      "kind": "generated",
+      "state": "generated",
+      "domain": "architecture",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "content_review_state": "derived_artifact"
+    },
+    {
+      "id": "DOC-0007",
+      "path": "docs/architecture/point-of-taste.architecture.visual-check.1440x900.light.png",
+      "kind": "generated",
+      "state": "generated",
+      "domain": "architecture",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "content_review_state": "derived_artifact"
+    },
+    {
+      "id": "DOC-0008",
+      "path": "docs/architecture/point-of-taste.architecture.visual-check.2048x1320.dark.png",
+      "kind": "generated",
+      "state": "generated",
+      "domain": "architecture",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "content_review_state": "derived_artifact"
+    },
+    {
+      "id": "DOC-0009",
+      "path": "docs/architecture/point-of-taste.architecture.visual-check.2048x1320.light.png",
+      "kind": "generated",
+      "state": "generated",
+      "domain": "architecture",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "content_review_state": "derived_artifact"
+    },
+    {
+      "id": "DOC-0010",
+      "path": "docs/architecture/point-of-taste.architecture.visual-check.html",
+      "kind": "generated",
+      "state": "generated",
+      "domain": "architecture",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "content_review_state": "derived_artifact"
+    },
+    {
+      "id": "DOC-0011",
+      "path": "docs/architecture/point-of-taste.architecture.visual-check.json",
+      "kind": "generated",
+      "state": "generated",
+      "domain": "architecture",
+      "layer": "visual",
+      "owner_role": "engineering",
+      "content_review_state": "derived_artifact"
+    },
+    {
+      "id": "DOC-0012",
+      "path": "docs/chain-aware-itinerary-planning.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "visit",
+      "layer": "product",
+      "owner_role": "PM",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0013",
+      "path": "docs/code-map.json",
+      "kind": "mapping",
+      "state": "current",
+      "domain": "governance",
+      "layer": "index",
+      "owner_role": "engineering",
+      "content_review_state": "baseline_or_procedure_check",
+      "canonical_key": "code-document-map"
+    },
+    {
+      "id": "DOC-0014",
+      "path": "docs/engineering/problems/PROB-20261029-01.md",
+      "kind": "problem_record",
+      "state": "historical",
+      "domain": "engineering",
+      "layer": "governance",
+      "owner_role": "engineering",
+      "content_review_state": "historical_only"
+    },
+    {
+      "id": "DOC-0015",
+      "path": "docs/features/discovery/personalization-and-graph-decisions.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "discovery",
+      "layer": "application",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0016",
+      "path": "docs/features/place/place-entry-application-flows.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "place",
+      "layer": "application",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0017",
+      "path": "docs/features/place/place-provider-fallback-design.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "place",
+      "layer": "application",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0018",
+      "path": "docs/features/place/place-query-capabilities-and-class-design.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "place",
+      "layer": "application",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0019",
+      "path": "docs/features/place/place-search-architecture-options.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "place",
+      "layer": "application",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0020",
+      "path": "docs/features/place/place-search-registration-flows.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "place",
+      "layer": "application",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0021",
+      "path": "docs/features/place/technical-place-use-cases.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "place",
+      "layer": "application",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0022",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "review",
+      "layer": "application",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0023",
+      "path": "docs/features/review/review-pipeline-architecture.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "review",
+      "layer": "application",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0024",
+      "path": "docs/generated/spec-index.json",
+      "kind": "generated",
+      "state": "generated",
+      "domain": "governance",
+      "layer": "index",
+      "owner_role": "engineering",
+      "content_review_state": "derived_artifact"
+    },
+    {
+      "id": "DOC-0025",
+      "path": "docs/governance/engineering-harness-learning.md",
+      "kind": "guide",
+      "state": "proposed",
+      "domain": "governance",
+      "layer": "governance",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0026",
+      "path": "docs/governance/spec-harness-and-wiki.md",
+      "kind": "guide",
+      "state": "current",
+      "domain": "governance",
+      "layer": "governance",
+      "owner_role": "engineering",
+      "content_review_state": "baseline_or_procedure_check",
+      "canonical_key": "spec-governance-guide"
+    },
+    {
+      "id": "DOC-0027",
+      "path": "docs/history/2026-10-28-precanonical/README.md",
+      "kind": "historical",
+      "state": "archived",
+      "domain": "product",
+      "layer": "history",
+      "owner_role": "PM",
+      "content_review_state": "historical_only"
+    },
+    {
+      "id": "DOC-0028",
+      "path": "docs/history/2026-10-28-precanonical/bdd/01-find.feature",
+      "kind": "historical",
+      "state": "archived",
+      "domain": "product",
+      "layer": "history",
+      "owner_role": "PM",
+      "content_review_state": "historical_only"
+    },
+    {
+      "id": "DOC-0029",
+      "path": "docs/history/2026-10-28-precanonical/bdd/02-discover-understand.feature",
+      "kind": "historical",
+      "state": "archived",
+      "domain": "product",
+      "layer": "history",
+      "owner_role": "PM",
+      "content_review_state": "historical_only"
+    },
+    {
+      "id": "DOC-0030",
+      "path": "docs/history/2026-10-28-precanonical/bdd/03-access.feature",
+      "kind": "historical",
+      "state": "archived",
+      "domain": "product",
+      "layer": "history",
+      "owner_role": "PM",
+      "content_review_state": "historical_only"
+    },
+    {
+      "id": "DOC-0031",
+      "path": "docs/history/2026-10-28-precanonical/bdd/04-contribution-trust.feature",
+      "kind": "historical",
+      "state": "archived",
+      "domain": "product",
+      "layer": "history",
+      "owner_role": "PM",
+      "content_review_state": "historical_only"
+    },
+    {
+      "id": "DOC-0032",
+      "path": "docs/history/2026-10-28-precanonical/bdd/05-conversational-discovery.feature",
+      "kind": "historical",
+      "state": "archived",
+      "domain": "product",
+      "layer": "history",
+      "owner_role": "PM",
+      "content_review_state": "historical_only"
+    },
+    {
+      "id": "DOC-0033",
+      "path": "docs/history/2026-10-28-precanonical/bdd/06-branch-aware-itinerary.feature",
+      "kind": "historical",
+      "state": "archived",
+      "domain": "product",
+      "layer": "history",
+      "owner_role": "PM",
+      "content_review_state": "historical_only"
+    },
+    {
+      "id": "DOC-0034",
+      "path": "docs/history/2026-10-28-precanonical/bdd/07-owner-assistant.feature",
+      "kind": "historical",
+      "state": "archived",
+      "domain": "product",
+      "layer": "history",
+      "owner_role": "PM",
+      "content_review_state": "historical_only"
+    },
+    {
+      "id": "DOC-0035",
+      "path": "docs/history/2026-10-28-precanonical/product-decision-tree.md",
+      "kind": "historical",
+      "state": "archived",
+      "domain": "product",
+      "layer": "history",
+      "owner_role": "PM",
+      "content_review_state": "historical_only"
+    },
+    {
+      "id": "DOC-0036",
+      "path": "docs/history/2026-10-28-precanonical/product-overview-2026.md",
+      "kind": "historical",
+      "state": "archived",
+      "domain": "product",
+      "layer": "history",
+      "owner_role": "PM",
+      "content_review_state": "historical_only"
+    },
+    {
+      "id": "DOC-0037",
+      "path": "docs/history/CHANGELOG.md",
+      "kind": "decision_record",
+      "state": "current",
+      "domain": "governance",
+      "layer": "product",
+      "owner_role": "PM",
+      "content_review_state": "baseline_or_procedure_check",
+      "canonical_key": "product-change-ledger"
+    },
+    {
+      "id": "DOC-0038",
+      "path": "docs/history/changes/CR-20261028-02.json",
+      "kind": "decision_record",
+      "state": "historical",
+      "domain": "governance",
+      "layer": "product",
+      "owner_role": "PM",
+      "content_review_state": "historical_only"
+    },
+    {
+      "id": "DOC-0039",
+      "path": "docs/integrations/place-provider-bridge.json",
+      "kind": "contract_map",
+      "state": "proposed",
+      "domain": "integrations",
+      "layer": "external",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0040",
+      "path": "docs/integrations/place-provider-bridge.md",
+      "kind": "contract_map",
+      "state": "proposed",
+      "domain": "integrations",
+      "layer": "external",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0041",
+      "path": "docs/integrations/place-provider-data-boundaries.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "integrations",
+      "layer": "external",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0042",
+      "path": "docs/knowledge/claims.json",
+      "kind": "claim_registry",
+      "state": "proposed",
+      "domain": "knowledge",
+      "layer": "evidence",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0043",
+      "path": "docs/planning/feature-development-order.md",
+      "kind": "plan",
+      "state": "proposed",
+      "domain": "planning",
+      "layer": "product",
+      "owner_role": "PM",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0044",
+      "path": "docs/planning/feature-map-and-journeys.md",
+      "kind": "plan",
+      "state": "proposed",
+      "domain": "planning",
+      "layer": "product",
+      "owner_role": "PM",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0045",
+      "path": "docs/platform/agentic-conversation-runtime.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "platform",
+      "layer": "platform",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0046",
+      "path": "docs/platform/api-flow-documentation-method.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "platform",
+      "layer": "platform",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0047",
+      "path": "docs/platform/async-jobs-and-triggers.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "platform",
+      "layer": "platform",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0048",
+      "path": "docs/platform/technical-architecture-2026.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "platform",
+      "layer": "platform",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0049",
+      "path": "docs/platform/use-case-runtime-flows.md",
+      "kind": "design",
+      "state": "proposed",
+      "domain": "platform",
+      "layer": "platform",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending"
+    },
+    {
+      "id": "DOC-0050",
+      "path": "docs/research/china/china-place-source-strategy.md",
+      "kind": "research_and_proposal",
+      "state": "proposed",
+      "domain": "research",
+      "layer": "china",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending_and_source_recheck_required"
+    },
+    {
+      "id": "DOC-0051",
+      "path": "docs/research/china/china-reservation-and-queue-channels.md",
+      "kind": "research",
+      "state": "evidence",
+      "domain": "research",
+      "layer": "china",
+      "owner_role": "engineering",
+      "content_review_state": "source_recheck_required"
+    },
+    {
+      "id": "DOC-0052",
+      "path": "docs/research/china/china-traveler-field-research.md",
+      "kind": "research",
+      "state": "evidence",
+      "domain": "research",
+      "layer": "china",
+      "owner_role": "engineering",
+      "content_review_state": "source_recheck_required"
+    },
+    {
+      "id": "DOC-0053",
+      "path": "docs/research/data/data-rights-and-research-plan-2026.md",
+      "kind": "research_and_proposal",
+      "state": "proposed",
+      "domain": "research",
+      "layer": "data",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending_and_source_recheck_required"
+    },
+    {
+      "id": "DOC-0054",
+      "path": "docs/research/data/statistical-linkage-pilot-2026.md",
+      "kind": "research",
+      "state": "evidence",
+      "domain": "research",
+      "layer": "data",
+      "owner_role": "engineering",
+      "content_review_state": "source_recheck_required"
+    },
+    {
+      "id": "DOC-0055",
+      "path": "docs/research/inbound/inbound-taste-expectation-research-2026.md",
+      "kind": "research",
+      "state": "evidence",
+      "domain": "research",
+      "layer": "inbound",
+      "owner_role": "engineering",
+      "content_review_state": "source_recheck_required"
+    },
+    {
+      "id": "DOC-0056",
+      "path": "docs/research/inbound/inbound-traveler-friction-by-market-2026.md",
+      "kind": "research",
+      "state": "evidence",
+      "domain": "research",
+      "layer": "inbound",
+      "owner_role": "engineering",
+      "content_review_state": "source_recheck_required"
+    },
+    {
+      "id": "DOC-0057",
+      "path": "docs/research/integrations/api-mcp-integration-plan-2026.md",
+      "kind": "research_and_proposal",
+      "state": "proposed",
+      "domain": "research",
+      "layer": "integrations",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending_and_source_recheck_required"
+    },
+    {
+      "id": "DOC-0058",
+      "path": "docs/research/owner/owner-assistant-and-channel-publishing-2026.md",
+      "kind": "research_and_proposal",
+      "state": "proposed",
+      "domain": "research",
+      "layer": "owner",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending_and_source_recheck_required"
+    },
+    {
+      "id": "DOC-0059",
+      "path": "docs/research/owner/owner-dietary-payment-research-2026.md",
+      "kind": "research",
+      "state": "evidence",
+      "domain": "research",
+      "layer": "owner",
+      "owner_role": "engineering",
+      "content_review_state": "source_recheck_required"
+    },
+    {
+      "id": "DOC-0060",
+      "path": "docs/research/synthesis/research-to-service-interactions-2026.md",
+      "kind": "research_and_proposal",
+      "state": "proposed",
+      "domain": "research",
+      "layer": "synthesis",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending_and_source_recheck_required"
+    },
+    {
+      "id": "DOC-0061",
+      "path": "docs/research/technology/place-search-and-review-architecture.md",
+      "kind": "research_and_proposal",
+      "state": "proposed",
+      "domain": "research",
+      "layer": "technology",
+      "owner_role": "engineering",
+      "content_review_state": "decision_pending_and_source_recheck_required"
+    },
+    {
+      "id": "DOC-0062",
+      "path": "docs/research/visit/booking-and-transit-friction-2026.md",
+      "kind": "research",
+      "state": "evidence",
+      "domain": "research",
+      "layer": "visit",
+      "owner_role": "engineering",
+      "content_review_state": "source_recheck_required"
+    },
+    {
+      "id": "DOC-0063",
+      "path": "docs/service-requirements.md",
+      "kind": "product_spec",
+      "state": "current",
+      "domain": "product",
+      "layer": "product",
+      "owner_role": "PM",
+      "canonical_key": "product-requirements",
+      "content_review_state": "baseline_or_procedure_check"
+    }
+  ],
+  "audit": {
+    "date": "2026-11-02",
+    "scope": "Full file inventory, role classification and local-link integrity. External factual claims were not all revalidated."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "mappings": [
+    {
+      "glob": "scripts/spec_graph.py",
+      "documents": ["docs/service-requirements.md", "docs/governance/spec-harness-and-wiki.md"]
+    },
+    {
+      "glob": "scripts/check_product_spec.py",
+      "documents": ["docs/service-requirements.md", "docs/governance/spec-harness-and-wiki.md"]
+    },
+    {
+      "glob": "scripts/doc_graph.py",
+      "documents": ["docs/governance/spec-harness-and-wiki.md"]
+    }
+  ]
+}

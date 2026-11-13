@@ -1,6 +1,6 @@
 # 제품 명세 하네스와 LLM 위키 운영안
 
-작성일: 2026-10-28 · 성격: **운영 설명서**. 현재 제품 규칙은 [POT-SPEC 정본](service-requirements.md)에만 있다. 이 문서는 정본의 9~10절을 실행하는 도구와 절차를 설명한다.
+작성일: 2026-10-28 · 성격: **운영 설명서**. 현재 제품 규칙은 [POT-SPEC 정본](../service-requirements.md)에만 있다. 이 문서는 정본의 9~10절을 실행하는 도구와 절차를 설명한다.
 
 ## 1. 왜 문서 전체보다 단위가 필요한가
 
@@ -42,7 +42,7 @@ flowchart LR
 5. `docs/history/changes/CR-*.json`에 변경 전 커밋과 기계 판독 diff를 저장하고, `CHANGELOG.md`에 문제·대안·결정 이유·출처 신뢰도·결정자·미결 사항을 적는다. 패치 노트의 `base_ref`가 직전 정본 커밋이 아니면 검사가 실패한다.
 6. `python3 scripts/check_product_spec.py`와 `uvx pre-commit run --all-files`를 실행한 뒤 정본·CR·파생 인덱스를 한 Git 커밋으로 묶는다. 다른 브랜치가 먼저 정본을 바꿨으면 새 기준판에서 diff와 CR을 다시 계산한다.
 
-예: `TERM-06`이 바뀌면 현재 그래프의 직접 검토 대상은 `D-09`, 다음 단계는 `UC-05`·`EX-07`이다. 실제 변경이 이 세 단위의 문구 수정까지 요구하는지는 사람이 판단한다. [CR-20261028-02의 전체 단위·관계 패치](history/changes/CR-20261028-02.json)가 실제 예다.
+예: `TERM-06`이 바뀌면 현재 그래프의 직접 검토 대상은 `D-09`, 다음 단계는 `UC-05`·`EX-07`이다. 실제 변경이 이 세 단위의 문구 수정까지 요구하는지는 사람이 판단한다. [CR-20261028-02의 전체 단위·관계 패치](../history/changes/CR-20261028-02.json)가 실제 예다.
 
 ## 4. LLM 위키의 범위
 
@@ -70,3 +70,35 @@ python3 scripts/spec_graph.py check
 | [Microsoft GraphRAG](https://github.com/microsoft/graphrag/blob/main/docs/index/methods.md) | LLM 기반 개체·관계 추출과 커뮤니티 요약. 표준 색인은 비용이 들고 빠른 방식은 노이즈가 큼 | **보류:** 현재 소규모 명시 단위에는 재현 가능한 파서가 더 적합. 조사 문서가 커지고 한국어·중국어 관계 추출의 정확도를 평가할 때 실험 |
 
 이 저장소에는 아직 Git 원격이 없다. 따라서 GitHub의 [필수 상태 검사](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches?apiVersion=2022-11-28)를 현재 활성화할 수 없다. 원격을 연결하면 동일한 스크립트를 CI로 실행하고 정본 변경에 필수 검사·담당자 검토를 적용한다. 로컬 `pre-commit`은 빠른 피드백, CI는 우회하기 어려운 합병 게이트를 담당한다.
+
+## 6. 문서 간 관계와 내용 최신성 확장
+
+[문서 진입점](../README.md)에서 기능별 세로 흐름과 플랫폼·공급자·연구의 가로 관점을 제공한다. [목록](../catalog.json)은 각 파일의 종류·상태·소유 역할을 기록하고, `scripts/doc_graph.py`는 상대 링크와 POT-SPEC ID 참조를 읽어 [파생 그래프](../generated/doc-graph.json)를 만든다. 파생 그래프를 손으로 고치지 않는다. 한 주제의 현재 정본은 `canonical_key`로 한 개만 허용한다.
+
+`DOC-0001` 같은 문서 ID는 경로를 바꿔도 유지한다. 새 파일에는 다음 미사용 ID를 부여하며 기존 ID를 다른 문서에 재사용하지 않는다. 목록의 `content_review_state`는 분류 감사의 결과다. `source_recheck_required`는 링크가 살아 있어도 근거의 판본·적용 범위가 아직 확인되지 않았다는 뜻이다.
+
+```text
+python3 scripts/doc_graph.py build
+python3 scripts/doc_graph.py check
+python3 scripts/doc_graph.py related UC-01 --depth 2
+python3 scripts/doc_graph.py related scripts/spec_graph.py
+python3 scripts/doc_graph.py changed
+```
+
+코드와 문서의 명시적 관계는 [코드 매핑](../code-map.json)에 `glob → 문서`로 적는다. 새 코드 모듈이 생기면 구현한 POT-SPEC·UC ID를 코드 변경 또는 작업 기록에 남기고 매핑을 확장한다. 검색 결과는 **검토할 후보**이지 구현 일치의 증명이 아니다.
+
+[주장 목록](../knowledge/claims.json)은 권리·공급자 기능처럼 결정에 영향을 주는 일부 외부 사실의 출처, 적용 범위, 마지막 확인일, 재검토 계기를 관리한다. 지금의 세 항목은 시범 연결이며 `needs_review`·`unresolved`로 표시했다. 전체 연구의 사실 검증이 완료됐다는 뜻이 아니다. 출처 판본이 달라지면 연결된 주장·설계·UC를 검토하고, 사람의 판정 전에는 제품·기술 결정을 자동 변경하지 않는다. 이는 출처 메타데이터와 관계를 읽기 모델로 만드는 [Backstage Catalog](https://backstage.io/docs/features/software-catalog/creating-the-catalog-graph/)의 원리와 닮았으나, 이 저장소에서는 별도 서버 없이 JSON 인덱스로 시작한다. [GraphRAG](https://github.com/microsoft/graphrag/blob/main/docs/index/overview.md)의 LLM 관계 추출은 출처 연결의 회수율·오탐을 검증할 연구 규모가 생길 때 재평가한다.
+
+문서 변경 시 `PostToolUse` 훅은 관련 후보를 알리고, Git `pre-commit`은 정본·목록·링크·파생 그래프의 구조 오류를 검사한다. 훅은 편집 결과를 되돌리지 못하고, 커밋 전 검사는 우회할 수 있으므로 원격 저장소가 생기면 동일 검사를 CI에도 둔다. 의미의 최신성, 정책 충돌, 외부 사용권은 자동 검사 범위 밖이다.
+
+### 프로젝트 문서 그래프 방식 비교
+
+| 방식 | 공식 사례에서 확인한 기능 | 이 저장소의 적용 |
+| --- | --- | --- |
+| [Backstage Software Catalog](https://backstage.io/docs/features/software-catalog/) | 코드와 함께 둔 메타데이터로 소유자·서비스·API 관계를 수집. [그래프 생성 설명](https://backstage.io/docs/features/software-catalog/creating-the-catalog-graph/)은 카탈로그를 원천의 읽기 모델로 본다 | **관계·소유 메타데이터 방식 채택**, 서버 제품은 설치하지 않음 |
+| [Foam](https://github.com/foambubble/foam/blob/main/docs/index.md) | Markdown 링크·백링크·그래프 뷰로 연구 노트 탐색 | 편집기 탐색 도구로 선택 가능. 링크만으로 효력·근거 최신성을 결정하지 않음 |
+| [Microsoft GraphRAG](https://github.com/microsoft/graphrag/blob/main/docs/index/overview.md) | 비정형 텍스트에서 개체·관계·주장을 추출하고 검색용 파생 테이블 생성 | 출처·결정 관계의 자동 추출은 보류. 명시 링크의 누락 탐지 실험에만 향후 검토 |
+| [Graphiti](https://help.getzep.com/v2/graphiti/core-concepts/adding-episodes) | 시간과 출처를 포함하는 episode 기반 관계 | 시간에 따라 변하는 주장에는 참고할 만하나 현재 문서 규모에는 운영 부담이 큼 |
+| 저장소 내 JSON 그래프 | POT-SPEC 단위와 문서 목록·링크·핵심 주장 3개를 결정적으로 색인 | **현재 채택**. 파일이 원천이며 인덱스는 재생성 가능 |
+
+LLM은 검색 결과를 읽고 문서 요약·영향 후보를 제안할 수 있다. `needs_review`를 `current`로 승격하거나 새 출처 관계를 확정하는 권한은 갖지 않는다. 이 경계를 유지해야 생성된 “LLM 위키”가 제품·공급자 권한의 두 번째 정본이 되지 않는다.

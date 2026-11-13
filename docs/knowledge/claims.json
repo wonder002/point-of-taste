@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "description": "Decision-bearing external claims only. A source change triggers review; it never changes product policy automatically.",
+  "claims": [
+    {
+      "id": "CLM-PLACE-GOOGLE-ID",
+      "text": "Google Places place ID has a documented storage exception; other Places content has separate restrictions.",
+      "state": "needs_review",
+      "scope": "Google Places New, global place linking",
+      "source_url": "https://developers.google.com/maps/documentation/places/web-service/place-id",
+      "source_type": "provider_official",
+      "last_checked_at": "2026-11-01",
+      "review_trigger": "Places terms or place ID policy changes; launch contract review",
+      "documents": ["docs/integrations/place-provider-bridge.md", "docs/integrations/place-provider-data-boundaries.md"],
+      "spec_refs": ["UC-01", "UC-08"]
+    },
+    {
+      "id": "CLM-PLACE-NAVER-ID",
+      "text": "The public NAVER local search response does not document a stable place ID and ID detail endpoint.",
+      "state": "needs_review",
+      "scope": "NAVER API HUB local search, Korea",
+      "source_url": "https://api.ncloud-docs.com/docs/naver-api-hub-search-local.md",
+      "source_type": "provider_official",
+      "last_checked_at": "2026-11-01",
+      "review_trigger": "API HUB reference changes or provider grants a separate place ID interface",
+      "documents": ["docs/integrations/place-provider-bridge.md"],
+      "spec_refs": ["UC-01"]
+    },
+    {
+      "id": "CLM-PLACE-AMAP-RETENTION",
+      "text": "Amap POI ID lookup exists; durable storage permission remains unconfirmed for this service.",
+      "state": "unresolved",
+      "scope": "Amap POI 2.0, mainland China",
+      "source_url": "https://lbs.amap.com/api/webservice/guide/api/newpoisearch",
+      "source_type": "provider_official",
+      "last_checked_at": "2026-11-01",
+      "review_trigger": "Provider written permission or terms change",
+      "documents": ["docs/integrations/place-provider-bridge.md", "docs/research/china/china-place-source-strategy.md"],
+      "spec_refs": ["UC-01", "UC-08"]
+    }
+  ]
+}

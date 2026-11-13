@@ -1,6 +1,6 @@
 # 식당 주인 공지·피드백, 식이 정보, 방한 관광객 결제 마찰
 
-조사·작성일: 2026-10-25. 이 문서는 [방한 여행자 불편 조사](inbound-traveler-friction-by-market-2026.md)와 [맛 기대 조사](inbound-taste-expectation-research-2026.md)를 제품 요구사항으로 잇는다. 아래 `관찰`은 출처에 적힌 사실이고 `제품 제안`은 이를 해결하기 위한 설계다.
+조사·작성일: 2026-10-25. 이 문서는 [방한 여행자 불편 조사](../inbound/inbound-traveler-friction-by-market-2026.md)와 [맛 기대 조사](../inbound/inbound-taste-expectation-research-2026.md)를 제품 요구사항으로 잇는다. 아래 `관찰`은 출처에 적힌 사실이고 `제품 제안`은 이를 해결하기 위한 설계다.
 
 식당 주인이 여러 항목을 한 번에 관리하고 외부 지도에 반영하는 비서 흐름은 [식당 주인 비서·채널 게시 검토](owner-assistant-and-channel-publishing-2026.md)에 정리했다.
 
