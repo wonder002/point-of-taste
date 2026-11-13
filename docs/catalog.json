@@ -977,6 +977,35 @@
             "RP-01",
             "RP-14"
           ]
+        },
+        {
+          "id": "DES-REVIEW-06",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-05",
+            "UC-10",
+            "UC-13",
+            "UC-14",
+            "T-09",
+            "T-10",
+            "T-11",
+            "T-12",
+            "T-13"
+          ],
+          "depends_on": [
+            "DES-SYSTEM-06",
+            "DES-REVIEW-01",
+            "DES-REVIEW-02",
+            "DES-REVIEW-04"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "RP-01",
+            "RP-02",
+            "RP-10",
+            "RP-12"
+          ]
         }
       ]
     },
@@ -998,7 +1027,8 @@
           "spec_refs": [
             "UC-01",
             "UC-10",
-            "UC-12"
+            "UC-12",
+            "UC-14"
           ],
           "depends_on": [
             "DES-PLACE-01",
@@ -1015,7 +1045,8 @@
           "spec_refs": [
             "UC-01",
             "UC-10",
-            "UC-13"
+            "UC-13",
+            "UC-14"
           ],
           "depends_on": [
             "DES-SYSTEM-01",
@@ -1072,7 +1103,10 @@
           "decision_status": "proposed",
           "spec_refs": [
             "UC-01",
-            "UC-12"
+            "UC-12",
+            "UC-05",
+            "UC-10",
+            "UC-14"
           ],
           "depends_on": [
             "DES-SYSTEM-01"
@@ -1081,6 +1115,26 @@
           "adr_refs": [],
           "open_refs": [
             "RP-06"
+          ]
+        },
+        {
+          "id": "DES-SYSTEM-06",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-01",
+            "UC-05",
+            "UC-10",
+            "UC-13",
+            "UC-14"
+          ],
+          "depends_on": [
+            "DES-SYSTEM-01",
+            "DES-SYSTEM-02"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "RP-01"
           ]
         }
       ]
@@ -1289,6 +1343,28 @@
     {
       "id": "DOC-0075",
       "path": "docs/history/design-snapshots/POT-DESIGN-0002.json",
+      "kind": "snapshot_manifest",
+      "domain": "governance",
+      "layer": "history",
+      "owner_role": "engineering",
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
+    },
+    {
+      "id": "DOC-0076",
+      "path": "docs/history/design-changes/DCR-20261113-03.json",
+      "kind": "decision_record",
+      "domain": "governance",
+      "layer": "history",
+      "owner_role": "engineering",
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
+    },
+    {
+      "id": "DOC-0077",
+      "path": "docs/history/design-snapshots/POT-DESIGN-0003.json",
       "kind": "snapshot_manifest",
       "domain": "governance",
       "layer": "history",

@@ -1,0 +1,410 @@
+{
+  "adr_refs": [],
+  "base_ref": "3199395dfcf0873f8e8dd3d8bda5815fc382cc51",
+  "change_id": "DCR-20261113-03",
+  "diff": {
+    "added": {
+      "DES-REVIEW-06": {
+        "adr_refs": [],
+        "claim_refs": [],
+        "decision_status": "proposed",
+        "depends_on": [
+          "DES-SYSTEM-06",
+          "DES-REVIEW-01",
+          "DES-REVIEW-02",
+          "DES-REVIEW-04"
+        ],
+        "open_refs": [
+          "RP-01",
+          "RP-02",
+          "RP-10",
+          "RP-12"
+        ],
+        "path": "docs/features/review/review-design.md",
+        "sha256": "f57158b98bc6e1a9b540ee294b5c974295b1628db5a4937aed7ff0a5dafe36fa",
+        "spec_refs": [
+          "UC-05",
+          "UC-10",
+          "UC-13",
+          "UC-14",
+          "T-09",
+          "T-10",
+          "T-11",
+          "T-12",
+          "T-13"
+        ]
+      },
+      "DES-SYSTEM-06": {
+        "adr_refs": [],
+        "claim_refs": [],
+        "decision_status": "proposed",
+        "depends_on": [
+          "DES-SYSTEM-01",
+          "DES-SYSTEM-02"
+        ],
+        "open_refs": [
+          "RP-01"
+        ],
+        "path": "docs/platform/system-design.md",
+        "sha256": "8251573d3e27fe8bb454e9b44e75b5ddf638b88b0cc6d282f46cd0a2cbd08138",
+        "spec_refs": [
+          "UC-01",
+          "UC-05",
+          "UC-10",
+          "UC-13",
+          "UC-14"
+        ]
+      }
+    },
+    "changed": {
+      "DES-REVIEW-05": {
+        "after": {
+          "adr_refs": [],
+          "claim_refs": [],
+          "decision_status": "proposed",
+          "depends_on": [
+            "DES-REVIEW-02",
+            "DES-REVIEW-04"
+          ],
+          "open_refs": [
+            "RP-01",
+            "RP-14"
+          ],
+          "path": "docs/features/review/review-design.md",
+          "sha256": "9ac3f3b6526282b6f15675cffeb2fd598abcc0807ba5d47bf66f9a87eed57829",
+          "spec_refs": [
+            "UC-05",
+            "UC-10",
+            "UC-13",
+            "UC-14",
+            "T-12"
+          ]
+        },
+        "before": {
+          "adr_refs": [],
+          "claim_refs": [],
+          "decision_status": "proposed",
+          "depends_on": [
+            "DES-REVIEW-02",
+            "DES-REVIEW-04"
+          ],
+          "open_refs": [
+            "RP-01",
+            "RP-14"
+          ],
+          "path": "docs/features/review/review-design.md",
+          "sha256": "2edd70b0498635fd1284bf75b014854a7d456b969d05df5fe472f7869888acf0",
+          "spec_refs": [
+            "UC-05",
+            "UC-10",
+            "UC-13",
+            "UC-14",
+            "T-12"
+          ]
+        }
+      },
+      "DES-SYSTEM-01": {
+        "after": {
+          "adr_refs": [],
+          "claim_refs": [],
+          "decision_status": "proposed",
+          "depends_on": [
+            "DES-PLACE-01",
+            "DES-REVIEW-01",
+            "DES-DISCOVERY-01"
+          ],
+          "open_refs": [],
+          "path": "docs/platform/system-design.md",
+          "sha256": "80e99377cd171bf720438cdfcfea0ae354cdf16ee3a6c7ff5a7610dd97a0c73a",
+          "spec_refs": [
+            "UC-01",
+            "UC-10",
+            "UC-12",
+            "UC-14"
+          ]
+        },
+        "before": {
+          "adr_refs": [],
+          "claim_refs": [],
+          "decision_status": "proposed",
+          "depends_on": [
+            "DES-PLACE-01",
+            "DES-REVIEW-01",
+            "DES-DISCOVERY-01"
+          ],
+          "open_refs": [],
+          "path": "docs/platform/system-design.md",
+          "sha256": "99c01582dacae47dfd3b6a81604d119f0bb0a8f99f762bea4b52240fc5c65bde",
+          "spec_refs": [
+            "UC-01",
+            "UC-10",
+            "UC-12"
+          ]
+        }
+      },
+      "DES-SYSTEM-02": {
+        "after": {
+          "adr_refs": [],
+          "claim_refs": [],
+          "decision_status": "proposed",
+          "depends_on": [
+            "DES-SYSTEM-01",
+            "DES-REVIEW-03"
+          ],
+          "open_refs": [
+            "RP-02",
+            "RP-03",
+            "RP-04",
+            "RP-05",
+            "RP-06"
+          ],
+          "path": "docs/platform/system-design.md",
+          "sha256": "4be74c5e22c57f77965f9bb3323cd00aededc5f1bcb6bab58b09017a59937930",
+          "spec_refs": [
+            "UC-01",
+            "UC-10",
+            "UC-13",
+            "UC-14"
+          ]
+        },
+        "before": {
+          "adr_refs": [],
+          "claim_refs": [],
+          "decision_status": "proposed",
+          "depends_on": [
+            "DES-SYSTEM-01",
+            "DES-REVIEW-03"
+          ],
+          "open_refs": [
+            "RP-02",
+            "RP-03",
+            "RP-04",
+            "RP-05",
+            "RP-06"
+          ],
+          "path": "docs/platform/system-design.md",
+          "sha256": "b3478b3103d9d8083c8943b3ec02eb085a9a015657105afb8c602370c2ce2c58",
+          "spec_refs": [
+            "UC-01",
+            "UC-10",
+            "UC-13"
+          ]
+        }
+      },
+      "DES-SYSTEM-05": {
+        "after": {
+          "adr_refs": [],
+          "claim_refs": [],
+          "decision_status": "proposed",
+          "depends_on": [
+            "DES-SYSTEM-01"
+          ],
+          "open_refs": [
+            "RP-06"
+          ],
+          "path": "docs/platform/system-design.md",
+          "sha256": "d7bc38203bf6a3a519da5a744681b9ad942dde4f85493458188e0d7171d1c3e4",
+          "spec_refs": [
+            "UC-01",
+            "UC-12",
+            "UC-05",
+            "UC-10",
+            "UC-14"
+          ]
+        },
+        "before": {
+          "adr_refs": [],
+          "claim_refs": [],
+          "decision_status": "proposed",
+          "depends_on": [
+            "DES-SYSTEM-01"
+          ],
+          "open_refs": [
+            "RP-06"
+          ],
+          "path": "docs/platform/system-design.md",
+          "sha256": "a447541f99cda45dddadc0b93bbcc9e1d5a1f683b441d702e8142c8b1bd3bfe9",
+          "spec_refs": [
+            "UC-01",
+            "UC-12"
+          ]
+        }
+      }
+    },
+    "new_design_documents": [],
+    "relations_added": [
+      [
+        "DES-REVIEW-06",
+        "blocked_by",
+        "RP-01"
+      ],
+      [
+        "DES-REVIEW-06",
+        "blocked_by",
+        "RP-02"
+      ],
+      [
+        "DES-REVIEW-06",
+        "blocked_by",
+        "RP-10"
+      ],
+      [
+        "DES-REVIEW-06",
+        "blocked_by",
+        "RP-12"
+      ],
+      [
+        "DES-REVIEW-06",
+        "depends_on",
+        "DES-REVIEW-01"
+      ],
+      [
+        "DES-REVIEW-06",
+        "depends_on",
+        "DES-REVIEW-02"
+      ],
+      [
+        "DES-REVIEW-06",
+        "depends_on",
+        "DES-REVIEW-04"
+      ],
+      [
+        "DES-REVIEW-06",
+        "depends_on",
+        "DES-SYSTEM-06"
+      ],
+      [
+        "DES-REVIEW-06",
+        "implements",
+        "T-09"
+      ],
+      [
+        "DES-REVIEW-06",
+        "implements",
+        "T-10"
+      ],
+      [
+        "DES-REVIEW-06",
+        "implements",
+        "T-11"
+      ],
+      [
+        "DES-REVIEW-06",
+        "implements",
+        "T-12"
+      ],
+      [
+        "DES-REVIEW-06",
+        "implements",
+        "T-13"
+      ],
+      [
+        "DES-REVIEW-06",
+        "implements",
+        "UC-05"
+      ],
+      [
+        "DES-REVIEW-06",
+        "implements",
+        "UC-10"
+      ],
+      [
+        "DES-REVIEW-06",
+        "implements",
+        "UC-13"
+      ],
+      [
+        "DES-REVIEW-06",
+        "implements",
+        "UC-14"
+      ],
+      [
+        "DES-SYSTEM-01",
+        "implements",
+        "UC-14"
+      ],
+      [
+        "DES-SYSTEM-02",
+        "implements",
+        "UC-14"
+      ],
+      [
+        "DES-SYSTEM-05",
+        "implements",
+        "UC-05"
+      ],
+      [
+        "DES-SYSTEM-05",
+        "implements",
+        "UC-10"
+      ],
+      [
+        "DES-SYSTEM-05",
+        "implements",
+        "UC-14"
+      ],
+      [
+        "DES-SYSTEM-06",
+        "blocked_by",
+        "RP-01"
+      ],
+      [
+        "DES-SYSTEM-06",
+        "depends_on",
+        "DES-SYSTEM-01"
+      ],
+      [
+        "DES-SYSTEM-06",
+        "depends_on",
+        "DES-SYSTEM-02"
+      ],
+      [
+        "DES-SYSTEM-06",
+        "implements",
+        "UC-01"
+      ],
+      [
+        "DES-SYSTEM-06",
+        "implements",
+        "UC-05"
+      ],
+      [
+        "DES-SYSTEM-06",
+        "implements",
+        "UC-10"
+      ],
+      [
+        "DES-SYSTEM-06",
+        "implements",
+        "UC-13"
+      ],
+      [
+        "DES-SYSTEM-06",
+        "implements",
+        "UC-14"
+      ],
+      [
+        "DOC-0065",
+        "contains",
+        "DES-REVIEW-06"
+      ],
+      [
+        "DOC-0066",
+        "contains",
+        "DES-SYSTEM-06"
+      ]
+    ],
+    "relations_removed": [],
+    "removed": {},
+    "retired_design_documents": {}
+  },
+  "impact_ids": [
+    "DES-REVIEW-05",
+    "DES-REVIEW-06",
+    "DES-SYSTEM-01",
+    "DES-SYSTEM-02",
+    "DES-SYSTEM-05",
+    "DES-SYSTEM-06"
+  ],
+  "reason": "Java/Kotlin 앱 서버의 기능별 Controller·Use case·Service·Domain·Port·Infrastructure 책임과 리뷰 첫 절편의 SRP·트랜잭션·조회 경계를 제안한다. 제품 동작과 미결 정책은 변경하지 않는다."
+}

@@ -86,3 +86,24 @@ sequenceDiagram
 | 영수증이 가게·결제만 보여줌 | 방문·거래 단서만 표시하고 메뉴 섭취나 맛을 인증하지 않음 | G-06, EX-08 |
 
 RP 결정은 제품 행동을 바꾸면 POT-SPEC의 CR로, 기술 실행 방식만 바꾸면 ADR로 남긴다. 이 문서의 절 ID는 해당 결정이 바뀔 때의 검토 단위다.
+
+## DES-REVIEW-06 첫 리뷰 절편의 레이어별 작업 경계
+
+이 절은 [시스템 레이어 제안](../../platform/system-design.md)의 첫 적용이다. 제품 기준은 POT-SPEC 0.3.0의 UC-01·05·10·13·14와 EX-12~18이다. 아래 이름은 구현용 작업·타입 후보이며 아직 HTTP 경로나 DB 스키마가 아니다.
+
+| 진입 작업 | 유즈케이스가 소유할 결과 | 함께 쓰는 서비스·도메인 규칙 | 저장·조회 포트 |
+| --- | --- | --- | --- |
+| `SubmitReviewUseCase` | 회원·내부 지점 확인, 원문과 즉시 공개 상태의 한 번의 커밋, 리뷰 ID 반환 | `Review` 생성·공개 전이. 지점 동일성은 장소 기능의 공개 계약으로 확인 | `PlaceLookupPort`, `ReviewRepository` |
+| `ListPlaceReviewsUseCase` | 비회원 한 건 또는 회원 전체 목록, 현재 공개 상태와 관점별 건수 | `ReviewAccessService`가 열람 범위를 결정. `ReviewPreviewSelectionService`가 T-12의 제안 순위를 적용 | `ReviewReadPort` |
+| `MarkReviewHelpfulUseCase` | 회원의 유효한 한 표와 현재 집계 | `HelpfulVoteService`가 본인·중복 투표를 차단 | `HelpfulVoteRepository`, `ReviewRepository` |
+| `ChangeReviewVisibilityUseCase` | 신고·운영 판정에 따른 현재 공개 상태와 감사 이력 | `ReviewModerationService`가 판정 가능 주체와 상태 전이를 검증. 판정 기준의 세부값은 RP-01 미결 | `ReviewRepository`, `ModerationHistoryRepository` |
+
+`PlaceAnchorId`, `ReviewId`, `MemberId`, `ReviewVersion`, `PublicationStatus`, `EvidenceStatus`를 서로 바꿔 쓸 수 없는 도메인 값으로 제안한다. `Review`의 작성자·지점·원문 버전·공개 상태와 선택적 증빙 상태는 서로 다른 의미다. 방문 증빙이 없다고 공개 상태를 `hidden`으로 만들지 않는다. 리뷰 수정·숨김 때 과거 버전의 조회 가능성은 현재 공개 상태와 분리해 판정한다.
+
+Controller는 인증 주체와 입력을 유즈케이스 요청으로 바꾸고 응답을 표현한다. 익명 조회에는 익명 주체를, 회원 작업에는 확인된 `MemberId`를 전달한다. 리뷰 작성·도움됨·운영 판정의 권한은 Controller 표시에만 의존하지 않고 유즈케이스에서 다시 검사한다. 로그인 복귀는 내부 `PlaceAnchorId`와 검증된 목록 상태를 사용한다. 임의의 외부 URL은 복귀 대상으로 받지 않는다.
+
+서비스를 메서드별로 분해하지 않는다. `ReviewAccessService`는 누가 어느 본문을 읽을 수 있는지가 바뀔 때, `ReviewPreviewSelectionService`는 미리보기 선정 규칙이 바뀔 때, `HelpfulVoteService`는 투표 유효성이 바뀔 때, `ReviewModerationService`는 공개 상태 판정이 바뀔 때 수정한다. `SubmitReviewUseCase`가 도메인 생성과 포트 저장만으로 완결되면 이름만 다른 `ReviewSubmissionService`를 덧붙이지 않는다. 이 구조가 서비스 레이어의 SRP를 지키면서 요청 경로의 전달 단계도 늘리지 않는다.
+
+비회원 응답은 공개 미리보기의 본문과 전체·관점별 건수만 포함한다. 가린 리뷰의 원문·번역문을 내려보낸 뒤 화면에서만 숨기지 않는다. `ReviewReadPort`는 현재 공개 상태를 조건으로 목록과 미리보기를 조회하고, 숨김 판정이 커밋되면 다음 조회에서 해당 리뷰를 제외한다. 도움됨 수가 같을 때 게시 시각과 ID로 순위를 안정화하는 구현 후보는 T-12가 제안 상태인 동안 교체 가능하게 둔다. 콜드 분석이 아직 없더라도 이 조회 경로는 작동해야 한다.
+
+첫 구현의 검증은 EX-12~18의 사용자 결과에 맞춘다. 추가로 비회원 응답의 가린 본문 누출, 두 요청의 중복 투표, 숨김과 목록 조회의 경합, 지점 ID 오연결, 접수 커밋 실패 뒤 거짓 공개 응답을 확인한다. 배치·큐·Python 입력과 결과 발행은 DES-REVIEW-03 및 RP-02~14의 별도 결정이다.

@@ -726,6 +726,91 @@
       "UC-14"
     ],
     [
+      "DES-REVIEW-06",
+      "blocked_by",
+      "RP-01"
+    ],
+    [
+      "DES-REVIEW-06",
+      "blocked_by",
+      "RP-02"
+    ],
+    [
+      "DES-REVIEW-06",
+      "blocked_by",
+      "RP-10"
+    ],
+    [
+      "DES-REVIEW-06",
+      "blocked_by",
+      "RP-12"
+    ],
+    [
+      "DES-REVIEW-06",
+      "depends_on",
+      "DES-REVIEW-01"
+    ],
+    [
+      "DES-REVIEW-06",
+      "depends_on",
+      "DES-REVIEW-02"
+    ],
+    [
+      "DES-REVIEW-06",
+      "depends_on",
+      "DES-REVIEW-04"
+    ],
+    [
+      "DES-REVIEW-06",
+      "depends_on",
+      "DES-SYSTEM-06"
+    ],
+    [
+      "DES-REVIEW-06",
+      "implements",
+      "T-09"
+    ],
+    [
+      "DES-REVIEW-06",
+      "implements",
+      "T-10"
+    ],
+    [
+      "DES-REVIEW-06",
+      "implements",
+      "T-11"
+    ],
+    [
+      "DES-REVIEW-06",
+      "implements",
+      "T-12"
+    ],
+    [
+      "DES-REVIEW-06",
+      "implements",
+      "T-13"
+    ],
+    [
+      "DES-REVIEW-06",
+      "implements",
+      "UC-05"
+    ],
+    [
+      "DES-REVIEW-06",
+      "implements",
+      "UC-10"
+    ],
+    [
+      "DES-REVIEW-06",
+      "implements",
+      "UC-13"
+    ],
+    [
+      "DES-REVIEW-06",
+      "implements",
+      "UC-14"
+    ],
+    [
       "DES-SYSTEM-01",
       "depends_on",
       "DES-DISCOVERY-01"
@@ -754,6 +839,11 @@
       "DES-SYSTEM-01",
       "implements",
       "UC-12"
+    ],
+    [
+      "DES-SYSTEM-01",
+      "implements",
+      "UC-14"
     ],
     [
       "DES-SYSTEM-02",
@@ -804,6 +894,11 @@
       "DES-SYSTEM-02",
       "implements",
       "UC-13"
+    ],
+    [
+      "DES-SYSTEM-02",
+      "implements",
+      "UC-14"
     ],
     [
       "DES-SYSTEM-03",
@@ -888,7 +983,62 @@
     [
       "DES-SYSTEM-05",
       "implements",
+      "UC-05"
+    ],
+    [
+      "DES-SYSTEM-05",
+      "implements",
+      "UC-10"
+    ],
+    [
+      "DES-SYSTEM-05",
+      "implements",
       "UC-12"
+    ],
+    [
+      "DES-SYSTEM-05",
+      "implements",
+      "UC-14"
+    ],
+    [
+      "DES-SYSTEM-06",
+      "blocked_by",
+      "RP-01"
+    ],
+    [
+      "DES-SYSTEM-06",
+      "depends_on",
+      "DES-SYSTEM-01"
+    ],
+    [
+      "DES-SYSTEM-06",
+      "depends_on",
+      "DES-SYSTEM-02"
+    ],
+    [
+      "DES-SYSTEM-06",
+      "implements",
+      "UC-01"
+    ],
+    [
+      "DES-SYSTEM-06",
+      "implements",
+      "UC-05"
+    ],
+    [
+      "DES-SYSTEM-06",
+      "implements",
+      "UC-10"
+    ],
+    [
+      "DES-SYSTEM-06",
+      "implements",
+      "UC-13"
+    ],
+    [
+      "DES-SYSTEM-06",
+      "implements",
+      "UC-14"
     ],
     [
       "DOC-0001",
@@ -2387,6 +2537,11 @@
     ],
     [
       "DOC-0065",
+      "contains",
+      "DES-REVIEW-06"
+    ],
+    [
+      "DOC-0065",
       "links_to",
       "DOC-0022"
     ],
@@ -2394,6 +2549,11 @@
       "DOC-0065",
       "links_to",
       "DOC-0063"
+    ],
+    [
+      "DOC-0065",
+      "links_to",
+      "DOC-0066"
     ],
     [
       "DOC-0065",
@@ -2419,6 +2579,11 @@
       "DOC-0065",
       "references",
       "EX-08"
+    ],
+    [
+      "DOC-0065",
+      "references",
+      "EX-12"
     ],
     [
       "DOC-0065",
@@ -2478,6 +2643,11 @@
     [
       "DOC-0065",
       "references",
+      "UC-01"
+    ],
+    [
+      "DOC-0065",
+      "references",
       "UC-02"
     ],
     [
@@ -2519,6 +2689,11 @@
       "DOC-0066",
       "contains",
       "DES-SYSTEM-05"
+    ],
+    [
+      "DOC-0066",
+      "contains",
+      "DES-SYSTEM-06"
     ],
     [
       "DOC-0066",
@@ -4529,13 +4704,45 @@
         "RP-14"
       ],
       "path": "docs/features/review/review-design.md",
-      "sha256": "2edd70b0498635fd1284bf75b014854a7d456b969d05df5fe472f7869888acf0",
+      "sha256": "9ac3f3b6526282b6f15675cffeb2fd598abcc0807ba5d47bf66f9a87eed57829",
       "spec_refs": [
         "UC-05",
         "UC-10",
         "UC-13",
         "UC-14",
         "T-12"
+      ]
+    },
+    "DES-REVIEW-06": {
+      "adr_refs": [],
+      "claim_refs": [],
+      "decision_status": "proposed",
+      "depends_on": [
+        "DES-SYSTEM-06",
+        "DES-REVIEW-01",
+        "DES-REVIEW-02",
+        "DES-REVIEW-04"
+      ],
+      "id": "DES-REVIEW-06",
+      "kind": "design_unit",
+      "open_refs": [
+        "RP-01",
+        "RP-02",
+        "RP-10",
+        "RP-12"
+      ],
+      "path": "docs/features/review/review-design.md",
+      "sha256": "f57158b98bc6e1a9b540ee294b5c974295b1628db5a4937aed7ff0a5dafe36fa",
+      "spec_refs": [
+        "UC-05",
+        "UC-10",
+        "UC-13",
+        "UC-14",
+        "T-09",
+        "T-10",
+        "T-11",
+        "T-12",
+        "T-13"
       ]
     },
     "DES-SYSTEM-01": {
@@ -4551,11 +4758,12 @@
       "kind": "design_unit",
       "open_refs": [],
       "path": "docs/platform/system-design.md",
-      "sha256": "99c01582dacae47dfd3b6a81604d119f0bb0a8f99f762bea4b52240fc5c65bde",
+      "sha256": "80e99377cd171bf720438cdfcfea0ae354cdf16ee3a6c7ff5a7610dd97a0c73a",
       "spec_refs": [
         "UC-01",
         "UC-10",
-        "UC-12"
+        "UC-12",
+        "UC-14"
       ]
     },
     "DES-SYSTEM-02": {
@@ -4576,11 +4784,12 @@
         "RP-06"
       ],
       "path": "docs/platform/system-design.md",
-      "sha256": "b3478b3103d9d8083c8943b3ec02eb085a9a015657105afb8c602370c2ce2c58",
+      "sha256": "4be74c5e22c57f77965f9bb3323cd00aededc5f1bcb6bab58b09017a59937930",
       "spec_refs": [
         "UC-01",
         "UC-10",
-        "UC-13"
+        "UC-13",
+        "UC-14"
       ]
     },
     "DES-SYSTEM-03": {
@@ -4638,10 +4847,36 @@
         "RP-06"
       ],
       "path": "docs/platform/system-design.md",
-      "sha256": "a447541f99cda45dddadc0b93bbcc9e1d5a1f683b441d702e8142c8b1bd3bfe9",
+      "sha256": "d7bc38203bf6a3a519da5a744681b9ad942dde4f85493458188e0d7171d1c3e4",
       "spec_refs": [
         "UC-01",
-        "UC-12"
+        "UC-12",
+        "UC-05",
+        "UC-10",
+        "UC-14"
+      ]
+    },
+    "DES-SYSTEM-06": {
+      "adr_refs": [],
+      "claim_refs": [],
+      "decision_status": "proposed",
+      "depends_on": [
+        "DES-SYSTEM-01",
+        "DES-SYSTEM-02"
+      ],
+      "id": "DES-SYSTEM-06",
+      "kind": "design_unit",
+      "open_refs": [
+        "RP-01"
+      ],
+      "path": "docs/platform/system-design.md",
+      "sha256": "8251573d3e27fe8bb454e9b44e75b5ddf638b88b0cc6d282f46cd0a2cbd08138",
+      "spec_refs": [
+        "UC-01",
+        "UC-05",
+        "UC-10",
+        "UC-13",
+        "UC-14"
       ]
     },
     "DOC-0001": {
@@ -5563,7 +5798,7 @@
       "lifecycle": "active",
       "owner_role": "engineering",
       "path": "docs/features/review/review-design.md",
-      "sha256": "d72aaceff393706fbf37c2b2e9d58465dd65e0deaba77ad11f0609032e0ede03",
+      "sha256": "181f26d7d020fbf6df2b2d8121e3722a803f2ceaeb85919656e850aa5141da1f",
       "source_review_state": "not_applicable",
       "units": [
         {
@@ -5672,6 +5907,35 @@
             "UC-14",
             "T-12"
           ]
+        },
+        {
+          "adr_refs": [],
+          "claim_refs": [],
+          "decision_status": "proposed",
+          "depends_on": [
+            "DES-SYSTEM-06",
+            "DES-REVIEW-01",
+            "DES-REVIEW-02",
+            "DES-REVIEW-04"
+          ],
+          "id": "DES-REVIEW-06",
+          "open_refs": [
+            "RP-01",
+            "RP-02",
+            "RP-10",
+            "RP-12"
+          ],
+          "spec_refs": [
+            "UC-05",
+            "UC-10",
+            "UC-13",
+            "UC-14",
+            "T-09",
+            "T-10",
+            "T-11",
+            "T-12",
+            "T-13"
+          ]
         }
       ]
     },
@@ -5685,7 +5949,7 @@
       "lifecycle": "active",
       "owner_role": "engineering",
       "path": "docs/platform/system-design.md",
-      "sha256": "f2cb04431a4d3e0adea1b13a98ae2d48cccfd540598b263ad55cf2773e90545b",
+      "sha256": "9e7cc8d168b5baf072760e55a6cf353e4abd5bb6d120560811883fb01bc9de51",
       "source_review_state": "not_applicable",
       "units": [
         {
@@ -5702,7 +5966,8 @@
           "spec_refs": [
             "UC-01",
             "UC-10",
-            "UC-12"
+            "UC-12",
+            "UC-14"
           ]
         },
         {
@@ -5724,7 +5989,8 @@
           "spec_refs": [
             "UC-01",
             "UC-10",
-            "UC-13"
+            "UC-13",
+            "UC-14"
           ]
         },
         {
@@ -5776,7 +6042,30 @@
           ],
           "spec_refs": [
             "UC-01",
-            "UC-12"
+            "UC-12",
+            "UC-05",
+            "UC-10",
+            "UC-14"
+          ]
+        },
+        {
+          "adr_refs": [],
+          "claim_refs": [],
+          "decision_status": "proposed",
+          "depends_on": [
+            "DES-SYSTEM-01",
+            "DES-SYSTEM-02"
+          ],
+          "id": "DES-SYSTEM-06",
+          "open_refs": [
+            "RP-01"
+          ],
+          "spec_refs": [
+            "UC-01",
+            "UC-05",
+            "UC-10",
+            "UC-13",
+            "UC-14"
           ]
         }
       ]
@@ -6000,6 +6289,30 @@
       "owner_role": "engineering",
       "path": "docs/history/design-snapshots/POT-DESIGN-0002.json",
       "sha256": "85ec164875e9448dc4050f64b0345dd1500ede0378c9819557d1514181def7ce",
+      "source_review_state": "not_applicable"
+    },
+    "DOC-0076": {
+      "decision_status": "proposed",
+      "domain": "governance",
+      "id": "DOC-0076",
+      "kind": "decision_record",
+      "layer": "history",
+      "lifecycle": "active",
+      "owner_role": "engineering",
+      "path": "docs/history/design-changes/DCR-20261113-03.json",
+      "sha256": "ce4ab3cd2b9ed41935955e0b0f1d20e2cc9bb7c89f9b8f7b8636edde4669f95d",
+      "source_review_state": "not_applicable"
+    },
+    "DOC-0077": {
+      "decision_status": "proposed",
+      "domain": "governance",
+      "id": "DOC-0077",
+      "kind": "snapshot_manifest",
+      "layer": "history",
+      "lifecycle": "active",
+      "owner_role": "engineering",
+      "path": "docs/history/design-snapshots/POT-DESIGN-0003.json",
+      "sha256": "f6a0f5b412935e90455473ad685bd68db8eb5bc873e2aa642fe67aa07491b45a",
       "source_review_state": "not_applicable"
     },
     "EX-01": {
