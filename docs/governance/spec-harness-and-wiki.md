@@ -10,9 +10,10 @@
 | --- | --- | --- |
 | 현재 규범 | `docs/service-requirements.md` | 유일한 현재 제품 명세. 요구사항, 미결 정책, UC, 수용 예시, 용어, 명시적 관계 |
 | 결정 기록 | `docs/history/CHANGELOG.md`, `docs/history/changes/CR-*.json` | 왜 바뀌었는지, 어떤 단위·관계가 어떻게 바뀌었는지. 현재 규범이 아님 |
-| 근거 자료 | 그 밖의 `docs/*.md` | 조사·플랫폼 문서·가설. 출처와 시점에 따라 재검증 |
+| 기술 설계 | 네 영역의 활성 `DES-*` 문서 | 절의 결정 상태가 우선. 현재는 제안·미결이므로 구현 승인 기준이 아님 |
+| 근거 자료 | 연구·공급자 자료 | 조사·플랫폼 문서·가설. 출처와 시점에 따라 재검증 |
 | 파생 검색 인덱스 | `docs/generated/spec-index.json` | 정본에서 결정적으로 재생성하는 단위 해시·관계·역참조용 자료. 직접 편집 금지 |
-| Git 커밋 | `6b7899b`부터 | 정본 파일과 이력의 실제 이전 판을 복구하고 비교 |
+| Git 커밋·설계 태그 | 이관 기준 커밋 `d1fa353`부터 | 정본·설계 원문을 복원. 설계 판본은 지문 목록과 태그로 구성 확인 |
 
 ### 해시의 의미
 
@@ -66,7 +67,7 @@ python3 scripts/spec_graph.py check
 | [pre-commit](https://pre-commit.com/) | 저장소의 검사를 Git 커밋 전에 실행. 로컬 훅 설정을 버전 관리할 수 있음 | **설치·사용:** 4.7.0을 로컬에 설치하고 `.pre-commit-config.yaml`에서 정본·패치 검사를 실행한다. 수동 `--no-verify`는 가능하므로 최종 강제력은 CI/브랜치 규칙이 필요 |
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec/blob/main/docs/getting-started.md) | 변경 제안·델타·작업·보관 흐름과 별도 `openspec/specs/` 정본 | **패턴만 참조:** 현재 단일 정본과 중복 트리를 만들지 않기 위해 CLI는 설치하지 않음. 코드베이스가 생긴 뒤 정본을 외부 입력으로 유지하는 방법이 확인되면 재평가 |
 | [GitHub Spec Kit](https://github.com/github/spec-kit/blob/main/README.md?plain=1) | 기능별 명세→계획→작업→구현 흐름 | **추후 검토:** 앱 코드와 기능 단위 작업이 생기면 `POT-SPEC` ID를 입력 계약으로 넣어 사용. 현재 설치 시 별도 제품 명세가 늘어남 |
-| [MADR](https://github.com/adr/madr/blob/develop/README.md) | 중요한 기술 선택의 이유·대안을 남기는 ADR 템플릿 | **양식만 참조:** 제품 결정은 CR로 관리. 추후 DB·지도 공급자 등 코드 아키텍처 결정은 별도 ADR을 도입할 수 있음 |
+| [MADR](https://github.com/adr/madr/blob/develop/README.md) | 중요한 기술 선택의 이유·대안을 남기는 ADR 템플릿 | **양식만 참조:** 제품 결정은 CR, 기술 설계 변화는 DCR, 채택한 지속적 기술 선택은 ADR로 기록. 현재 ADR-0001은 Git·목록 방식에만 적용 |
 | [Microsoft GraphRAG](https://github.com/microsoft/graphrag/blob/main/docs/index/methods.md) | LLM 기반 개체·관계 추출과 커뮤니티 요약. 표준 색인은 비용이 들고 빠른 방식은 노이즈가 큼 | **보류:** 현재 소규모 명시 단위에는 재현 가능한 파서가 더 적합. 조사 문서가 커지고 한국어·중국어 관계 추출의 정확도를 평가할 때 실험 |
 
 이 저장소에는 아직 Git 원격이 없다. 따라서 GitHub의 [필수 상태 검사](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches?apiVersion=2022-11-28)를 현재 활성화할 수 없다. 원격을 연결하면 동일한 스크립트를 CI로 실행하고 정본 변경에 필수 검사·담당자 검토를 적용한다. 로컬 `pre-commit`은 빠른 피드백, CI는 우회하기 어려운 합병 게이트를 담당한다.
@@ -75,7 +76,7 @@ python3 scripts/spec_graph.py check
 
 [문서 진입점](../README.md)에서 기능별 세로 흐름과 플랫폼·공급자·연구의 가로 관점을 제공한다. [목록](../catalog.json)은 각 파일의 종류·상태·소유 역할을 기록하고, `scripts/doc_graph.py`는 상대 링크와 POT-SPEC ID 참조를 읽어 [파생 그래프](../generated/doc-graph.json)를 만든다. 파생 그래프를 손으로 고치지 않는다. 한 주제의 현재 정본은 `canonical_key`로 한 개만 허용한다.
 
-`DOC-0001` 같은 문서 ID는 경로를 바꿔도 유지한다. 새 파일에는 다음 미사용 ID를 부여하며 기존 ID를 다른 문서에 재사용하지 않는다. 목록의 `content_review_state`는 분류 감사의 결과다. `source_recheck_required`는 링크가 살아 있어도 근거의 판본·적용 범위가 아직 확인되지 않았다는 뜻이다.
+`DOC-0001` 같은 문서 ID는 경로를 바꿔도 유지한다. 새 파일에는 다음 미사용 ID를 부여하며 기존 ID를 다른 문서에 재사용하지 않는다. 목록은 `lifecycle`·`decision_status`·`source_review_state`를 분리한다. `needs_review`는 링크가 살아 있어도 근거의 판본·적용 범위가 아직 확인되지 않았다는 뜻이다. 설계 `DES-*` 절은 제품 ID·다른 설계 절·근거 주장·ADR·미결 선택지와 명시적으로 연결하고, [기술 변경 절차](document-lifecycle.md)에 따라 DCR 및 Git 태그 판본을 관리한다.
 
 ```text
 python3 scripts/doc_graph.py build

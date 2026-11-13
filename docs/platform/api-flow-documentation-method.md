@@ -1,6 +1,6 @@
 # 화면·사용자 흐름·API 계약의 문서화 방법
 
-작성일: 2026-11-01 · 상태: **기술 문서화 제안, API 경로 미확정** · 제품 정본: [POT-SPEC 0.2.0](../service-requirements.md) UC-01·08·10·11·13, F-01~04, P-01~03, T-05. 전체 기능과 교차 여정은 [기능 영역·여정 지도](../planning/feature-map-and-journeys.md), 구현 검토 자료는 [장소 식별·등록 애플리케이션 흐름](../features/place/place-entry-application-flows.md), [공급자 포트](../features/place/place-query-capabilities-and-class-design.md)를 따른다.
+작성일: 2026-11-01 · 상태: **기술 문서화 제안, API 경로 미확정** · 제품 정본: [POT-SPEC](../service-requirements.md) UC-01·08·10·11·13, F-01~04, P-01~03, T-05. 전체 기능과 교차 여정은 [기능 영역·여정 지도](../planning/feature-map-and-journeys.md), 구현 검토 자료는 [장소 식별·등록 애플리케이션 흐름](../features/place/place-design.md), [공급자 포트](../features/place/place-design.md)를 따른다.
 
 ## 1. 설계 단위와 관계
 

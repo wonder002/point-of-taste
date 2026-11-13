@@ -13,3 +13,21 @@ repos:
         language: system
         pass_filenames: false
         always_run: true
+      - id: point-of-taste-design-change
+        name: Point of Taste design unit change record integrity
+        entry: python3 scripts/design_change.py check
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: point-of-taste-design-snapshot
+        name: Point of Taste design snapshot tag replay
+        entry: python3 scripts/design_snapshot.py verify-known
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: point-of-taste-governance-negative-gates
+        name: Point of Taste document governance negative gates
+        entry: python3 scripts/test_document_governance.py
+        language: system
+        pass_filenames: false
+        always_run: true

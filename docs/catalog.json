@@ -1,645 +1,1405 @@
 {
-  "schema_version": 1,
-  "description": "Point of Taste document inventory; classification is an audit, not a product decision.",
+  "schema_version": 2,
+  "description": "Document inventory with independent lifecycle, decision, and source-review status; design units carry explicit relations.",
   "documents": [
     {
       "id": "DOC-0001",
       "path": "docs/README.md",
       "kind": "index",
-      "state": "current",
       "domain": "governance",
       "layer": "navigation",
       "owner_role": "PM",
       "canonical_key": "documentation-entrypoint",
-      "content_review_state": "baseline_or_procedure_check"
+      "lifecycle": "active",
+      "decision_status": "accepted",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0002",
       "path": "docs/architecture/place-query-routing-v2.architecture.json",
       "kind": "diagram_source",
-      "state": "proposed",
       "domain": "architecture",
       "layer": "visual",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "needs_review"
     },
     {
       "id": "DOC-0003",
       "path": "docs/architecture/place-query-routing.html",
       "kind": "generated",
-      "state": "generated",
       "domain": "architecture",
       "layer": "visual",
       "owner_role": "engineering",
-      "content_review_state": "derived_artifact"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "generated_from": "docs/architecture/place-query-routing-v2.architecture.json"
     },
     {
       "id": "DOC-0004",
       "path": "docs/architecture/point-of-taste.architecture.html",
       "kind": "generated",
-      "state": "generated",
       "domain": "architecture",
       "layer": "visual",
       "owner_role": "engineering",
-      "content_review_state": "derived_artifact"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "generated_from": "docs/architecture/point-of-taste.architecture.json"
     },
     {
       "id": "DOC-0005",
       "path": "docs/architecture/point-of-taste.architecture.json",
       "kind": "diagram_source",
-      "state": "proposed",
       "domain": "architecture",
       "layer": "visual",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "needs_review"
     },
     {
       "id": "DOC-0006",
       "path": "docs/architecture/point-of-taste.architecture.visual-check.1440x900.dark.png",
       "kind": "generated",
-      "state": "generated",
       "domain": "architecture",
       "layer": "visual",
       "owner_role": "engineering",
-      "content_review_state": "derived_artifact"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "generated_from": "docs/architecture/point-of-taste.architecture.visual-check.json"
     },
     {
       "id": "DOC-0007",
       "path": "docs/architecture/point-of-taste.architecture.visual-check.1440x900.light.png",
       "kind": "generated",
-      "state": "generated",
       "domain": "architecture",
       "layer": "visual",
       "owner_role": "engineering",
-      "content_review_state": "derived_artifact"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "generated_from": "docs/architecture/point-of-taste.architecture.visual-check.json"
     },
     {
       "id": "DOC-0008",
       "path": "docs/architecture/point-of-taste.architecture.visual-check.2048x1320.dark.png",
       "kind": "generated",
-      "state": "generated",
       "domain": "architecture",
       "layer": "visual",
       "owner_role": "engineering",
-      "content_review_state": "derived_artifact"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "generated_from": "docs/architecture/point-of-taste.architecture.visual-check.json"
     },
     {
       "id": "DOC-0009",
       "path": "docs/architecture/point-of-taste.architecture.visual-check.2048x1320.light.png",
       "kind": "generated",
-      "state": "generated",
       "domain": "architecture",
       "layer": "visual",
       "owner_role": "engineering",
-      "content_review_state": "derived_artifact"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "generated_from": "docs/architecture/point-of-taste.architecture.visual-check.json"
     },
     {
       "id": "DOC-0010",
       "path": "docs/architecture/point-of-taste.architecture.visual-check.html",
       "kind": "generated",
-      "state": "generated",
       "domain": "architecture",
       "layer": "visual",
       "owner_role": "engineering",
-      "content_review_state": "derived_artifact"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "generated_from": "docs/architecture/point-of-taste.architecture.visual-check.json"
     },
     {
       "id": "DOC-0011",
       "path": "docs/architecture/point-of-taste.architecture.visual-check.json",
       "kind": "generated",
-      "state": "generated",
       "domain": "architecture",
       "layer": "visual",
       "owner_role": "engineering",
-      "content_review_state": "derived_artifact"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0012",
       "path": "docs/chain-aware-itinerary-planning.md",
-      "kind": "design",
-      "state": "proposed",
+      "kind": "research_and_proposal",
       "domain": "visit",
       "layer": "product",
       "owner_role": "PM",
-      "content_review_state": "decision_pending"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0013",
       "path": "docs/code-map.json",
       "kind": "mapping",
-      "state": "current",
       "domain": "governance",
       "layer": "index",
       "owner_role": "engineering",
-      "content_review_state": "baseline_or_procedure_check",
-      "canonical_key": "code-document-map"
+      "canonical_key": "code-document-map",
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0014",
       "path": "docs/engineering/problems/PROB-20261029-01.md",
       "kind": "problem_record",
-      "state": "historical",
       "domain": "engineering",
       "layer": "governance",
       "owner_role": "engineering",
-      "content_review_state": "historical_only"
+      "lifecycle": "retired",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0015",
       "path": "docs/features/discovery/personalization-and-graph-decisions.md",
       "kind": "design",
-      "state": "proposed",
       "domain": "discovery",
       "layer": "application",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "retired",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0016",
       "path": "docs/features/place/place-entry-application-flows.md",
       "kind": "design",
-      "state": "proposed",
       "domain": "place",
       "layer": "application",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "retired",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0017",
       "path": "docs/features/place/place-provider-fallback-design.md",
       "kind": "design",
-      "state": "proposed",
       "domain": "place",
       "layer": "application",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "retired",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0018",
       "path": "docs/features/place/place-query-capabilities-and-class-design.md",
       "kind": "design",
-      "state": "proposed",
       "domain": "place",
       "layer": "application",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "retired",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0019",
       "path": "docs/features/place/place-search-architecture-options.md",
       "kind": "design",
-      "state": "proposed",
       "domain": "place",
       "layer": "application",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "retired",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0020",
       "path": "docs/features/place/place-search-registration-flows.md",
       "kind": "design",
-      "state": "proposed",
       "domain": "place",
       "layer": "application",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "retired",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0021",
       "path": "docs/features/place/technical-place-use-cases.md",
       "kind": "design",
-      "state": "proposed",
       "domain": "place",
       "layer": "application",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "retired",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0022",
       "path": "docs/features/review/review-cold-pipeline-decisions.md",
-      "kind": "design",
-      "state": "proposed",
+      "kind": "decision_record",
       "domain": "review",
       "layer": "application",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "active",
+      "decision_status": "open",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0023",
       "path": "docs/features/review/review-pipeline-architecture.md",
       "kind": "design",
-      "state": "proposed",
       "domain": "review",
       "layer": "application",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "retired",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0024",
       "path": "docs/generated/spec-index.json",
       "kind": "generated",
-      "state": "generated",
       "domain": "governance",
       "layer": "index",
       "owner_role": "engineering",
-      "content_review_state": "derived_artifact"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0025",
       "path": "docs/governance/engineering-harness-learning.md",
       "kind": "guide",
-      "state": "proposed",
       "domain": "governance",
       "layer": "governance",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0026",
       "path": "docs/governance/spec-harness-and-wiki.md",
       "kind": "guide",
-      "state": "current",
       "domain": "governance",
       "layer": "governance",
       "owner_role": "engineering",
-      "content_review_state": "baseline_or_procedure_check",
-      "canonical_key": "spec-governance-guide"
+      "canonical_key": "spec-governance-guide",
+      "lifecycle": "active",
+      "decision_status": "accepted",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0027",
       "path": "docs/history/2026-10-28-precanonical/README.md",
       "kind": "historical",
-      "state": "archived",
       "domain": "product",
       "layer": "history",
       "owner_role": "PM",
-      "content_review_state": "historical_only"
+      "lifecycle": "retired",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0028",
       "path": "docs/history/2026-10-28-precanonical/bdd/01-find.feature",
       "kind": "historical",
-      "state": "archived",
       "domain": "product",
       "layer": "history",
       "owner_role": "PM",
-      "content_review_state": "historical_only"
+      "lifecycle": "retired",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0029",
       "path": "docs/history/2026-10-28-precanonical/bdd/02-discover-understand.feature",
       "kind": "historical",
-      "state": "archived",
       "domain": "product",
       "layer": "history",
       "owner_role": "PM",
-      "content_review_state": "historical_only"
+      "lifecycle": "retired",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0030",
       "path": "docs/history/2026-10-28-precanonical/bdd/03-access.feature",
       "kind": "historical",
-      "state": "archived",
       "domain": "product",
       "layer": "history",
       "owner_role": "PM",
-      "content_review_state": "historical_only"
+      "lifecycle": "retired",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0031",
       "path": "docs/history/2026-10-28-precanonical/bdd/04-contribution-trust.feature",
       "kind": "historical",
-      "state": "archived",
       "domain": "product",
       "layer": "history",
       "owner_role": "PM",
-      "content_review_state": "historical_only"
+      "lifecycle": "retired",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0032",
       "path": "docs/history/2026-10-28-precanonical/bdd/05-conversational-discovery.feature",
       "kind": "historical",
-      "state": "archived",
       "domain": "product",
       "layer": "history",
       "owner_role": "PM",
-      "content_review_state": "historical_only"
+      "lifecycle": "retired",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0033",
       "path": "docs/history/2026-10-28-precanonical/bdd/06-branch-aware-itinerary.feature",
       "kind": "historical",
-      "state": "archived",
       "domain": "product",
       "layer": "history",
       "owner_role": "PM",
-      "content_review_state": "historical_only"
+      "lifecycle": "retired",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0034",
       "path": "docs/history/2026-10-28-precanonical/bdd/07-owner-assistant.feature",
       "kind": "historical",
-      "state": "archived",
       "domain": "product",
       "layer": "history",
       "owner_role": "PM",
-      "content_review_state": "historical_only"
+      "lifecycle": "retired",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0035",
       "path": "docs/history/2026-10-28-precanonical/product-decision-tree.md",
       "kind": "historical",
-      "state": "archived",
       "domain": "product",
       "layer": "history",
       "owner_role": "PM",
-      "content_review_state": "historical_only"
+      "lifecycle": "retired",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0036",
       "path": "docs/history/2026-10-28-precanonical/product-overview-2026.md",
       "kind": "historical",
-      "state": "archived",
       "domain": "product",
       "layer": "history",
       "owner_role": "PM",
-      "content_review_state": "historical_only"
+      "lifecycle": "retired",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0037",
       "path": "docs/history/CHANGELOG.md",
       "kind": "decision_record",
-      "state": "current",
       "domain": "governance",
       "layer": "product",
       "owner_role": "PM",
-      "content_review_state": "baseline_or_procedure_check",
-      "canonical_key": "product-change-ledger"
+      "canonical_key": "product-change-ledger",
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0038",
       "path": "docs/history/changes/CR-20261028-02.json",
       "kind": "decision_record",
-      "state": "historical",
       "domain": "governance",
       "layer": "product",
       "owner_role": "PM",
-      "content_review_state": "historical_only"
+      "lifecycle": "retired",
+      "decision_status": "not_applicable",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0039",
       "path": "docs/integrations/place-provider-bridge.json",
       "kind": "contract_map",
-      "state": "proposed",
       "domain": "integrations",
       "layer": "external",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "canonical_key": "provider-function-map-source"
     },
     {
       "id": "DOC-0040",
       "path": "docs/integrations/place-provider-bridge.md",
       "kind": "contract_map",
-      "state": "proposed",
       "domain": "integrations",
       "layer": "external",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "unresolved",
+      "canonical_key": "provider-function-map-guide"
     },
     {
       "id": "DOC-0041",
       "path": "docs/integrations/place-provider-data-boundaries.md",
-      "kind": "design",
-      "state": "proposed",
+      "kind": "research_and_proposal",
       "domain": "integrations",
       "layer": "external",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "unresolved"
     },
     {
       "id": "DOC-0042",
       "path": "docs/knowledge/claims.json",
       "kind": "claim_registry",
-      "state": "proposed",
       "domain": "knowledge",
       "layer": "evidence",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0043",
       "path": "docs/planning/feature-development-order.md",
       "kind": "plan",
-      "state": "proposed",
       "domain": "planning",
       "layer": "product",
       "owner_role": "PM",
-      "content_review_state": "decision_pending"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0044",
       "path": "docs/planning/feature-map-and-journeys.md",
       "kind": "plan",
-      "state": "proposed",
       "domain": "planning",
       "layer": "product",
       "owner_role": "PM",
-      "content_review_state": "decision_pending"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0045",
       "path": "docs/platform/agentic-conversation-runtime.md",
       "kind": "design",
-      "state": "proposed",
       "domain": "platform",
       "layer": "platform",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "retired",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0046",
       "path": "docs/platform/api-flow-documentation-method.md",
-      "kind": "design",
-      "state": "proposed",
+      "kind": "guide",
       "domain": "platform",
       "layer": "platform",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0047",
       "path": "docs/platform/async-jobs-and-triggers.md",
       "kind": "design",
-      "state": "proposed",
       "domain": "platform",
       "layer": "platform",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "retired",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0048",
       "path": "docs/platform/technical-architecture-2026.md",
       "kind": "design",
-      "state": "proposed",
       "domain": "platform",
       "layer": "platform",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "retired",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0049",
       "path": "docs/platform/use-case-runtime-flows.md",
       "kind": "design",
-      "state": "proposed",
       "domain": "platform",
       "layer": "platform",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending"
+      "lifecycle": "retired",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "retired_source_ref": "d1fa353"
     },
     {
       "id": "DOC-0050",
       "path": "docs/research/china/china-place-source-strategy.md",
       "kind": "research_and_proposal",
-      "state": "proposed",
       "domain": "research",
       "layer": "china",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending_and_source_recheck_required"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0051",
       "path": "docs/research/china/china-reservation-and-queue-channels.md",
       "kind": "research",
-      "state": "evidence",
       "domain": "research",
       "layer": "china",
       "owner_role": "engineering",
-      "content_review_state": "source_recheck_required"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "needs_review"
     },
     {
       "id": "DOC-0052",
       "path": "docs/research/china/china-traveler-field-research.md",
       "kind": "research",
-      "state": "evidence",
       "domain": "research",
       "layer": "china",
       "owner_role": "engineering",
-      "content_review_state": "source_recheck_required"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "needs_review"
     },
     {
       "id": "DOC-0053",
       "path": "docs/research/data/data-rights-and-research-plan-2026.md",
       "kind": "research_and_proposal",
-      "state": "proposed",
       "domain": "research",
       "layer": "data",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending_and_source_recheck_required"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0054",
       "path": "docs/research/data/statistical-linkage-pilot-2026.md",
       "kind": "research",
-      "state": "evidence",
       "domain": "research",
       "layer": "data",
       "owner_role": "engineering",
-      "content_review_state": "source_recheck_required"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "needs_review"
     },
     {
       "id": "DOC-0055",
       "path": "docs/research/inbound/inbound-taste-expectation-research-2026.md",
       "kind": "research",
-      "state": "evidence",
       "domain": "research",
       "layer": "inbound",
       "owner_role": "engineering",
-      "content_review_state": "source_recheck_required"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "needs_review"
     },
     {
       "id": "DOC-0056",
       "path": "docs/research/inbound/inbound-traveler-friction-by-market-2026.md",
       "kind": "research",
-      "state": "evidence",
       "domain": "research",
       "layer": "inbound",
       "owner_role": "engineering",
-      "content_review_state": "source_recheck_required"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "needs_review"
     },
     {
       "id": "DOC-0057",
       "path": "docs/research/integrations/api-mcp-integration-plan-2026.md",
       "kind": "research_and_proposal",
-      "state": "proposed",
       "domain": "research",
       "layer": "integrations",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending_and_source_recheck_required"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0058",
       "path": "docs/research/owner/owner-assistant-and-channel-publishing-2026.md",
       "kind": "research_and_proposal",
-      "state": "proposed",
       "domain": "research",
       "layer": "owner",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending_and_source_recheck_required"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0059",
       "path": "docs/research/owner/owner-dietary-payment-research-2026.md",
       "kind": "research",
-      "state": "evidence",
       "domain": "research",
       "layer": "owner",
       "owner_role": "engineering",
-      "content_review_state": "source_recheck_required"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "needs_review"
     },
     {
       "id": "DOC-0060",
       "path": "docs/research/synthesis/research-to-service-interactions-2026.md",
       "kind": "research_and_proposal",
-      "state": "proposed",
       "domain": "research",
       "layer": "synthesis",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending_and_source_recheck_required"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0061",
       "path": "docs/research/technology/place-search-and-review-architecture.md",
       "kind": "research_and_proposal",
-      "state": "proposed",
       "domain": "research",
       "layer": "technology",
       "owner_role": "engineering",
-      "content_review_state": "decision_pending_and_source_recheck_required"
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
     },
     {
       "id": "DOC-0062",
       "path": "docs/research/visit/booking-and-transit-friction-2026.md",
       "kind": "research",
-      "state": "evidence",
       "domain": "research",
       "layer": "visit",
       "owner_role": "engineering",
-      "content_review_state": "source_recheck_required"
+      "lifecycle": "active",
+      "decision_status": "not_applicable",
+      "source_review_state": "needs_review"
     },
     {
       "id": "DOC-0063",
       "path": "docs/service-requirements.md",
       "kind": "product_spec",
-      "state": "current",
       "domain": "product",
       "layer": "product",
       "owner_role": "PM",
       "canonical_key": "product-requirements",
-      "content_review_state": "baseline_or_procedure_check"
+      "lifecycle": "active",
+      "decision_status": "accepted",
+      "source_review_state": "not_applicable"
+    },
+    {
+      "id": "DOC-0064",
+      "path": "docs/features/place/place-design.md",
+      "kind": "design",
+      "domain": "place",
+      "layer": "application",
+      "owner_role": "engineering",
+      "canonical_key": "place-design",
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "units": [
+        {
+          "id": "DES-PLACE-01",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-01",
+            "UC-08",
+            "P-01"
+          ],
+          "depends_on": [],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "TP-D01",
+            "TP-D02",
+            "TP-D03"
+          ]
+        },
+        {
+          "id": "DES-PLACE-02",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-01",
+            "UC-02",
+            "UC-03"
+          ],
+          "depends_on": [
+            "DES-PLACE-01"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "TP-D04",
+            "TP-D05"
+          ]
+        },
+        {
+          "id": "DES-PLACE-03",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-10",
+            "UC-11",
+            "UC-13"
+          ],
+          "depends_on": [
+            "DES-PLACE-01"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "TP-D02",
+            "TP-D03"
+          ]
+        },
+        {
+          "id": "DES-PLACE-04",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-08",
+            "UC-09"
+          ],
+          "depends_on": [
+            "DES-PLACE-01"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "TP-D01",
+            "TP-D06"
+          ]
+        },
+        {
+          "id": "DES-PLACE-05",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-01",
+            "UC-08"
+          ],
+          "depends_on": [
+            "DES-PLACE-02"
+          ],
+          "claim_refs": [
+            "CLM-PLACE-GOOGLE-ID",
+            "CLM-PLACE-NAVER-ID",
+            "CLM-PLACE-AMAP-RETENTION"
+          ],
+          "adr_refs": [],
+          "open_refs": [
+            "TP-D04",
+            "TP-D05",
+            "TP-D06",
+            "TP-D07"
+          ]
+        },
+        {
+          "id": "DES-PLACE-06",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-01",
+            "UC-08",
+            "UC-10"
+          ],
+          "depends_on": [
+            "DES-PLACE-03",
+            "DES-PLACE-05"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "TP-D01",
+            "TP-D07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DOC-0065",
+      "path": "docs/features/review/review-design.md",
+      "kind": "design",
+      "domain": "review",
+      "layer": "application",
+      "owner_role": "engineering",
+      "canonical_key": "review-design",
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "units": [
+        {
+          "id": "DES-REVIEW-01",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-05",
+            "UC-10",
+            "D-01"
+          ],
+          "depends_on": [],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "RP-01",
+            "RP-07"
+          ]
+        },
+        {
+          "id": "DES-REVIEW-02",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-10"
+          ],
+          "depends_on": [
+            "DES-REVIEW-01"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "RP-01"
+          ]
+        },
+        {
+          "id": "DES-REVIEW-03",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-05",
+            "UC-10"
+          ],
+          "depends_on": [
+            "DES-REVIEW-01",
+            "DES-REVIEW-02"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "RP-02",
+            "RP-03",
+            "RP-04",
+            "RP-05",
+            "RP-06",
+            "RP-07",
+            "RP-08",
+            "RP-09",
+            "RP-10",
+            "RP-11",
+            "RP-12",
+            "RP-13"
+          ]
+        },
+        {
+          "id": "DES-REVIEW-04",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-05",
+            "UC-13"
+          ],
+          "depends_on": [
+            "DES-REVIEW-01",
+            "DES-REVIEW-03"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "RP-09",
+            "RP-10",
+            "RP-11",
+            "RP-14"
+          ]
+        },
+        {
+          "id": "DES-REVIEW-05",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-05",
+            "UC-10",
+            "UC-13"
+          ],
+          "depends_on": [
+            "DES-REVIEW-02",
+            "DES-REVIEW-04"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "RP-01",
+            "RP-14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DOC-0066",
+      "path": "docs/platform/system-design.md",
+      "kind": "design",
+      "domain": "system",
+      "layer": "platform",
+      "owner_role": "engineering",
+      "canonical_key": "system-design",
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "units": [
+        {
+          "id": "DES-SYSTEM-01",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-01",
+            "UC-10",
+            "UC-12"
+          ],
+          "depends_on": [
+            "DES-PLACE-01",
+            "DES-REVIEW-01",
+            "DES-DISCOVERY-01"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": []
+        },
+        {
+          "id": "DES-SYSTEM-02",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-01",
+            "UC-10",
+            "UC-13"
+          ],
+          "depends_on": [
+            "DES-SYSTEM-01",
+            "DES-REVIEW-03"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "RP-02",
+            "RP-03",
+            "RP-04",
+            "RP-05",
+            "RP-06"
+          ]
+        },
+        {
+          "id": "DES-SYSTEM-03",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-10",
+            "UC-12",
+            "UC-13"
+          ],
+          "depends_on": [
+            "DES-SYSTEM-02"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "RP-03",
+            "RP-10",
+            "RP-11",
+            "RP-13"
+          ]
+        },
+        {
+          "id": "DES-SYSTEM-04",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-06",
+            "UC-07",
+            "UC-11",
+            "UC-12"
+          ],
+          "depends_on": [
+            "DES-SYSTEM-03"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": []
+        },
+        {
+          "id": "DES-SYSTEM-05",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-01",
+            "UC-12"
+          ],
+          "depends_on": [
+            "DES-SYSTEM-01"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "RP-06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DOC-0067",
+      "path": "docs/features/discovery/discovery-design.md",
+      "kind": "design",
+      "domain": "discovery",
+      "layer": "application",
+      "owner_role": "engineering",
+      "canonical_key": "discovery-design",
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "units": [
+        {
+          "id": "DES-DISCOVERY-01",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-02",
+            "UC-03",
+            "UC-08"
+          ],
+          "depends_on": [
+            "DES-PLACE-01"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "PG-01",
+            "PG-02",
+            "PG-03",
+            "PG-04",
+            "PG-05",
+            "PG-06",
+            "PG-07"
+          ]
+        },
+        {
+          "id": "DES-DISCOVERY-02",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-02",
+            "UC-03",
+            "UC-12"
+          ],
+          "depends_on": [
+            "DES-SYSTEM-01",
+            "DES-DISCOVERY-01"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "PG-04",
+            "PG-05"
+          ]
+        },
+        {
+          "id": "DES-DISCOVERY-03",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-02",
+            "UC-03"
+          ],
+          "depends_on": [
+            "DES-PLACE-02",
+            "DES-REVIEW-04"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "RP-14",
+            "PG-01"
+          ]
+        },
+        {
+          "id": "DES-DISCOVERY-04",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-03"
+          ],
+          "depends_on": [
+            "DES-DISCOVERY-01"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "PG-01",
+            "PG-02",
+            "PG-03",
+            "PG-04",
+            "PG-05",
+            "PG-06",
+            "PG-07",
+            "PG-08",
+            "PG-09",
+            "PG-10",
+            "PG-11",
+            "PG-12",
+            "PG-13",
+            "PG-14"
+          ]
+        },
+        {
+          "id": "DES-DISCOVERY-05",
+          "decision_status": "proposed",
+          "spec_refs": [
+            "UC-02",
+            "UC-03"
+          ],
+          "depends_on": [
+            "DES-DISCOVERY-03",
+            "DES-DISCOVERY-04"
+          ],
+          "claim_refs": [],
+          "adr_refs": [],
+          "open_refs": [
+            "PG-06",
+            "PG-13",
+            "PG-14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DOC-0068",
+      "path": "docs/governance/document-lifecycle.md",
+      "kind": "guide",
+      "domain": "governance",
+      "layer": "governance",
+      "owner_role": "PM",
+      "lifecycle": "active",
+      "decision_status": "accepted",
+      "source_review_state": "not_applicable",
+      "canonical_key": "document-lifecycle"
+    },
+    {
+      "id": "DOC-0069",
+      "path": "docs/decisions/ADR-0001-git-design-snapshots.md",
+      "kind": "decision_record",
+      "domain": "governance",
+      "layer": "architecture",
+      "owner_role": "engineering",
+      "lifecycle": "active",
+      "decision_status": "accepted",
+      "source_review_state": "not_applicable",
+      "canonical_key": "design-snapshot-decision",
+      "record_id": "ADR-0001"
+    },
+    {
+      "id": "DOC-0070",
+      "path": "docs/history/changes/CR-20261113-01.json",
+      "kind": "decision_record",
+      "domain": "governance",
+      "layer": "history",
+      "owner_role": "PM",
+      "lifecycle": "active",
+      "decision_status": "accepted",
+      "source_review_state": "not_applicable"
+    },
+    {
+      "id": "DOC-0071",
+      "path": "docs/history/design-changes/DCR-20261113-01.json",
+      "kind": "decision_record",
+      "domain": "governance",
+      "layer": "history",
+      "owner_role": "engineering",
+      "lifecycle": "active",
+      "decision_status": "accepted",
+      "source_review_state": "not_applicable"
+    },
+    {
+      "id": "DOC-0072",
+      "path": "docs/history/design-snapshots/POT-DESIGN-0001.json",
+      "kind": "snapshot_manifest",
+      "domain": "governance",
+      "layer": "history",
+      "owner_role": "engineering",
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
     }
   ],
   "audit": {
     "date": "2026-11-02",
     "scope": "Full file inventory, role classification and local-link integrity. External factual claims were not all revalidated."
-  }
+  },
+  "open_decisions": [
+    {
+      "id": "RP-01",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md"
+    },
+    {
+      "id": "RP-02",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md"
+    },
+    {
+      "id": "RP-03",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md"
+    },
+    {
+      "id": "RP-04",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md"
+    },
+    {
+      "id": "RP-05",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md"
+    },
+    {
+      "id": "RP-06",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md"
+    },
+    {
+      "id": "RP-07",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md"
+    },
+    {
+      "id": "RP-08",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md"
+    },
+    {
+      "id": "RP-09",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md"
+    },
+    {
+      "id": "RP-10",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md"
+    },
+    {
+      "id": "RP-11",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md"
+    },
+    {
+      "id": "RP-12",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md"
+    },
+    {
+      "id": "RP-13",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md"
+    },
+    {
+      "id": "RP-14",
+      "path": "docs/features/review/review-cold-pipeline-decisions.md"
+    },
+    {
+      "id": "PG-01",
+      "path": "docs/features/discovery/discovery-design.md"
+    },
+    {
+      "id": "PG-02",
+      "path": "docs/features/discovery/discovery-design.md"
+    },
+    {
+      "id": "PG-03",
+      "path": "docs/features/discovery/discovery-design.md"
+    },
+    {
+      "id": "PG-04",
+      "path": "docs/features/discovery/discovery-design.md"
+    },
+    {
+      "id": "PG-05",
+      "path": "docs/features/discovery/discovery-design.md"
+    },
+    {
+      "id": "PG-06",
+      "path": "docs/features/discovery/discovery-design.md"
+    },
+    {
+      "id": "PG-07",
+      "path": "docs/features/discovery/discovery-design.md"
+    },
+    {
+      "id": "PG-08",
+      "path": "docs/features/discovery/discovery-design.md"
+    },
+    {
+      "id": "PG-09",
+      "path": "docs/features/discovery/discovery-design.md"
+    },
+    {
+      "id": "PG-10",
+      "path": "docs/features/discovery/discovery-design.md"
+    },
+    {
+      "id": "PG-11",
+      "path": "docs/features/discovery/discovery-design.md"
+    },
+    {
+      "id": "PG-12",
+      "path": "docs/features/discovery/discovery-design.md"
+    },
+    {
+      "id": "PG-13",
+      "path": "docs/features/discovery/discovery-design.md"
+    },
+    {
+      "id": "PG-14",
+      "path": "docs/features/discovery/discovery-design.md"
+    },
+    {
+      "id": "TP-D01",
+      "path": "docs/features/place/place-design.md"
+    },
+    {
+      "id": "TP-D02",
+      "path": "docs/features/place/place-design.md"
+    },
+    {
+      "id": "TP-D03",
+      "path": "docs/features/place/place-design.md"
+    },
+    {
+      "id": "TP-D04",
+      "path": "docs/features/place/place-design.md"
+    },
+    {
+      "id": "TP-D05",
+      "path": "docs/features/place/place-design.md"
+    },
+    {
+      "id": "TP-D06",
+      "path": "docs/features/place/place-design.md"
+    },
+    {
+      "id": "TP-D07",
+      "path": "docs/features/place/place-design.md"
+    }
+  ]
 }

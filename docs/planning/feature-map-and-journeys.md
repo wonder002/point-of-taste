@@ -1,6 +1,6 @@
 # 기능 영역과 교차 사용자 여정 지도
 
-작성일: 2026-11-02 · 상태: **기능 구조 제안·문서 탐색 지도** · 제품 정본: [POT-SPEC 0.2.0](../service-requirements.md). 이 문서의 `FM-*`와 `JNY-*`는 설계 탐색용 ID이며 정본의 요구사항·UC·BDD ID가 아니다. 기존 제품 의미는 정본이 우선한다. 특히 **회원가입·로그인·로그아웃·회원 탈퇴·온보딩**은 사용자가 이번 설계에서 제시한 범위이나 정본에 독립 요구사항이 없어 **제품 명세 추가 후보**로 표시한다. 세부 동작·수집 정보·출시 범위는 아직 확정하지 않는다.
+작성일: 2026-11-02 · 상태: **기능 구조 제안·문서 탐색 지도** · 제품 정본: [POT-SPEC](../service-requirements.md). 이 문서의 `FM-*`와 `JNY-*`는 설계 탐색용 ID이며 정본의 요구사항·UC·BDD ID가 아니다. 기존 제품 의미는 정본이 우선한다. 특히 **회원가입·로그인·로그아웃·회원 탈퇴·온보딩**은 사용자가 이번 설계에서 제시한 범위이나 정본에 독립 요구사항이 없어 **제품 명세 추가 후보**로 표시한다. 세부 동작·수집 정보·출시 범위는 아직 확정하지 않는다.
 
 ## 1. 기능을 자르는 기준
 
@@ -83,13 +83,13 @@ flowchart LR
 
 ### JNY-03·04 — 장소 검색에서 없는 지점의 등록까지
 
-검색어/지역 → 기존 지점/별칭 후보 + 권한 있는 공급자 후보 → 사용자 지점 선택. `Existing`이면 내부 `PlaceAnchorId`로 상세·저장·리뷰 진입을 이어간다. 동명이점이면 다시 선택하거나 `ResolutionCase`로 보낸다. 내부 지점이 없으면 공급자 결과를 그대로 공개 원장으로 만들지 않고, 사용자/주인·허용된 독립 자료의 지점 근거를 받아 `PlaceCandidate`로 접수한다. 접수 후 상태 조회와 검토 판정이 이어진다. 외부 ID가 없거나 보관권이 미확인이면 그 권한으로 허용된 행동만 제공한다. [기술 흐름](../features/place/place-entry-application-flows.md), [공급자 경계](../integrations/place-provider-data-boundaries.md)
+검색어/지역 → 기존 지점/별칭 후보 + 권한 있는 공급자 후보 → 사용자 지점 선택. `Existing`이면 내부 `PlaceAnchorId`로 상세·저장·리뷰 진입을 이어간다. 동명이점이면 다시 선택하거나 `ResolutionCase`로 보낸다. 내부 지점이 없으면 공급자 결과를 그대로 공개 원장으로 만들지 않고, 사용자/주인·허용된 독립 자료의 지점 근거를 받아 `PlaceCandidate`로 접수한다. 접수 후 상태 조회와 검토 판정이 이어진다. 외부 ID가 없거나 보관권이 미확인이면 그 권한으로 허용된 행동만 제공한다. [기술 흐름](../features/place/place-design.md), [공급자 경계](../integrations/place-provider-data-boundaries.md)
 
 리뷰 작성·주인 신청 도중 장소가 없다는 사실을 발견해도 같은 JNY-04로 진입한다. 승인 전 리뷰 초안·주인 증빙을 어떻게 보관하고 나중에 연결할지는 **별도 결정**이다. 이 연결 없이 리뷰·주인 기능을 `장소 검색 실패`로만 종료하면 실제 기여 흐름이 막힌다.
 
 ### JNY-06·07 — 리뷰 조회, 작성, 공개, 콜드 분석
 
-조회는 **현재 공개 가능한 리뷰 원문**을 지점/메뉴별로 읽고 원문·번역·세 관점·증거 수준을 구분한다. 작성은 정확한 지점 선택 → 원문/선택적 방문 맥락·증거 → 앱 서버의 원장 접수 결과 반환이다. 이후 공개/증빙 판정과 검색·추천용 콜드 분석은 서로 다른 경로다. 원문 조회는 분석 완료를 기다리지 않는다. 증거가 없다는 이유만으로 허위라고 단정하지 않는다. [리뷰 경계](../features/review/review-pipeline-architecture.md), [RP 결정](../features/review/review-cold-pipeline-decisions.md)
+조회는 **현재 공개 가능한 리뷰 원문**을 지점/메뉴별로 읽고 원문·번역·세 관점·증거 수준을 구분한다. 작성은 정확한 지점 선택 → 원문/선택적 방문 맥락·증거 → 앱 서버의 원장 접수 결과 반환이다. 이후 공개/증빙 판정과 검색·추천용 콜드 분석은 서로 다른 경로다. 원문 조회는 분석 완료를 기다리지 않는다. 증거가 없다는 이유만으로 허위라고 단정하지 않는다. [리뷰 경계](../features/review/review-design.md), [RP 결정](../features/review/review-cold-pipeline-decisions.md)
 
 리뷰 수정·삭제·숨김·지점 오연결 신고는 조회/분류/파생 설명까지 영향을 준다. 공개 정책, 분석 입력, 무효화·재처리 방식은 RP-01~14를 결정한 뒤 상세 상태도와 BDD로 내린다.
 
@@ -105,9 +105,9 @@ flowchart LR
 | --- | --- | --- |
 | 1. 제품 행동·상태 | [POT-SPEC](../service-requirements.md) | 현재 유일한 제품 정본. `확정/제안/O-ID` 구분 |
 | 2. 전체 기능·여정 지도 | **이 문서** | 영역·교차 흐름·빈칸의 탐색 인덱스. 새 제품 규칙을 확정하지 않음 |
-| 3. 과업별 상세 흐름 | [장소 진입](../features/place/place-entry-application-flows.md), [UC 런타임](../platform/use-case-runtime-flows.md), [대화](../platform/agentic-conversation-runtime.md), [리뷰](../features/review/review-pipeline-architecture.md) | 하나의 과업에서 호출·상태·실패·책임을 확인 |
+| 3. 과업별 상세 흐름 | [장소 진입](../features/place/place-design.md), [UC 런타임](../platform/system-design.md), [대화](../features/discovery/discovery-design.md), [리뷰](../features/review/review-design.md) | 하나의 과업에서 호출·상태·실패·책임을 확인 |
 | 4. API·외부 연동 | [API 작업 매핑](../platform/api-flow-documentation-method.md), [공급자 브리지](../integrations/place-provider-bridge.md), [데이터 권리](../integrations/place-provider-data-boundaries.md) | `operationId`와 공급자 권한을 연결. 여러 경로 예시는 아직 계약 아님 |
-| 5. 순서·결정 | [개발 순서](feature-development-order.md), [RP](../features/review/review-cold-pipeline-decisions.md), [PG](../features/discovery/personalization-and-graph-decisions.md), [CR 이력](../history/CHANGELOG.md) | 선행 게이트·미결정·변경 이유를 확인 |
+| 5. 순서·결정 | [개발 순서](feature-development-order.md), [RP](../features/review/review-cold-pipeline-decisions.md), [PG](../features/discovery/discovery-design.md), [CR 이력](../history/CHANGELOG.md) | 선행 게이트·미결정·변경 이유를 확인 |
 
 **다음 리팩터링 단위:** (a) 이 지도에서 선택한 여정 하나를 상세 흐름표/상태도/BDD로 확장, (b) 그 흐름의 기술 문서에 중복 적힌 API 경로를 `operationId`로 연결, (c) 제품 의미가 새로 정해진 계정·온보딩은 CR을 통해 POT-SPEC에 `제안` 또는 `확정` 상태로 추가, (d) 실제 구현 계약은 한 OpenAPI로 유지한다. 이전 초안은 계속 읽기 전용이다.
 

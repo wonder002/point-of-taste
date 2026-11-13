@@ -17,8 +17,11 @@
 
 ## 기술 설계와 문제 학습
 
+- 현재 기술 설계 진입점은 `docs/platform/system-design.md`, `docs/features/place/place-design.md`, `docs/features/review/review-design.md`, `docs/features/discovery/discovery-design.md` 네 문서다. 각 `DES-*` 절의 `decision_status`와 연결된 RP·TP·PG 미결 결정을 먼저 확인한다. 퇴역 경로는 Git 복원 자료이며 구현 기준이 아니다.
+- 설계 의미가 달라지면 [문서 변경 절차](docs/governance/document-lifecycle.md)에 따라 DCR에 단위·관계 전후 지문과 이유를 기록한다. 지속적인 기술 선택은 ADR에 남기고, 설계 판본은 `POT-DESIGN-*` 목록과 주석 Git 태그로 복원한다. 첫 판본은 미결 선택지가 있는 `working_snapshot`이다.
 - 기능별·플랫폼별 현재 탐색 경로는 [문서 진입점](docs/README.md)을 따른다. `docs/catalog.json`의 종류·상태와 문서 상단의 제안/미결 표시를 확인한다. 기술 제안·연구는 제품 정본을 대체하지 않으며 공급자 계약·배포 지역·모델 선택을 확정하지 않는다.
 - 작업 시작 시 `python3 scripts/doc_graph.py related <코드 경로 또는 UC-ID>`로 관련 문서와 명세 단위를 찾는다. 문서·코드 변경 뒤 `python3 scripts/doc_graph.py build`, `python3 scripts/doc_graph.py check`, `python3 scripts/check_product_spec.py`를 실행한다. `docs/generated/`의 인덱스는 직접 수정하지 않는다. 새 문서를 만들면 목록에 등록하고 기존 문서와 중복되는 현재본을 퇴역시킨다.
+- 기술 설계가 바뀌었으면 `python3 scripts/design_change.py check`도 실행한다. 설계 스냅샷 태그가 있으면 `python3 scripts/design_snapshot.py verify-known`으로 원문·지문·관계를 재검증한다.
 - 외부 정책·API·연구 주장은 파일 수정일로 최신성을 판단하지 않는다. [핵심 주장 목록](docs/knowledge/claims.json)의 적용 범위·원천·확인일·검토 상태를 확인하고, 연결 주장의 검토 결과를 남긴다. 그래프 결과는 영향 검토 후보이며 사실·권리의 자동 승인 결과가 아니다.
 - 반복 결함과 하네스 오탐·누락은 [문제 기록·규칙 학습 절차](docs/governance/engineering-harness-learning.md)에 따라 원인과 검출 지점을 남긴다. 제품 의미는 CR, 기술 구조는 ADR, 코드 형태는 언어별 정적 검사, 동작은 테스트에 반영한다.
 - 현재 저장소에는 제품 앱 코드가 없다. 언어별 린터는 해당 코드가 생긴 뒤 도입한다. 문서 변경의 관계 후보 알림은 `.codex/hooks.json`, 구조 검사는 `.pre-commit-config.yaml`에서 관리한다.
