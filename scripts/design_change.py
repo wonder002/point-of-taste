@@ -40,7 +40,7 @@ def diff(base_graph: dict, current_graph: dict, base_catalog: dict, current_cata
         if path.startswith('docs/features/discovery/') or path.endswith('agentic-conversation-runtime.md'): return 'docs/features/discovery/discovery-design.md'
         return 'docs/platform/system-design.md'
     retired = {path: {'before_sha256': old_fingerprints[path], 'replacement_entrypoint': replacement(path)}
-               for path, old in sorted(old_paths.items()) if old.get('kind') == 'design' and (path not in new_paths or new_paths[path].get('lifecycle') == 'retired')}
+               for path, old in sorted(old_paths.items()) if old.get('kind') == 'design' and old.get('lifecycle', 'active') == 'active' and (path not in new_paths or new_paths[path].get('lifecycle') == 'retired')}
     added_docs = sorted(path for path, new in new_paths.items() if new.get('kind') == 'design' and new.get('lifecycle') == 'active' and path not in old_paths)
     return {
         'added': {k: after[k] for k in sorted(after.keys() - before.keys())},

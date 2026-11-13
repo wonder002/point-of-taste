@@ -10,6 +10,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_product_spec
+import design_change
 import doc_graph
 
 
@@ -51,6 +52,12 @@ class GovernanceTests(unittest.TestCase):
         self.assertTrue(any('withdrawn requirement' in e and 'P-01' in e for e in errors))
         self.assertTrue(any('confirmed requirement has no UC link: F-01' in e for e in errors))
         self.assertIn('new UC lacks BDD example link: UC-99', errors)
+
+    def test_new_change_does_not_retire_already_retired_documents_again(self):
+        graph, errors = doc_graph.build()
+        self.assertEqual(errors, [])
+        patch = design_change.diff(graph, graph, self.catalog, self.catalog)
+        self.assertEqual(patch['retired_design_documents'], {})
 
 
 if __name__ == '__main__':

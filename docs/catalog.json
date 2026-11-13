@@ -877,7 +877,8 @@
           "spec_refs": [
             "UC-05",
             "UC-10",
-            "D-01"
+            "D-01",
+            "T-11"
           ],
           "depends_on": [],
           "claim_refs": [],
@@ -891,7 +892,9 @@
           "id": "DES-REVIEW-02",
           "decision_status": "proposed",
           "spec_refs": [
-            "UC-10"
+            "UC-10",
+            "T-10",
+            "T-11"
           ],
           "depends_on": [
             "DES-REVIEW-01"
@@ -935,11 +938,15 @@
           "decision_status": "proposed",
           "spec_refs": [
             "UC-05",
-            "UC-13"
+            "UC-13",
+            "UC-14",
+            "T-09",
+            "T-10",
+            "T-12",
+            "T-13"
           ],
           "depends_on": [
-            "DES-REVIEW-01",
-            "DES-REVIEW-03"
+            "DES-REVIEW-01"
           ],
           "claim_refs": [],
           "adr_refs": [],
@@ -956,7 +963,9 @@
           "spec_refs": [
             "UC-05",
             "UC-10",
-            "UC-13"
+            "UC-13",
+            "UC-14",
+            "T-12"
           ],
           "depends_on": [
             "DES-REVIEW-02",
@@ -1247,6 +1256,39 @@
     {
       "id": "DOC-0072",
       "path": "docs/history/design-snapshots/POT-DESIGN-0001.json",
+      "kind": "snapshot_manifest",
+      "domain": "governance",
+      "layer": "history",
+      "owner_role": "engineering",
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
+    },
+    {
+      "id": "DOC-0073",
+      "path": "docs/history/changes/CR-20261113-02.json",
+      "kind": "decision_record",
+      "domain": "governance",
+      "layer": "history",
+      "owner_role": "PM",
+      "lifecycle": "active",
+      "decision_status": "accepted",
+      "source_review_state": "not_applicable"
+    },
+    {
+      "id": "DOC-0074",
+      "path": "docs/history/design-changes/DCR-20261113-02.json",
+      "kind": "decision_record",
+      "domain": "governance",
+      "layer": "history",
+      "owner_role": "engineering",
+      "lifecycle": "active",
+      "decision_status": "accepted",
+      "source_review_state": "not_applicable"
+    },
+    {
+      "id": "DOC-0075",
+      "path": "docs/history/design-snapshots/POT-DESIGN-0002.json",
       "kind": "snapshot_manifest",
       "domain": "governance",
       "layer": "history",
