@@ -1372,6 +1372,28 @@
       "lifecycle": "active",
       "decision_status": "proposed",
       "source_review_state": "not_applicable"
+    },
+    {
+      "id": "DOC-0078",
+      "path": "docs/history/design-changes/DCR-20261113-04.json",
+      "kind": "decision_record",
+      "domain": "governance",
+      "layer": "history",
+      "owner_role": "engineering",
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
+    },
+    {
+      "id": "DOC-0079",
+      "path": "docs/history/design-snapshots/POT-DESIGN-0004.json",
+      "kind": "snapshot_manifest",
+      "domain": "governance",
+      "layer": "history",
+      "owner_role": "engineering",
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable"
     }
   ],
   "audit": {

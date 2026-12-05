@@ -4732,7 +4732,7 @@
         "RP-12"
       ],
       "path": "docs/features/review/review-design.md",
-      "sha256": "f57158b98bc6e1a9b540ee294b5c974295b1628db5a4937aed7ff0a5dafe36fa",
+      "sha256": "3a95ada6b0b8a20b7acb3f2aff8808bc216bc27800c2390bf792bfdc3c9fb6b7",
       "spec_refs": [
         "UC-05",
         "UC-10",
@@ -4870,7 +4870,7 @@
         "RP-01"
       ],
       "path": "docs/platform/system-design.md",
-      "sha256": "8251573d3e27fe8bb454e9b44e75b5ddf638b88b0cc6d282f46cd0a2cbd08138",
+      "sha256": "15969f92e3ab1edf6a707de50ff63abde16353ae79da28edc65085704061bdae",
       "spec_refs": [
         "UC-01",
         "UC-05",
@@ -5798,7 +5798,7 @@
       "lifecycle": "active",
       "owner_role": "engineering",
       "path": "docs/features/review/review-design.md",
-      "sha256": "181f26d7d020fbf6df2b2d8121e3722a803f2ceaeb85919656e850aa5141da1f",
+      "sha256": "0a34bc57d0e9010cf7dbd33f4e3de4afc4f29d62764439e8fc19de6c299c0cb6",
       "source_review_state": "not_applicable",
       "units": [
         {
@@ -5949,7 +5949,7 @@
       "lifecycle": "active",
       "owner_role": "engineering",
       "path": "docs/platform/system-design.md",
-      "sha256": "9e7cc8d168b5baf072760e55a6cf353e4abd5bb6d120560811883fb01bc9de51",
+      "sha256": "dde1f48368daaf66f7eabb191d7fae801621231907b4b015ddfa28d0f063a3ee",
       "source_review_state": "not_applicable",
       "units": [
         {
@@ -6313,6 +6313,30 @@
       "owner_role": "engineering",
       "path": "docs/history/design-snapshots/POT-DESIGN-0003.json",
       "sha256": "f6a0f5b412935e90455473ad685bd68db8eb5bc873e2aa642fe67aa07491b45a",
+      "source_review_state": "not_applicable"
+    },
+    "DOC-0078": {
+      "decision_status": "proposed",
+      "domain": "governance",
+      "id": "DOC-0078",
+      "kind": "decision_record",
+      "layer": "history",
+      "lifecycle": "active",
+      "owner_role": "engineering",
+      "path": "docs/history/design-changes/DCR-20261113-04.json",
+      "sha256": "d4ac24e90d87296c95cc84cf8520f189da4c2255fca058d7b6566b869a1ea2e9",
+      "source_review_state": "not_applicable"
+    },
+    "DOC-0079": {
+      "decision_status": "proposed",
+      "domain": "governance",
+      "id": "DOC-0079",
+      "kind": "snapshot_manifest",
+      "layer": "history",
+      "lifecycle": "active",
+      "owner_role": "engineering",
+      "path": "docs/history/design-snapshots/POT-DESIGN-0004.json",
+      "sha256": "7dd4a2d62df6421ed10945d93dbd2a4f8d7c2bc4def5d3e6d03d6fdf05e7b45f",
       "source_review_state": "not_applicable"
     },
     "EX-01": {
