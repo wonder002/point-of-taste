@@ -1147,6 +1147,16 @@
     ],
     [
       "DOC-0001",
+      "links_to",
+      "DOC-0080"
+    ],
+    [
+      "DOC-0001",
+      "links_to",
+      "DOC-0081"
+    ],
+    [
+      "DOC-0001",
       "references",
       "UC-01"
     ],
@@ -3016,6 +3026,61 @@
       "ADR-0001"
     ],
     [
+      "DOC-0080",
+      "links_to",
+      "DOC-0066"
+    ],
+    [
+      "DOC-0080",
+      "records",
+      "ADR-0002"
+    ],
+    [
+      "DOC-0080",
+      "references",
+      "G-01"
+    ],
+    [
+      "DOC-0080",
+      "references",
+      "T-09"
+    ],
+    [
+      "DOC-0080",
+      "references",
+      "T-12"
+    ],
+    [
+      "DOC-0081",
+      "links_to",
+      "DOC-0064"
+    ],
+    [
+      "DOC-0081",
+      "links_to",
+      "DOC-0065"
+    ],
+    [
+      "DOC-0081",
+      "links_to",
+      "DOC-0066"
+    ],
+    [
+      "DOC-0081",
+      "records",
+      "ADR-0003"
+    ],
+    [
+      "DOC-0081",
+      "references",
+      "EX-07"
+    ],
+    [
+      "DOC-0081",
+      "references",
+      "T-12"
+    ],
+    [
       "EX-01",
       "asserts",
       "F-07"
@@ -4187,6 +4252,16 @@
       "kind": "adr",
       "path": "docs/decisions/ADR-0001-git-design-snapshots.md"
     },
+    "ADR-0002": {
+      "decision_status": "proposed",
+      "kind": "adr",
+      "path": "docs/decisions/ADR-0002-spring-boot-server-architecture.md"
+    },
+    "ADR-0003": {
+      "decision_status": "proposed",
+      "kind": "adr",
+      "path": "docs/decisions/ADR-0003-persistence-and-selective-dual-key.md"
+    },
     "C-01": {
       "decision_status": "not_applicable",
       "kind": "spec_unit",
@@ -4889,7 +4964,7 @@
       "lifecycle": "active",
       "owner_role": "PM",
       "path": "docs/README.md",
-      "sha256": "a38a7e14ff925972c2aec9911df1418206473818a6a16108ad0e91ec827821bf",
+      "sha256": "58a306475122a5bff417fbbed6fc5e9f8806a1d301e3935c82a8fe5a2dbaf8a1",
       "source_review_state": "not_applicable"
     },
     "DOC-0002": {
@@ -6337,6 +6412,34 @@
       "owner_role": "engineering",
       "path": "docs/history/design-snapshots/POT-DESIGN-0004.json",
       "sha256": "7dd4a2d62df6421ed10945d93dbd2a4f8d7c2bc4def5d3e6d03d6fdf05e7b45f",
+      "source_review_state": "not_applicable"
+    },
+    "DOC-0080": {
+      "canonical_key": "server-architecture-decision",
+      "decision_status": "proposed",
+      "domain": "platform",
+      "id": "DOC-0080",
+      "kind": "decision_record",
+      "layer": "architecture",
+      "lifecycle": "active",
+      "owner_role": "engineering",
+      "path": "docs/decisions/ADR-0002-spring-boot-server-architecture.md",
+      "record_id": "ADR-0002",
+      "sha256": "0ca57cca43dd92aae6c8d066361a3a4feb77d4abf54daa14f7faea396da15807",
+      "source_review_state": "not_applicable"
+    },
+    "DOC-0081": {
+      "canonical_key": "persistence-and-id-decision",
+      "decision_status": "proposed",
+      "domain": "platform",
+      "id": "DOC-0081",
+      "kind": "decision_record",
+      "layer": "architecture",
+      "lifecycle": "active",
+      "owner_role": "engineering",
+      "path": "docs/decisions/ADR-0003-persistence-and-selective-dual-key.md",
+      "record_id": "ADR-0003",
+      "sha256": "0fe1db8b263e753e8bc0f8270e04e301de31dabed9a674d3a852edf0d3380ef2",
       "source_review_state": "not_applicable"
     },
     "EX-01": {
