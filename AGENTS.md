@@ -33,3 +33,10 @@
 - 각 항목은 기술 면접에서 설명할 수 있는 수준으로 **비교군, 선택 이유와 근거(출처·확인 시점), 기각 사유, 예상 꼬리 질문과 대응, 재검토 조건**을 포함한다.
 - 지속적인 팀·저장소 수준의 기술 결정은 기존 규칙대로 `docs/decisions/ADR-*.md`에도 별도 기록한다.
 
+## Git 워크플로와 에이전트 가드레일
+
+- 브랜치, 리베이스, 작업 유형(`TaskType` Enum)별 커밋·PR 규약은 [CONTRIBUTING.md](CONTRIBUTING.md)를 따른다.
+- `main` 직접 커밋, `git commit --no-verify`, `git push --force`를 금지한다. 이미 푸시한 개인 브랜치를 리베이스 뒤 갱신할 때는 `--force-with-lease`만 사용한다.
+- 코드 변경 작업은 반드시 유형에 맞는 브랜치(`<type>/[<issue>-]<slug>`)에서 수행하고, PR을 열기 전에 `python3 scripts/check_git_conventions.py`와 저장소 단위 테스트를 통과시킨다.
+
+
