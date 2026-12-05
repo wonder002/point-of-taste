@@ -12,6 +12,14 @@
     {
       "glob": "scripts/doc_graph.py",
       "documents": ["docs/governance/spec-harness-and-wiki.md"]
+    },
+    {
+      "glob": "apps/server/**",
+      "documents": [
+        "docs/platform/system-design.md",
+        "docs/decisions/ADR-0002-spring-boot-server-architecture.md",
+        "docs/decisions/ADR-0003-persistence-and-selective-dual-key.md"
+      ]
     }
   ]
 }
