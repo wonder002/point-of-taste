@@ -24,7 +24,7 @@
 - 기술 설계가 바뀌었으면 `python3 scripts/design_change.py check`도 실행한다. 설계 스냅샷 태그가 있으면 `python3 scripts/design_snapshot.py verify-known`으로 원문·지문·관계를 재검증한다.
 - 외부 정책·API·연구 주장은 파일 수정일로 최신성을 판단하지 않는다. [핵심 주장 목록](docs/knowledge/claims.json)의 적용 범위·원천·확인일·검토 상태를 확인하고, 연결 주장의 검토 결과를 남긴다. 그래프 결과는 영향 검토 후보이며 사실·권리의 자동 승인 결과가 아니다.
 - 반복 결함과 하네스 오탐·누락은 [문제 기록·규칙 학습 절차](docs/governance/engineering-harness-learning.md)에 따라 원인과 검출 지점을 남긴다. 제품 의미는 CR, 기술 구조는 ADR, 코드 형태는 언어별 정적 검사, 동작은 테스트에 반영한다.
-- 현재 저장소에는 제품 앱 코드가 없다. 언어별 린터는 해당 코드가 생긴 뒤 도입한다. 문서 변경의 관계 후보 알림은 `.codex/hooks.json`, 구조 검사는 `.pre-commit-config.yaml`에서 관리한다.
+- 현재 저장소에는 제품 앱 코드가 없다. 언어별 린터는 해당 코드가 생긴 뒤 도입한다. 문서 변경의 관계 후보 알림은 `.codex/hooks.json`, 로컬 Git 훅과 구조 검사는 `lefthook.yml`에서 관리한다.
 
 ## 기술 선택 기록 (로컬 전용)
 

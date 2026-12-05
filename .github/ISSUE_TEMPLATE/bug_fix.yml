@@ -1,0 +1,45 @@
+name: "Bug Fix (버그 수정)"
+description: "깨진 행동을 재현하고 근본 원인을 수정합니다 (TaskType: fix)"
+title: "fix(<scope>): "
+labels: ["type:fix"]
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: 영향 모듈
+      multiple: true
+      options:
+        - ":core"
+        - ":infra-persistence"
+        - ":infra-security"
+        - ":app-api"
+        - "docs / scripts"
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 증상과 영향 범위
+      description: "누가 어떤 조건에서 어떤 오류를 겪는지 적습니다."
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 재현 절차 (복사·실행 가능)
+      description: "명령어, 요청 페이로드, 테스트 케이스로 재현 방법을 적습니다."
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: 기대 동작 vs 실제 동작
+    validations:
+      required: true
+  - type: input
+    id: fixes_sha
+    attributes:
+      label: 도입 커밋 (선택, Linux Kernel Fixes 형식)
+      placeholder: 'Fixes: 123456789abc ("feat(review): ...")'
+    validations:
+      required: false

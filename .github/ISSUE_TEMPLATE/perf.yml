@@ -1,0 +1,36 @@
+name: "Performance (성능 개선)"
+description: "측정된 Baseline을 근거로 성능을 개선합니다 (TaskType: perf)"
+title: "perf(<scope>): "
+labels: ["type:perf"]
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: 대상 모듈
+      multiple: true
+      options:
+        - ":core"
+        - ":infra-persistence"
+        - ":infra-security"
+        - ":app-api"
+    validations:
+      required: true
+  - type: textarea
+    id: workload
+    attributes:
+      label: 워크로드와 측정 지표
+      description: "데이터 규모, 동시성, 측정 지표(p95, 쿼리 수, 할당량)를 적습니다."
+    validations:
+      required: true
+  - type: textarea
+    id: baseline
+    attributes:
+      label: Baseline 실측 수치와 목표 델타
+    validations:
+      required: true
+  - type: textarea
+    id: regression_gate
+    attributes:
+      label: 회귀 게이트 (유지해야 할 정확성 테스트)
+    validations:
+      required: true

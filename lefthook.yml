@@ -1,0 +1,25 @@
+pre-commit:
+  parallel: true
+  commands:
+    branch-guard:
+      run: python3 scripts/check_git_conventions.py branch
+    staged-secrets:
+      run: python3 scripts/check_git_conventions.py staged-secrets
+    doc-governance:
+      glob: "{docs/**,scripts/**}"
+      run: |
+        python3 scripts/check_product_spec.py &&
+        python3 scripts/doc_graph.py check &&
+        python3 scripts/design_change.py check &&
+        python3 scripts/design_snapshot.py verify-known &&
+        python3 scripts/test_document_governance.py
+
+commit-msg:
+  commands:
+    conventional-commit:
+      run: python3 scripts/check_git_conventions.py commit-msg --allow-wip {1}
+
+pre-push:
+  commands:
+    unit-tests:
+      run: python3 -m unittest discover -s scripts -p "test_*.py" -v

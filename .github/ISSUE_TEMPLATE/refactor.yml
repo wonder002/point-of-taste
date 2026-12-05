@@ -1,0 +1,52 @@
+name: "Refactor (리팩토링 · 행동 불변 구조 변경)"
+description: "관측 가능한 행동 변화 없이 코드 구조만 개선합니다 (TaskType: refactor)"
+title: "refactor(<scope>): "
+labels: ["type:refactor"]
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: 대상 모듈
+      multiple: true
+      options:
+        - ":core"
+        - ":infra-persistence"
+        - ":infra-security"
+        - ":app-api"
+        - "docs / scripts"
+    validations:
+      required: true
+  - type: textarea
+    id: target
+    attributes:
+      label: 대상 심볼과 담당 기능
+      description: "리팩토링 대상 클래스·패키지와 기존에 담당하던 기능(UC/DES)을 적습니다."
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 단위 및 범위 (건드리지 않는 범위 포함)
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 리팩토링 이유 (구조 결함 또는 Preparatory Refactoring 근거)
+      description: "추상 형용사 대신 구체적 결합·중복·변경 마찰을 적습니다."
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: 수정 방향과 기대 개선 효과
+      description: "어디를 어떻게 바꾸고 무엇이 관측 가능하게 좋아지는지(분기·레이어·의존 축소) 적습니다."
+    validations:
+      required: true
+  - type: textarea
+    id: pin
+    attributes:
+      label: 행동 고정 핀 (Behavior Pin Test)
+      description: "변경 전 기존 행동을 잠그는 테스트명과 실행 명령을 적습니다."
+    validations:
+      required: true

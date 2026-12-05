@@ -1,0 +1,82 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  doc-governance:
+    name: doc-governance
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout full history and tags
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Check product spec and doc graph
+        run: |
+          python3 scripts/check_product_spec.py
+          python3 scripts/doc_graph.py check
+          python3 scripts/design_change.py check
+          python3 scripts/design_snapshot.py verify-known
+
+      - name: Run governance and convention unit tests
+        run: python3 -m unittest discover -s scripts -p "test_*.py" -v
+
+  pr-conventions:
+    name: pr-conventions
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR head
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Validate PR title, branch, and task-type sections
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, subprocess, sys, tempfile
+
+          with tempfile.NamedTemporaryFile(
+              "w", encoding="utf-8", suffix=".md", delete=False
+          ) as handle:
+              handle.write(os.environ.get("PR_BODY", ""))
+              body_path = handle.name
+
+          try:
+              rc = subprocess.call(
+                  [
+                      sys.executable,
+                      "scripts/check_git_conventions.py",
+                      "pr",
+                      "--title",
+                      os.environ["PR_TITLE"],
+                      "--branch",
+                      os.environ["HEAD_REF"],
+                      "--body-file",
+                      body_path,
+                  ]
+              )
+          finally:
+              pathlib.Path(body_path).unlink(missing_ok=True)
+          sys.exit(rc)
+          PY

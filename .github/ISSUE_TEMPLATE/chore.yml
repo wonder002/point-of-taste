@@ -1,0 +1,35 @@
+name: "Chore / Build / CI / Docs"
+description: "부트스트랩, 빌드, 훅, CI, 문서·ADR 작업을 기록합니다"
+title: "chore(<scope>): "
+labels: ["type:chore"]
+body:
+  - type: dropdown
+    id: task_type
+    attributes:
+      label: 작업 유형 (TaskType Enum)
+      options:
+        - "chore"
+        - "build"
+        - "ci"
+        - "docs"
+        - "test"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why (목적)
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope & Rollback (변경 범위와 롤백 방법)
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: 검증 기준
+    validations:
+      required: true
