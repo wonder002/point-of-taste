@@ -1394,6 +1394,32 @@
       "lifecycle": "active",
       "decision_status": "proposed",
       "source_review_state": "not_applicable"
+    },
+    {
+      "id": "DOC-0080",
+      "path": "docs/decisions/ADR-0002-spring-boot-server-architecture.md",
+      "kind": "decision_record",
+      "domain": "platform",
+      "layer": "architecture",
+      "owner_role": "engineering",
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "canonical_key": "server-architecture-decision",
+      "record_id": "ADR-0002"
+    },
+    {
+      "id": "DOC-0081",
+      "path": "docs/decisions/ADR-0003-persistence-and-selective-dual-key.md",
+      "kind": "decision_record",
+      "domain": "platform",
+      "layer": "architecture",
+      "owner_role": "engineering",
+      "lifecycle": "active",
+      "decision_status": "proposed",
+      "source_review_state": "not_applicable",
+      "canonical_key": "persistence-and-id-decision",
+      "record_id": "ADR-0003"
     }
   ],
   "audit": {

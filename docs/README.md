@@ -13,7 +13,7 @@
 
 공급자 기능 매핑은 [API 브리지](integrations/place-provider-bridge.md), 저장·표시·AI 이용권의 검토는 [데이터 경계](integrations/place-provider-data-boundaries.md)와 [주장 목록](knowledge/claims.json)에서 확인한다. [그림의 JSON 원본](architecture/point-of-taste.architecture.json)과 HTML은 아직 현행 설계와 재대조가 필요한 제안·생성물이다. HTML을 구현 기준으로 삼지 않는다.
 
-문서를 바꾸는 절차는 [변경 관리](governance/document-lifecycle.md), 제품 ID·관계 운용은 [명세 하네스](governance/spec-harness-and-wiki.md), 반복 결함은 [문제 학습](governance/engineering-harness-learning.md)을 따른다. 이전 원문은 Git에서 복원하며 [제품 CR](history/CHANGELOG.md), [기술 DCR](history/design-changes/DCR-20261113-01.json), [ADR](decisions/ADR-0001-git-design-snapshots.md), [설계 판본 목록](history/design-snapshots/POT-DESIGN-0001.json)이 변경 이유와 구성을 연결한다. [연구 자료](research/)는 시점·범위·원천을 검토한 뒤 사용한다.
+문서를 바꾸는 절차는 [변경 관리](governance/document-lifecycle.md), 제품 ID·관계 운용은 [명세 하네스](governance/spec-harness-and-wiki.md), 반복 결함은 [문제 학습](governance/engineering-harness-learning.md)을 따른다. 이전 원문은 Git에서 복원하며 [제품 CR](history/CHANGELOG.md), [기술 DCR](history/design-changes/DCR-20261113-01.json), [ADR-0001](decisions/ADR-0001-git-design-snapshots.md)·[ADR-0002](decisions/ADR-0002-spring-boot-server-architecture.md)·[ADR-0003](decisions/ADR-0003-persistence-and-selective-dual-key.md), [설계 판본 목록](history/design-snapshots/POT-DESIGN-0001.json)이 변경 이유와 구성을 연결한다. [연구 자료](research/)는 시점·범위·원천을 검토한 뒤 사용한다.
 
 ```text
 python3 scripts/doc_graph.py related UC-01 --depth 2
