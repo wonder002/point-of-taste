@@ -35,13 +35,13 @@ def main() -> None:
                     candidate = path.relative_to(ROOT).as_posix()
                 except ValueError:
                     continue
-            if candidate.startswith(("docs/", "scripts/", "app/", "backend/", "frontend/")):
+            if candidate.startswith(("docs/", "scripts/", "apps/", "app/", "backend/", "frontend/")):
                 paths.append(candidate)
         changed = subprocess.run(
             ["git", "status", "--porcelain", "--untracked-files=all"],
             cwd=ROOT, capture_output=True, text=True, check=True,
         ).stdout.splitlines()
-        all_paths = [line[3:] for line in changed if len(line) > 3 and line[3:].startswith(("docs/", "scripts/", "app/", "backend/", "frontend/")) and not line.startswith(" D")]
+        all_paths = [line[3:] for line in changed if len(line) > 3 and line[3:].startswith(("docs/", "scripts/", "apps/", "app/", "backend/", "frontend/")) and not line.startswith(" D")]
         fingerprint_input = []
         for path in all_paths:
             file = ROOT / path
