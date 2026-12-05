@@ -1,0 +1,49 @@
+name: "Feature (초기 개발 · 기능 추가)"
+description: "새 행동이나 수직 기능 절편을 추가합니다 (TaskType: feat)"
+title: "feat(<scope>): "
+labels: ["type:feat"]
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: 대상 모듈
+      multiple: true
+      options:
+        - ":core"
+        - ":infra-persistence"
+        - ":infra-security"
+        - ":app-api"
+        - "docs / scripts"
+    validations:
+      required: true
+  - type: input
+    id: spec_ref
+    attributes:
+      label: 정본 및 설계 추적 ID
+      description: "POT-SPEC 기준판과 연결된 UC-ID, EX-ID, DES-ID 또는 ADR-ID를 적습니다."
+      placeholder: "POT-SPEC 0.3.0, UC-10, EX-15, DES-REVIEW-06"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why (해결할 사용자 과업)
+      description: "무엇을 왜 추가하는지 구체적으로 적습니다."
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope & Non-goals (포함 범위와 의도적 제외 범위)
+      placeholder: |
+        - 포함:
+        - 제외(Non-goals):
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 완료 기준 (Exit Criteria / BDD)
+      description: "통과해야 할 단위 테스트, 통합 테스트, EX-* 시나리오를 적습니다."
+    validations:
+      required: true
