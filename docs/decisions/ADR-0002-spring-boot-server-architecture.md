@@ -1,8 +1,9 @@
 ---
-status: proposed
+status: accepted
 date: 2026-12-05
+accepted_date: 2026-12-05
 decision-makers: [project-owner, engineering]
-promotion-gate: Phase 1 Walking Skeleton build and integrationTest pass
+verified_by: PR #7 (451f887), PR #9 (dbfdb79)
 ---
 
 # ADR-0002 애플리케이션 서버 런타임, 4+1 Gradle 멀티모듈, 보안·트랜잭션 경계
@@ -11,7 +12,7 @@ promotion-gate: Phase 1 Walking Skeleton build and integrationTest pass
 
 Point of Taste 애플리케이션 서버는 [시스템 설계](../platform/system-design.md) `DES-SYSTEM-01`, `DES-SYSTEM-05`, `DES-SYSTEM-06`에 따라 인증·권한, 내부 지점·리뷰·회원 원장, 최종 공개 판정을 소유한다. 앱 코드를 작성하기 전에 언어, 런타임·빌드 버전, 모듈 간 컴파일 방화벽, API와 보안의 분리 방식, 트랜잭션 경계를 결정해야 한다.
 
-이 문서는 **제안(`proposed`)** 상태다. 목표 최신 버전 조합(`Java 25 LTS + Spring Boot 4.2.0`)의 실제 빌드·테스트 호환성을 Phase 1 Walking Skeleton에서 실측 통과한 뒤 `accepted`로 승격한다. 충돌이 발생하면 실측 통과한 버전(`Spring Boot 4.1.x` 또는 `Java 21 LTS`)으로 조정해 확정한다.
+이 문서는 Phase 1 Walking Skeleton([PR #7](https://github.com/wonder002/point-of-taste/pull/7), `451f887`)에서 목표 버전 조합(`Java 25 LTS + Spring Boot 4.2.0 + Gradle 9.5.1`)과 4+1 모듈 경계, 보안 DIP, 하이브리드 트랜잭션, ArchUnit 규칙이 로컬과 GitHub Actions CI에서 모두 실측 통과해 **확정(`accepted`)** 상태로 승격되었다.
 
 ## 검토한 선택지
 
@@ -48,5 +49,5 @@ Point of Taste 애플리케이션 서버는 [시스템 설계](../platform/syste
 ## 결과와 확인
 
 - `:app-api` 컨트롤러는 JPA 엔티티·jOOQ `DSLContext`·Spring Security 내부 클래스를 컴파일 타임에 임포트할 수 없다.
-- 웹·모바일 소셜 로그인(`ID-D02`), Refresh 쿠키·RTR·세션 저장소 전환(`ID-D04`)의 상세 계약은 본 ADR에서 확정하지 않고 향후 `ADR-0004`로 분리한다.
-- 승격 조건: Phase 1 Walking Skeleton에서 `./gradlew check`(컴파일·Spotless·ArchUnit·단위 테스트)와 `./gradlew integrationTest`(Testcontainers PostgreSQL + Security + `EndpointAccessPolicy` 누락 검증)가 녹색 통과할 때 본 문서를 `accepted`로 승격한다.
+- **Phase 1 실측 통과 범위 (PR #7 `451f887`, PR #9 `dbfdb79`):** OpenJDK `25.0.3`(로컬) / Temurin `25`(CI), Spring Boot `4.2.0`, Gradle `9.5.1`, Spotless `8.12.0`(`google-java-format 1.30.0`), ArchUnit `1.5.1`, 4+1 모듈 `runtimeOnly` 방화벽(`ApiArchitectureTest`), `:core` 의존·`..domain..` `spring-tx`·`REQUIRES_NEW` 차단(`CoreArchitectureTest`), `EndpointAccessPolicyCoverageTest`, `@Profile({"local", "test"})` Dev RS256 발급기(`DevProfileGuardTest`, `SystemSecurityIntegrationTest`), `:app-api:bootJar`(64MB), CI `server-build-gate`와 로컬 `pre-push` 훅.
+- **후속 검증 범위 (미구현 항목 명시):** `:core` 기능 패키지(`place`, `review`) 간 경계 ArchUnit/Modulith 규칙과 OpenAPI 명세 자동 생성은 Slice 1 기능 추가 시 도입·검증한다. 프로덕션 JWKS와 소셜 OIDC·Refresh 저장소 상세(`ID-D02`, `ID-D04`)는 향후 `ADR-0004`로 분리한다.

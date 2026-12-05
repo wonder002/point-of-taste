@@ -1403,7 +1403,7 @@
       "layer": "architecture",
       "owner_role": "engineering",
       "lifecycle": "active",
-      "decision_status": "proposed",
+      "decision_status": "accepted",
       "source_review_state": "not_applicable",
       "canonical_key": "server-architecture-decision",
       "record_id": "ADR-0002"
@@ -1416,7 +1416,7 @@
       "layer": "architecture",
       "owner_role": "engineering",
       "lifecycle": "active",
-      "decision_status": "proposed",
+      "decision_status": "accepted",
       "source_review_state": "not_applicable",
       "canonical_key": "persistence-and-id-decision",
       "record_id": "ADR-0003"
