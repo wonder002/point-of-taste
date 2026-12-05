@@ -80,3 +80,25 @@ jobs:
               pathlib.Path(body_path).unlink(missing_ok=True)
           sys.exit(rc)
           PY
+
+  server-build:
+    name: server-build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/server
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 25 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "25"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Run Spotless, unit tests, ArchUnit, integration tests, and bootJar
+        run: ./gradlew spotlessCheck check integrationTest :app-api:bootJar --no-daemon

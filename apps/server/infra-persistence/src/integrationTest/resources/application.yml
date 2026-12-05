@@ -1,0 +1,15 @@
+spring:
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        connection:
+          provider_disables_autocommit: true
+  datasource:
+    hikari:
+      auto-commit: false
+      connection-timeout: 3000
+  flyway:
+    enabled: true

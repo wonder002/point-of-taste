@@ -3,4 +3,10 @@ __pycache__/
 .DS_Store
 .codex/cache/
 .local/
+.gradle/
+**/build/
+!apps/server/build-logic/
+.idea/
+*.iml
+
 
