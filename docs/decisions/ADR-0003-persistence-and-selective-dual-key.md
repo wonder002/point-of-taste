@@ -1,8 +1,9 @@
 ---
-status: proposed
+status: accepted
 date: 2026-12-05
+accepted_date: 2026-12-05
 decision-makers: [project-owner, engineering]
-promotion-gate: Phase 1 Walking Skeleton Flyway, JPA, jOOQ Codegen, and Testcontainers pass
+verified_by: PR #7 (451f887)
 ---
 
 # ADR-0003 영속성 계층(JPA + jOOQ + Flyway)과 Selective Dual-Key 식별자 전략
@@ -13,7 +14,7 @@ Point of Taste 애플리케이션 서버는 [시스템 설계](../platform/syste
 
 Slice 1부터 이미 비회원 미리보기 1건 선정(`T-12` 최다 도움됨 + 최신순 + 결정적 ID 동률 해소)과 다중 관점 중복 제외 집계(`EX-07`) 같은 비단순 읽기 쿼리가 필요하며, 추후 PostGIS·`pg_trgm`·`pgvector` 확장을 단계적으로 수용해야 한다. 또한 핵심 테이블의 PK·FK 타입 변경은 운영 이후 수 릴리스가 걸리는 비가역적 변경이므로 초기에 식별자 전략을 정해야 한다.
 
-이 문서는 **제안(`proposed`)** 상태다. Phase 1 Walking Skeleton에서 Flyway, JPA, Docker Testcontainers 기반 jOOQ Codegen, 통합 테스트가 실제로 통과한 뒤 `accepted`로 승격한다.
+이 문서는 Phase 1 Walking Skeleton([PR #7](https://github.com/wonder002/point-of-taste/pull/7), `451f887`)에서 Flyway `V1`, Testcontainers `PostgreSQL 18.7` 기반 캐시 가능 jOOQ 코드 생성, Hibernate 7 `ddl-auto=validate` 및 JPA/jOOQ 통합 테스트가 로컬과 GitHub Actions CI에서 모두 통과해 **확정(`accepted`)** 상태로 승격되었다.
 
 ## 검토한 선택지
 
@@ -48,4 +49,5 @@ Slice 1부터 이미 비회원 미리보기 1건 선정(`T-12` 최다 도움됨 
 
 - 스키마 컬럼명이나 타입이 바뀌면 jOOQ 컴파일 에러와 Hibernate `ddl-auto=validate`가 런타임 전에 불일치를 차단한다.
 - 단일 DB가 아닌 멀티 리전·샤딩 DB로 동일 엔티티의 독립 쓰기가 필요해지면 신규 테이블의 단일 `UUIDv7` 정책을 재검토한다.
-- 승격 조건: Phase 1 Walking Skeleton에서 Flyway `V1`, Testcontainers 기반 jOOQ Codegen, JPA·jOOQ 통합 테스트가 녹색 통과할 때 본 문서를 `accepted`로 승격한다.
+- **Phase 1 실측 통과 범위 (PR #7 `451f887`):** `PostgreSQL 18.7`(`Testcontainers 2.0.5`, `postgres:18-alpine`), Flyway `V1__create_members.sql`(`BIGINT SEQUENCE(50)` + `UUID public_id UNIQUE`), `GenerateJooqFromFlywayTask`(최초 540ms 생성 후 재실행 시 `UP-TO-DATE` 캐시 적중), `PersistenceJpaConfiguration` 기반 `@EntityScan`/`@EnableJpaRepositories` 격리, `open-in-view=false`·`ddl-auto=validate`·`hikari.auto-commit=false`, `MemberPersistenceIntegrationTest`(JPA 쓰기 + jOOQ 읽기 + `SpringTransactionRunner` 롤백).
+- **후속 검증 범위 (미구현 항목 명시):** 프로덕션 배포 파이프라인의 별도 Flyway Migration Job과 앱 DML/마이그레이션 DDL 계정 분리는 배포 인프라 단계에서 구현·검증한다.
