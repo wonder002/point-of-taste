@@ -14,24 +14,15 @@ jobs:
     name: doc-governance
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout full history and tags
+      - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.13"
 
-      - name: Check product spec and doc graph
-        run: |
-          python3 scripts/check_product_spec.py
-          python3 scripts/doc_graph.py check
-          python3 scripts/design_change.py check
-          python3 scripts/design_snapshot.py verify-known
-
-      - name: Run governance and convention unit tests
+      - name: Run repository convention unit tests
         run: python3 -m unittest discover -s scripts -p "test_*.py" -v
 
   pr-conventions:

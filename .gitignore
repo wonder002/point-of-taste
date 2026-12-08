@@ -1,12 +1,31 @@
 __pycache__/
 *.pyc
 .DS_Store
-.codex/cache/
 .local/
 .gradle/
 **/build/
 !apps/server/build-logic/
 .idea/
 *.iml
+
+# Agent instructions, skills, and hooks (local-only)
+.agents/
+.codex/
+.claude/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+CONTRIBUTING.md
+lefthook.yml
+
+# Internal docs and harness scripts (local-only; future external docs go under docs/public/)
+docs/*
+!docs/public/
+scripts/check_product_spec.py
+scripts/design_change.py
+scripts/design_snapshot.py
+scripts/doc_graph.py
+scripts/spec_graph.py
+scripts/test_document_governance.py
 
 
